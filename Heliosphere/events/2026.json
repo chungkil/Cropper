@@ -1057,6 +1057,62 @@
           "description": "Небольшой поток, исходящий из созвездия Малой Медведицы вблизи зимнего солнцестояния, с примерно 10 метеорами в час в максимуме. В 2026 году Луна, освещённая на 98 %, затмевает все метеоры, кроме самых ярких."
         }
       }
+    },
+    {
+      "id": "supermoon_2026_12",
+      "baseId": "supermoon",
+      "titleKey": "event_supermoon",
+      "descriptionKey": "event_supermoon_desc",
+      "category": "lunarEvent",
+      "icon": "moon.fill",
+      "date": "2026-12-24T01:28:00Z",
+      "source": "remote",
+      "localizedStrings": {
+        "en": {
+          "title": "Supermoon",
+          "description": "The closest full Moon of 2026, and the closest since January 2018. The Moon turns full about 7 hours before reaching perigee, some 356,700 km from Earth, so it looks about 14% wider and 30% brighter than the year's most distant full Moon in May. Look for it in Gemini on the nights of December 23 and 24."
+        },
+        "ko": {
+          "title": "슈퍼문",
+          "description": "2026년 중 지구에 가장 가까운 보름달로, 2018년 1월 이후 가장 가깝습니다. 달이 근지점을 지나기 약 7시간 전에 보름이 되며, 지구와의 거리는 약 35만 6,700 km입니다. 올해 가장 멀었던 5월의 보름달보다 약 14% 크고 30% 밝게 보입니다. 12월 23일과 24일 밤 쌍둥이자리에서 볼 수 있습니다."
+        },
+        "ja": {
+          "title": "スーパームーン",
+          "description": "2026年で地球に最も近い満月で、2018年1月以来の近さです。月が近地点を通過する約7時間前に満月となり、地球からの距離は約35万6,700kmです。今年最も遠かった5月の満月より約14%大きく、約30%明るく見えます。12月23日と24日の夜、ふたご座で見られます。"
+        },
+        "zh-Hans": {
+          "title": "超级月亮",
+          "description": "2026年距离地球最近的满月，也是2018年1月以来最近的一次。月球在到达近地点前约7小时达到满月，此时距地球约35.67万千米，看起来比今年5月最远的满月大约14%、亮约30%。12月23日和24日夜晚可在双子座看到。"
+        },
+        "zh-Hant": {
+          "title": "超級月亮",
+          "description": "2026年距離地球最近的滿月，也是2018年1月以來最近的一次。月球在抵達近地點前約7小時達到滿月，此時距地球約35.67萬公里，看起來比今年5月最遠的滿月大約14%、亮約30%。12月23日和24日夜晚可在雙子座看到。"
+        },
+        "de": {
+          "title": "Supermond",
+          "description": "Der erdnächste Vollmond des Jahres 2026 und der nächste seit Januar 2018. Der Mond wird etwa 7 Stunden vor seinem Perigäum voll und ist dann rund 356.700 km von der Erde entfernt. Er erscheint etwa 14 % größer und 30 % heller als der fernste Vollmond des Jahres im Mai. In den Nächten des 23. und 24. Dezember steht er in den Zwillingen."
+        },
+        "es": {
+          "title": "Superluna",
+          "description": "La luna llena más cercana de 2026 y la más cercana desde enero de 2018. La Luna alcanza la fase llena unas 7 horas antes de su perigeo, a unos 356 700 km de la Tierra, por lo que se ve alrededor de un 14 % más grande y un 30 % más brillante que la luna llena más lejana del año, en mayo. Búscala en Géminis las noches del 23 y el 24 de diciembre."
+        },
+        "fr": {
+          "title": "Super Lune",
+          "description": "La pleine lune la plus proche de 2026, et la plus proche depuis janvier 2018. La Lune est pleine environ 7 heures avant son périgée, à quelque 356 700 km de la Terre : elle paraît environ 14 % plus grande et 30 % plus lumineuse que la pleine lune la plus lointaine de l'année, en mai. À observer dans les Gémeaux les nuits des 23 et 24 décembre."
+        },
+        "it": {
+          "title": "Superluna",
+          "description": "La luna piena più vicina del 2026 e la più vicina da gennaio 2018. La Luna diventa piena circa 7 ore prima del perigeo, a circa 356.700 km dalla Terra, e appare circa il 14% più grande e il 30% più luminosa della luna piena più lontana dell'anno, a maggio. Cercala nei Gemelli nelle notti del 23 e 24 dicembre."
+        },
+        "pt-BR": {
+          "title": "Superlua",
+          "description": "A lua cheia mais próxima de 2026 e a mais próxima desde janeiro de 2018. A Lua fica cheia cerca de 7 horas antes do perigeu, a cerca de 356.700 km da Terra, e parece cerca de 14% maior e 30% mais brilhante do que a lua cheia mais distante do ano, em maio. Procure-a em Gêmeos nas noites de 23 e 24 de dezembro."
+        },
+        "ru": {
+          "title": "Суперлуние",
+          "description": "Самое близкое полнолуние 2026 года и самое близкое с января 2018 года. Луна становится полной примерно за 7 часов до перигея, на расстоянии около 356 700 км от Земли, и выглядит примерно на 14% крупнее и на 30% ярче самого далёкого полнолуния года в мае. Ищите её в созвездии Близнецов в ночи 23 и 24 декабря."
+        }
+      }
     }
   ]
 }

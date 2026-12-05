@@ -13,6 +13,62 @@
       "source": "remote"
     },
     {
+      "id": "venus_greatest_elongation_2027_01",
+      "baseId": "venus_greatest_elongation",
+      "titleKey": "event_venus_greatest_elongation",
+      "descriptionKey": "event_venus_greatest_elongation_desc",
+      "category": "planetaryEvent",
+      "icon": "globe",
+      "date": "2027-01-03T16:00:00Z",
+      "source": "remote",
+      "localizedStrings": {
+        "en": {
+          "title": "Venus at Greatest Elongation",
+          "description": "Venus reaches its greatest angular distance from the Sun, 47° to the west. It rises well before dawn and shines as the brilliant morning star at magnitude −4.5 in Libra. Through a telescope its disc appears half-lit, like a tiny quarter Moon."
+        },
+        "ko": {
+          "title": "금성 서방 최대이각",
+          "description": "금성이 태양의 서쪽으로 47°까지 벌어지는 서방 최대이각입니다. 해 뜨기 한참 전에 떠올라 천칭자리에서 −4.5등급의 샛별로 빛납니다. 망원경으로 보면 반달처럼 절반만 밝은 모습입니다."
+        },
+        "ja": {
+          "title": "金星 西方最大離角",
+          "description": "金星が太陽の西側に47°離れる西方最大離角です。夜明けよりずっと前に昇り、てんびん座で−4.5等の明けの明星として輝きます。望遠鏡では半月のように半分だけ光って見えます。"
+        },
+        "zh-Hans": {
+          "title": "金星西大距",
+          "description": "金星到达西大距，位于太阳以西47°。它在黎明前很早就升起，作为−4.5等的启明星在天秤座闪耀。通过望远镜可以看到它像半个月亮一样只亮一半。"
+        },
+        "zh-Hant": {
+          "title": "金星西大距",
+          "description": "金星到達西大距，位於太陽以西47°。它在黎明前很早就升起，作為−4.5等的晨星在天秤座閃耀。透過望遠鏡可以看到它像半個月亮一樣只亮一半。"
+        },
+        "de": {
+          "title": "Venus in größter Elongation",
+          "description": "Venus erreicht mit 47° westlich der Sonne ihren größten Winkelabstand. Sie geht lange vor der Morgendämmerung auf und strahlt als Morgenstern mit −4,5 mag in der Waage. Im Teleskop erscheint ihre Scheibe halb beleuchtet wie ein kleiner Halbmond."
+        },
+        "es": {
+          "title": "Máxima elongación de Venus",
+          "description": "Venus alcanza su máxima separación angular del Sol, 47° al oeste. Sale mucho antes del amanecer y brilla como lucero del alba con magnitud −4,5 en Libra. Con telescopio su disco se ve iluminado a la mitad, como una pequeña media luna."
+        },
+        "fr": {
+          "title": "Plus grande élongation de Vénus",
+          "description": "Vénus atteint son plus grand écart angulaire avec le Soleil, 47° à l'ouest. Elle se lève bien avant l'aube et brille comme étoile du matin à la magnitude −4,5 dans la Balance. Au télescope, son disque apparaît à moitié éclairé, comme un petit quartier de Lune."
+        },
+        "it": {
+          "title": "Massima elongazione di Venere",
+          "description": "Venere raggiunge la massima distanza angolare dal Sole, 47° a ovest. Sorge molto prima dell'alba e brilla come stella del mattino di magnitudine −4,5 nella Bilancia. Al telescopio il suo disco appare illuminato a metà, come una piccola mezzaluna."
+        },
+        "pt-BR": {
+          "title": "Máxima elongação de Vênus",
+          "description": "Vênus atinge sua maior distância angular do Sol, 47° a oeste. Nasce bem antes do amanhecer e brilha como estrela-d'alva com magnitude −4,5 em Libra. Ao telescópio, seu disco aparece iluminado pela metade, como uma pequena meia-lua."
+        },
+        "ru": {
+          "title": "Наибольшая элонгация Венеры",
+          "description": "Венера достигает наибольшего углового удаления от Солнца — 47° к западу. Она восходит задолго до рассвета и сияет как утренняя звезда с блеском −4,5 звёздной величины в созвездии Весов. В телескоп её диск виден освещённым наполовину, как маленькая полулуна."
+        }
+      }
+    },
+    {
       "id": "quadrantids_2027",
       "baseId": "quadrantids",
       "titleKey": "event_quadrantids",
