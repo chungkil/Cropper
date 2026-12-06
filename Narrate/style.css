@@ -25,10 +25,15 @@ body {
 a { color: var(--grad-b); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-/* 언어 토글 — 선택한 언어 외 스팬을 감춘다 (en / ko / zh) */
-body[data-lang="en"] .ko, body[data-lang="en"] .zh { display: none; }
-body[data-lang="ko"] .en, body[data-lang="ko"] .zh { display: none; }
-body[data-lang="zh"] .en, body[data-lang="zh"] .ko { display: none; }
+/* 언어 토글 — 선택한 언어 외 스팬을 감춘다 (en / ko / zh 간체 / zht 번체 / es / pt / fr / de) */
+body:not([data-lang="en"]) .en,
+body:not([data-lang="ko"]) .ko,
+body:not([data-lang="zh"]) .zh,
+body:not([data-lang="zht"]) .zht,
+body:not([data-lang="es"]) .es,
+body:not([data-lang="pt"]) .pt,
+body:not([data-lang="fr"]) .fr,
+body:not([data-lang="de"]) .de { display: none; }
 
 .header {
   background: linear-gradient(135deg, var(--grad-a), var(--grad-b));
@@ -55,7 +60,8 @@ body[data-lang="zh"] .en, body[data-lang="zh"] .ko { display: none; }
 .header p { margin: 0 auto; max-width: 620px; opacity: .92; font-size: 18px; }
 
 .langbar {
-  display: flex; gap: 6px; justify-content: center; margin-bottom: 22px;
+  display: flex; gap: 6px; justify-content: center; flex-wrap: wrap;
+  max-width: 720px; margin: 0 auto 22px;
 }
 .langbar button {
   border: 1px solid rgba(255,255,255,.45);
@@ -196,5 +202,5 @@ ul.clean li { margin: 6px 0; }
   .section h2 { font-size: 22px; }
   .nav { padding: 12px 14px; gap: 8px; }
   .nav a { padding: 6px 10px; }
-  .langbar button { padding: 8px 16px; }
+  .langbar button { padding: 8px 12px; }
 }
