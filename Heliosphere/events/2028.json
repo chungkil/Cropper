@@ -28,7 +28,7 @@
         },
         "ja": {
           "title": "しぶんぎ座流星群",
-          "description": "1月初旬にピークを迎える最も強い年間流星群の一つで、1時間あたり最大80個の流星が観測されます。2028年の極大は1月4日09:31(UTC)頃で、月の満ち具合は44%です。月明かりで暗い流星は見えにくくなります。"
+          "description": "1月初旬にピークを迎える最も強い年間流星群の一つで、1時間あたり最大80個の流星が観測されます。2028年の極大は1月4日 09:31（UTC）頃で、月の満ち具合は44%です。月明かりで暗い流星は見えにくくなります。"
         },
         "zh-Hans": {
           "title": "象限仪座流星雨",
@@ -44,23 +44,23 @@
         },
         "es": {
           "title": "Lluvia de Cuadrántidas",
-          "description": "Una de las lluvias más intensas, con hasta 80 meteoros por hora a principios de enero. En 2028 el máximo llega el 4 de enero (09:31 UTC), con la Luna iluminada al 44 %. La luz de la Luna ocultará los meteoros más débiles."
+          "description": "Una de las lluvias más intensas, con hasta 80 meteoros por hora a principios de enero. En 2028 el máximo llega el 4 de enero (aprox. 09:31 UTC), con la Luna iluminada al 44 %. La luz de la Luna ocultará los meteoros más débiles."
         },
         "fr": {
           "title": "Pluie des Quadrantides",
-          "description": "L'une des pluies annuelles les plus intenses, avec jusqu'à 80 météores par heure début janvier. En 2028, le maximum a lieu le 4 janvier (09:31 UTC), avec une Lune éclairée à 44 %. Le clair de Lune masquera les météores les plus faibles."
+          "description": "L'une des pluies annuelles les plus intenses, avec jusqu'à 80 météores par heure début janvier. En 2028, le maximum a lieu le 4 janvier (vers 09:31 UTC), avec une Lune éclairée à 44 %. Le clair de lune masquera les météores les plus faibles."
         },
         "it": {
           "title": "Sciame delle Quadrantidi",
-          "description": "Uno degli sciami annuali più intensi, con fino a 80 meteore all'ora a inizio gennaio. Nel 2028 il picco cade il 4 gennaio (09:31 UTC), con la Luna illuminata al 44%. La luce della Luna nasconderà le meteore più deboli."
+          "description": "Uno degli sciami annuali più intensi, con fino a 80 meteore all'ora a inizio gennaio. Nel 2028 il picco cade il 4 gennaio (circa 09:31 UTC); illuminazione della Luna: 44%. La luce della Luna nasconderà le meteore più deboli."
         },
         "pt-BR": {
           "title": "Chuva de Quadrântidas",
-          "description": "Uma das chuvas anuais mais intensas, com até 80 meteoros por hora no início de janeiro. Em 2028, o pico ocorre em 4 de janeiro (09:31 UTC), com a Lua 44% iluminada. O luar esconderá os meteoros mais fracos."
+          "description": "Uma das chuvas anuais mais intensas, com até 80 meteoros por hora no início de janeiro. Em 2028, o pico ocorre em 4 de janeiro (aprox. 09:31 UTC), com a Lua 44% iluminada. O luar esconderá os meteoros mais fracos."
         },
         "ru": {
           "title": "Метеорный поток Квадрантиды",
-          "description": "Один из самых мощных ежегодных метеорных потоков, до 80 метеоров в час в начале января. В 2028 году максимум приходится на 4 января (09:31 UTC), Луна освещена на 44 %. Лунный свет скроет слабые метеоры."
+          "description": "Один из самых мощных ежегодных метеорных потоков, до 80 метеоров в час в начале января. В 2028 году максимум приходится на 4 января (около 09:31 UTC); Луна освещена на 44%. Лунный свет скроет слабые метеоры."
         }
       }
     },
@@ -84,7 +84,7 @@
         },
         "ja": {
           "title": "地球の近日点",
-          "description": "地球が太陽に最も近い点（約1億4,710万km）に到達し、遠日点より約500万km近くなります。2028年は1月5日12:28(UTC)に起こります。"
+          "description": "地球が太陽に最も近い点（約1億4,710万km）に到達し、遠日点より約500万km近くなります。2028年は1月5日 12:28（UTC）に起こります。"
         },
         "zh-Hans": {
           "title": "地球近日点",
@@ -182,6 +182,62 @@
       }
     },
     {
+      "id": "mercury_greatest_elongation_2028_01",
+      "baseId": "mercury_greatest_elongation",
+      "titleKey": "event_mercury_greatest_elongation",
+      "descriptionKey": "event_mercury_greatest_elongation_desc",
+      "category": "planetaryEvent",
+      "icon": "globe",
+      "date": "2028-01-17T17:00:00Z",
+      "source": "remote",
+      "localizedStrings": {
+        "en": {
+          "title": "Mercury at Greatest Elongation",
+          "description": "Mercury reaches its greatest angular distance from the Sun, 19° to the east. Look for it low in the west soon after sunset, shining at magnitude −0.5. Mercury never strays far from the Sun, so the days around this date are the best of this evening appearance."
+        },
+        "ko": {
+          "title": "수성 동방 최대이각",
+          "description": "수성이 태양의 동쪽으로 19°까지 벌어지는 동방 최대이각입니다. 해가 진 직후 서쪽 낮은 하늘에서 −0.5등급으로 빛납니다. 수성은 늘 태양 가까이에 있어, 이 무렵 며칠이 이번 저녁 하늘에서 수성을 보기에 가장 좋은 때입니다."
+        },
+        "ja": {
+          "title": "水星 東方最大離角",
+          "description": "水星が太陽の東側に19°離れる東方最大離角です。日没直後の西の低い空に−0.5等で輝きます。水星はいつも太陽の近くにあるため、この前後の数日が今回の夕方の空で水星を見る好機です。"
+        },
+        "zh-Hans": {
+          "title": "水星东大距",
+          "description": "水星到达东大距，位于太阳以东19°。日落后不久可在西方低空看到它，亮度为−0.5等。水星总是离太阳很近，这前后几天是本次黄昏观测水星的最佳时机。"
+        },
+        "zh-Hant": {
+          "title": "水星東大距",
+          "description": "水星到達東大距，位於太陽以東19°。日落後不久可在西方低空看到它，亮度為−0.5等。水星總是離太陽很近，這前後幾天是本次黃昏觀測水星的最佳時機。"
+        },
+        "de": {
+          "title": "Merkur in größter Elongation",
+          "description": "Merkur erreicht mit 19° östlich der Sonne seinen größten Winkelabstand. Er steht kurz nach Sonnenuntergang tief im Westen und leuchtet mit −0,5 mag. Merkur entfernt sich nie weit von der Sonne; die Tage um dieses Datum sind die besten dieser Abendsichtbarkeit."
+        },
+        "es": {
+          "title": "Máxima elongación de Mercurio",
+          "description": "Mercurio alcanza su máxima separación angular del Sol, 19° al este. Búscalo bajo en el oeste poco después de la puesta del Sol, con magnitud −0,5. Mercurio nunca se aleja mucho del Sol, así que los días en torno a esta fecha son los mejores de esta aparición vespertina."
+        },
+        "fr": {
+          "title": "Plus grande élongation de Mercure",
+          "description": "Mercure atteint son plus grand écart angulaire avec le Soleil, 19° à l'est. Cherchez la planète bas à l'ouest peu après le coucher du Soleil, à la magnitude −0,5. Mercure ne s'éloigne jamais beaucoup du Soleil : les jours autour de cette date sont les meilleurs de cette apparition du soir."
+        },
+        "it": {
+          "title": "Massima elongazione di Mercurio",
+          "description": "Mercurio raggiunge la massima distanza angolare dal Sole, 19° a est. Cercalo basso a ovest poco dopo il tramonto, di magnitudine −0,5. Mercurio non si allontana mai molto dal Sole: i giorni intorno a questa data sono i migliori di questa apparizione serale."
+        },
+        "pt-BR": {
+          "title": "Máxima elongação de Mercúrio",
+          "description": "Mercúrio atinge sua maior distância angular do Sol, 19° a leste. Procure-o baixo no oeste logo após o pôr do sol, com magnitude −0,5. Mercúrio nunca se afasta muito do Sol, por isso os dias em torno desta data são os melhores desta aparição vespertina."
+        },
+        "ru": {
+          "title": "Наибольшая элонгация Меркурия",
+          "description": "Меркурий достигает наибольшего углового удаления от Солнца — 19° к востоку. Ищите его низко на западе вскоре после захода Солнца; его блеск составляет −0,5 звёздной величины. Меркурий никогда не уходит далеко от Солнца, поэтому дни около этой даты — лучшие в этот период вечерней видимости."
+        }
+      }
+    },
+    {
       "id": "annular_solar_eclipse_2028_01",
       "baseId": "annular_solar_eclipse",
       "titleKey": "event_annular_solar_eclipse",
@@ -247,6 +303,118 @@
         "ru": {
           "title": "Кольцеобразное солнечное затмение",
           "description": "Луна слишком далека от Земли, чтобы закрыть Солнце целиком: огненное кольцо держится до 10 минут 27 секунд. Полоса проходит через Эквадор, Перу, Бразилию и Суринам и пересекает Атлантику до Португалии и Испании; частное затмение видно на востоке Северной Америки, в Центральной и Южной Америке, Западной Европе и на северо-западе Африки."
+        }
+      }
+    },
+    {
+      "id": "supermoon_2028_02",
+      "baseId": "supermoon",
+      "titleKey": "event_supermoon",
+      "descriptionKey": "event_supermoon_desc",
+      "category": "lunarEvent",
+      "icon": "moon.fill",
+      "date": "2028-02-10T15:04:00Z",
+      "source": "remote",
+      "localizedStrings": {
+        "en": {
+          "title": "Supermoon",
+          "description": "The closest full Moon of 2028, slightly closer than the supermoon of December 2026 and so the closest since January 2018. The Moon turns full about 5 hours before reaching perigee, some 356,700 km from Earth, so it looks about 14% wider and 30% brighter than the year's most distant full Moon in September. Look for it in Leo on the night of February 10."
+        },
+        "ko": {
+          "title": "슈퍼문",
+          "description": "2028년 중 지구에 가장 가까운 보름달로, 2026년 12월의 슈퍼문보다 조금 더 가까워 2018년 1월 이후 가장 가깝습니다. 달이 근지점을 지나기 약 5시간 전에 보름이 되며, 지구와의 거리는 약 35만 6,700 km입니다. 그해 가장 먼 9월의 보름달보다 약 14% 크고 30% 밝게 보입니다. 2월 10일 밤 사자자리에서 볼 수 있습니다."
+        },
+        "ja": {
+          "title": "スーパームーン",
+          "description": "2028年で地球に最も近い満月で、2026年12月のスーパームーンよりわずかに近く、2018年1月以来の近さです。月が近地点を通過する約5時間前に満月となり、地球からの距離は約35万6,700kmです。その年で最も遠い9月の満月より約14%大きく、約30%明るく見えます。2月10日の夜、しし座で見られます。"
+        },
+        "zh-Hans": {
+          "title": "超级月亮",
+          "description": "2028年距离地球最近的满月，比2026年12月的超级月亮还略近一些，是2018年1月以来最近的一次。月球在到达近地点前约5小时达到满月，此时距地球约35.67万公里，看起来比当年9月最远的满月大14%左右、亮30%左右。2月10日夜晚可在狮子座看到。"
+        },
+        "zh-Hant": {
+          "title": "超級月亮",
+          "description": "2028年距離地球最近的滿月，比2026年12月的超級月亮還略近一些，是2018年1月以來最近的一次。月球在抵達近地點前約5小時達到滿月，此時距地球約35.67萬公里，看起來比當年9月最遠的滿月大14%左右、亮30%左右。2月10日夜晚可在獅子座看到。"
+        },
+        "de": {
+          "title": "Supermond",
+          "description": "Der erdnächste Vollmond des Jahres 2028, etwas näher als der Supermond vom Dezember 2026 und damit der erdnächste seit Januar 2018. Der Mond wird etwa 5 Stunden vor seinem Perigäum voll und ist dann rund 356.700 km von der Erde entfernt. Er erscheint etwa 14 % größer und 30 % heller als der erdfernste Vollmond des Jahres im September. In der Nacht des 10. Februar steht er im Löwen."
+        },
+        "es": {
+          "title": "Superluna",
+          "description": "La luna llena más cercana de 2028, algo más cercana que la superluna de diciembre de 2026 y, por tanto, la más cercana desde enero de 2018. La Luna alcanza la fase llena unas 5 horas antes de su perigeo, a unos 356 700 km de la Tierra, por lo que se ve alrededor de un 14 % más grande y un 30 % más brillante que la luna llena más lejana del año, en septiembre. Búscala en Leo la noche del 10 de febrero."
+        },
+        "fr": {
+          "title": "Super Lune",
+          "description": "La pleine lune la plus proche de 2028, un peu plus proche que la super Lune de décembre 2026 et donc la plus proche depuis janvier 2018. La Lune est pleine environ 5 heures avant son périgée, à quelque 356 700 km de la Terre : elle paraît environ 14 % plus grande et 30 % plus lumineuse que la pleine lune la plus lointaine de l'année, en septembre. À observer dans le Lion la nuit du 10 février."
+        },
+        "it": {
+          "title": "Superluna",
+          "description": "La luna piena più vicina del 2028, un po' più vicina della superluna di dicembre 2026 e quindi la più vicina da gennaio 2018. La Luna diventa piena circa 5 ore prima del perigeo, a circa 356.700 km dalla Terra, e appare circa il 14% più grande e il 30% più luminosa della luna piena più lontana dell'anno, a settembre. Cercala nel Leone nella notte del 10 febbraio."
+        },
+        "pt-BR": {
+          "title": "Superlua",
+          "description": "A lua cheia mais próxima de 2028, um pouco mais próxima do que a superlua de dezembro de 2026 e, portanto, a mais próxima desde janeiro de 2018. A Lua fica cheia cerca de 5 horas antes do perigeu, a cerca de 356.700 km da Terra, e parece cerca de 14% maior e 30% mais brilhante do que a lua cheia mais distante do ano, em setembro. Procure-a em Leão na noite de 10 de fevereiro."
+        },
+        "ru": {
+          "title": "Суперлуние",
+          "description": "Самое близкое полнолуние 2028 года — чуть ближе суперлуния декабря 2026 года и потому самое близкое с января 2018 года. Луна становится полной примерно за 5 часов до перигея, на расстоянии около 356 700 км от Земли, и выглядит примерно на 14% крупнее и на 30% ярче самого далёкого полнолуния года в сентябре. Ищите её в созвездии Льва в ночь с 10 на 11 февраля."
+        }
+      }
+    },
+    {
+      "id": "mercury_greatest_elongation_2028_02",
+      "baseId": "mercury_greatest_elongation",
+      "titleKey": "event_mercury_greatest_elongation",
+      "descriptionKey": "event_mercury_greatest_elongation_desc",
+      "category": "planetaryEvent",
+      "icon": "globe",
+      "date": "2028-02-27T16:00:00Z",
+      "source": "remote",
+      "localizedStrings": {
+        "en": {
+          "title": "Mercury at Greatest Elongation",
+          "description": "Mercury reaches its greatest angular distance from the Sun, 27° to the west. Look for it low in the east before sunrise, shining at magnitude 0.1. Mercury never strays far from the Sun, so the days around this date are the best of this morning appearance."
+        },
+        "ko": {
+          "title": "수성 서방 최대이각",
+          "description": "수성이 태양의 서쪽으로 27°까지 벌어지는 서방 최대이각입니다. 해 뜨기 전 동쪽 낮은 하늘에서 0.1등급으로 빛납니다. 수성은 늘 태양 가까이에 있어, 이 무렵 며칠이 이번 새벽 하늘에서 수성을 보기에 가장 좋은 때입니다."
+        },
+        "ja": {
+          "title": "水星 西方最大離角",
+          "description": "水星が太陽の西側に27°離れる西方最大離角です。日の出前の東の低い空に0.1等で輝きます。水星はいつも太陽の近くにあるため、この前後の数日が今回の明け方の空で水星を見る好機です。"
+        },
+        "zh-Hans": {
+          "title": "水星西大距",
+          "description": "水星到达西大距，位于太阳以西27°。日出前可在东方低空看到它，亮度为0.1等。水星总是离太阳很近，这前后几天是本次清晨观测水星的最佳时机。"
+        },
+        "zh-Hant": {
+          "title": "水星西大距",
+          "description": "水星到達西大距，位於太陽以西27°。日出前可在東方低空看到它，亮度為0.1等。水星總是離太陽很近，這前後幾天是本次清晨觀測水星的最佳時機。"
+        },
+        "de": {
+          "title": "Merkur in größter Elongation",
+          "description": "Merkur erreicht mit 27° westlich der Sonne seinen größten Winkelabstand. Er steht vor Sonnenaufgang tief im Osten und leuchtet mit 0,1 mag. Merkur entfernt sich nie weit von der Sonne; die Tage um dieses Datum sind die besten dieser Morgensichtbarkeit."
+        },
+        "es": {
+          "title": "Máxima elongación de Mercurio",
+          "description": "Mercurio alcanza su máxima separación angular del Sol, 27° al oeste. Búscalo bajo en el este antes del amanecer, con magnitud 0,1. Mercurio nunca se aleja mucho del Sol, así que los días en torno a esta fecha son los mejores de esta aparición matutina."
+        },
+        "fr": {
+          "title": "Plus grande élongation de Mercure",
+          "description": "Mercure atteint son plus grand écart angulaire avec le Soleil, 27° à l'ouest. Cherchez la planète bas à l'est avant le lever du Soleil, à la magnitude 0,1. Mercure ne s'éloigne jamais beaucoup du Soleil : les jours autour de cette date sont les meilleurs de cette apparition du matin."
+        },
+        "it": {
+          "title": "Massima elongazione di Mercurio",
+          "description": "Mercurio raggiunge la massima distanza angolare dal Sole, 27° a ovest. Cercalo basso a est prima dell'alba, di magnitudine 0,1. Mercurio non si allontana mai molto dal Sole: i giorni intorno a questa data sono i migliori di questa apparizione mattutina."
+        },
+        "pt-BR": {
+          "title": "Máxima elongação de Mercúrio",
+          "description": "Mercúrio atinge sua maior distância angular do Sol, 27° a oeste. Procure-o baixo no leste antes do nascer do sol, com magnitude 0,1. Mercúrio nunca se afasta muito do Sol, por isso os dias em torno desta data são os melhores desta aparição matutina."
+        },
+        "ru": {
+          "title": "Наибольшая элонгация Меркурия",
+          "description": "Меркурий достигает наибольшего углового удаления от Солнца — 27° к западу. Ищите его низко на востоке перед восходом Солнца; его блеск составляет 0,1 звёздной величины. Меркурий никогда не уходит далеко от Солнца, поэтому дни около этой даты — лучшие в этот период утренней видимости."
         }
       }
     },
@@ -326,7 +494,7 @@
         },
         "ja": {
           "title": "春分",
-          "description": "太陽が天の赤道を北向きに横切る瞬間で、北半球の春の始まりを示します。2028年は3月20日02:17(UTC)に起こります。"
+          "description": "太陽が天の赤道を北向きに横切る瞬間で、北半球の春の始まりを示します。2028年は3月20日 02:17（UTC）に起こります。"
         },
         "zh-Hans": {
           "title": "春分",
@@ -363,6 +531,62 @@
       }
     },
     {
+      "id": "venus_greatest_elongation_2028_03",
+      "baseId": "venus_greatest_elongation",
+      "titleKey": "event_venus_greatest_elongation",
+      "descriptionKey": "event_venus_greatest_elongation_desc",
+      "category": "planetaryEvent",
+      "icon": "globe",
+      "date": "2028-03-22T11:00:00Z",
+      "source": "remote",
+      "localizedStrings": {
+        "en": {
+          "title": "Venus at Greatest Elongation",
+          "description": "Venus reaches its greatest angular distance from the Sun, 46° to the east. It stays up long after sunset and shines as the brilliant evening star at magnitude −4.5 in Aries. Through a telescope its disc appears half-lit, like a tiny quarter Moon."
+        },
+        "ko": {
+          "title": "금성 동방 최대이각",
+          "description": "금성이 태양의 동쪽으로 46°까지 벌어지는 동방 최대이각입니다. 해가 진 뒤에도 오래 서쪽 하늘에 남아 양자리에서 −4.5등급의 개밥바라기로 빛납니다. 망원경으로 보면 반달처럼 절반만 밝은 모습입니다."
+        },
+        "ja": {
+          "title": "金星 東方最大離角",
+          "description": "金星が太陽の東側に46°離れる東方最大離角です。日没後も長く西の空に残り、おひつじ座で−4.5等の宵の明星として輝きます。望遠鏡では半月のように半分だけ光って見えます。"
+        },
+        "zh-Hans": {
+          "title": "金星东大距",
+          "description": "金星到达东大距，位于太阳以东46°。日落后它仍长时间留在西方天空，作为−4.5等的长庚星在白羊座闪耀。通过望远镜可以看到它像半个月亮一样只亮一半。"
+        },
+        "zh-Hant": {
+          "title": "金星東大距",
+          "description": "金星到達東大距，位於太陽以東46°。日落後它仍長時間留在西方天空，作為−4.5等的昏星在白羊座閃耀。透過望遠鏡可以看到它像半個月亮一樣只亮一半。"
+        },
+        "de": {
+          "title": "Venus in größter Elongation",
+          "description": "Venus erreicht mit 46° östlich der Sonne ihren größten Winkelabstand. Sie bleibt lange nach Sonnenuntergang am Himmel und strahlt als Abendstern mit −4,5 mag im Widder. Im Teleskop erscheint ihre Scheibe halb beleuchtet wie ein kleiner Halbmond."
+        },
+        "es": {
+          "title": "Máxima elongación de Venus",
+          "description": "Venus alcanza su máxima separación angular del Sol, 46° al este. Sigue visible mucho después de la puesta del Sol y brilla como lucero de la tarde con magnitud −4,5 en Aries. Con telescopio su disco se ve iluminado a la mitad, como una diminuta Luna en cuarto."
+        },
+        "fr": {
+          "title": "Plus grande élongation de Vénus",
+          "description": "Vénus atteint son plus grand écart angulaire avec le Soleil, 46° à l'est. Elle reste visible longtemps après le coucher du Soleil et brille comme étoile du soir à la magnitude −4,5 dans le Bélier. Au télescope, son disque apparaît à moitié éclairé, comme un petit quartier de Lune."
+        },
+        "it": {
+          "title": "Massima elongazione di Venere",
+          "description": "Venere raggiunge la massima distanza angolare dal Sole, 46° a est. Resta visibile a lungo dopo il tramonto e brilla come stella della sera di magnitudine −4,5 nell'Ariete. Al telescopio il suo disco appare illuminato a metà, come una piccola mezzaluna."
+        },
+        "pt-BR": {
+          "title": "Máxima elongação de Vênus",
+          "description": "Vênus atinge sua maior distância angular do Sol, 46° a leste. Permanece visível muito depois do pôr do sol e brilha como estrela vespertina com magnitude −4,5 em Áries. Ao telescópio, seu disco aparece iluminado pela metade, como uma pequena meia-lua."
+        },
+        "ru": {
+          "title": "Наибольшая элонгация Венеры",
+          "description": "Венера достигает наибольшего углового удаления от Солнца — 46° к востоку. Она долго остаётся на небе после захода Солнца и сияет как вечерняя звезда с блеском −4,5 звёздной величины в созвездии Овна. В телескоп её диск виден освещённым наполовину, как крошечная Луна в четверти."
+        }
+      }
+    },
+    {
       "id": "lyrids_2028",
       "baseId": "lyrids",
       "titleKey": "event_lyrids",
@@ -388,7 +612,7 @@
         },
         "ja": {
           "title": "こと座流星群",
-          "description": "2,700年間観測されてきた最も古い流星群の一つで、1時間あたり約18個の流星が出現します。2028年の極大は4月22日07:53(UTC)頃で、月の満ち具合は6%です。空が暗く、観測条件は良好です。"
+          "description": "2,700年間観測されてきた最も古い流星群の一つで、1時間あたり約18個の流星が出現します。2028年の極大は4月22日 07:53（UTC）頃で、月の満ち具合は6%です。空が暗く、観測条件は良好です。"
         },
         "zh-Hans": {
           "title": "天琴座流星雨",
@@ -404,23 +628,23 @@
         },
         "es": {
           "title": "Lluvia de Líridas",
-          "description": "Una de las lluvias más antiguas conocidas, observada durante 2.700 años. Produce unas 18 meteoros por hora. En 2028 el máximo llega el 22 de abril (07:53 UTC), con la Luna iluminada al 6 %. El cielo oscuro ofrece buenas condiciones."
+          "description": "Una de las lluvias más antiguas conocidas, observada durante 2.700 años. Produce unas 18 meteoros por hora. En 2028 el máximo llega el 22 de abril (aprox. 07:53 UTC), con la Luna iluminada al 6 %. El cielo oscuro ofrece buenas condiciones."
         },
         "fr": {
           "title": "Pluie des Lyrides",
-          "description": "L'une des plus anciennes pluies connues, observée depuis 2 700 ans. Environ 18 météores par heure. En 2028, le maximum a lieu le 22 avril (07:53 UTC), avec une Lune éclairée à 6 %. Le ciel sombre offre de bonnes conditions."
+          "description": "L'une des plus anciennes pluies connues, observée depuis 2 700 ans. Environ 18 météores par heure. En 2028, le maximum a lieu le 22 avril (vers 07:53 UTC), avec une Lune éclairée à 6 %. Le ciel sombre offre de bonnes conditions."
         },
         "it": {
           "title": "Sciame delle Liridi",
-          "description": "Uno degli sciami più antichi, osservato per 2.700 anni. Produce circa 18 meteore all'ora. Nel 2028 il picco cade il 22 aprile (07:53 UTC), con la Luna illuminata al 6%. Il cielo buio offre buone condizioni."
+          "description": "Uno degli sciami più antichi, osservato per 2.700 anni. Produce circa 18 meteore all'ora. Nel 2028 il picco cade il 22 aprile (circa 07:53 UTC); illuminazione della Luna: 6%. Il cielo buio offre buone condizioni."
         },
         "pt-BR": {
           "title": "Chuva de Líridas",
-          "description": "Uma das chuvas mais antigas conhecidas, observada por 2.700 anos. Produz cerca de 18 meteoros por hora. Em 2028, o pico ocorre em 22 de abril (07:53 UTC), com a Lua 6% iluminada. O céu escuro oferece boas condições."
+          "description": "Uma das chuvas mais antigas conhecidas, observada por 2.700 anos. Produz cerca de 18 meteoros por hora. Em 2028, o pico ocorre em 22 de abril (aprox. 07:53 UTC), com a Lua 6% iluminada. O céu escuro oferece boas condições."
         },
         "ru": {
           "title": "Метеорный поток Лириды",
-          "description": "Один из старейших известных потоков, наблюдаемый 2700 лет. Около 18 метеоров в час. В 2028 году максимум приходится на 22 апреля (07:53 UTC), Луна освещена на 6 %. Тёмное небо создаёт хорошие условия для наблюдений."
+          "description": "Один из старейших известных потоков, наблюдаемый 2700 лет. Около 18 метеоров в час. В 2028 году максимум приходится на 22 апреля (около 07:53 UTC); Луна освещена на 6%. Тёмное небо создаёт хорошие условия для наблюдений."
         }
       }
     },
@@ -450,15 +674,15 @@
         },
         "ja": {
           "title": "みずがめ座η流星群",
-          "description": "ハレー彗星の塵によって生まれ、南半球では1時間あたり最大50個の流星が観測されます。2028年の極大は5月5日21:22(UTC)頃で、月の満ち具合は89%です。明るい月明かりが、明るい流星以外をかき消します。"
+          "description": "ハレー彗星の塵によって生まれ、南半球では1時間あたり最大50個の流星が観測されます。2028年の極大は5月5日 21:22（UTC）頃で、月の満ち具合は89%です。明るい月明かりのため、特に明るい流星以外は見えにくくなります。"
         },
         "zh-Hans": {
           "title": "宝瓶座η流星雨",
-          "description": "由哈雷彗星的尘埃产生，南半球每小时最多可见50颗流星。2028年极大出现在5月5日 21:22（UTC）前后，月面被照亮89%。明亮的月光会盖过除最亮流星以外的大部分。"
+          "description": "由哈雷彗星的尘埃产生，南半球每小时最多可见50颗流星。2028年极大出现在5月5日 21:22（UTC）前后，月面被照亮89%。明亮的月光会掩盖除最亮的几颗以外的大部分流星。"
         },
         "zh-Hant": {
           "title": "寶瓶座η流星雨",
-          "description": "由哈雷彗星的塵埃產生，南半球每小時最多可見50顆流星。2028年極大出現在5月5日 21:22（UTC）前後，月面被照亮89%。明亮的月光會蓋過除最亮流星以外的大部分。"
+          "description": "由哈雷彗星的塵埃產生，南半球每小時最多可見50顆流星。2028年極大出現在5月5日 21:22（UTC）前後，月面被照亮89%。明亮的月光會掩蓋除最亮的幾顆以外的大部分流星。"
         },
         "de": {
           "title": "Eta-Aquariiden-Meteorschauer",
@@ -466,23 +690,79 @@
         },
         "es": {
           "title": "Lluvia de Eta Acuáridas",
-          "description": "Producida por el polvo del cometa Halley, con hasta 50 meteoros por hora visibles desde el hemisferio sur. En 2028 el máximo llega el 5 de mayo (21:22 UTC), con la Luna iluminada al 89 %. La intensa luz de la Luna oculta todos los meteoros menos los más brillantes."
+          "description": "Producida por el polvo del cometa Halley, con hasta 50 meteoros por hora visibles desde el hemisferio sur. En 2028 el máximo llega el 5 de mayo (aprox. 21:22 UTC), con la Luna iluminada al 89 %. La intensa luz de la Luna oculta todos los meteoros menos los más brillantes."
         },
         "fr": {
           "title": "Pluie des Êta Aquarides",
-          "description": "Produite par la poussière de la comète de Halley, avec jusqu'à 50 météores par heure depuis l'hémisphère sud. En 2028, le maximum a lieu le 5 mai (21:22 UTC), avec une Lune éclairée à 89 %. Le vif clair de Lune efface tous les météores sauf les plus brillants."
+          "description": "Produite par la poussière de la comète de Halley, avec jusqu'à 50 météores par heure depuis l'hémisphère sud. En 2028, le maximum a lieu le 5 mai (vers 21:22 UTC), avec une Lune éclairée à 89 %. L'éclat de la Lune efface tous les météores, sauf les plus brillants."
         },
         "it": {
           "title": "Sciame delle Eta Acquaridi",
-          "description": "Prodotto dalla polvere della cometa di Halley, con fino a 50 meteore all'ora dall'emisfero australe. Nel 2028 il picco cade il 5 maggio (21:22 UTC), con la Luna illuminata al 89%. La luce intensa della Luna cancella tutte le meteore tranne le più luminose."
+          "description": "Prodotto dalla polvere della cometa di Halley, con fino a 50 meteore all'ora dall'emisfero australe. Nel 2028 il picco cade il 5 maggio (circa 21:22 UTC); illuminazione della Luna: 89%. La luce intensa della Luna cancella tutte le meteore tranne le più luminose."
         },
         "pt-BR": {
           "title": "Chuva de Eta Aquáridas",
-          "description": "Produzida por poeira do cometa Halley, com até 50 meteoros por hora visíveis do hemisfério sul. Em 2028, o pico ocorre em 5 de maio (21:22 UTC), com a Lua 89% iluminada. O luar intenso ofusca todos os meteoros, exceto os mais brilhantes."
+          "description": "Produzida por poeira do cometa Halley, com até 50 meteoros por hora visíveis do hemisfério sul. Em 2028, o pico ocorre em 5 de maio (aprox. 21:22 UTC), com a Lua 89% iluminada. O luar intenso ofusca todos os meteoros, exceto os mais brilhantes."
         },
         "ru": {
           "title": "Метеорный поток Эта-Аквариды",
-          "description": "Образован пылью кометы Галлея, до 50 метеоров в час видно из Южного полушария. В 2028 году максимум приходится на 5 мая (21:22 UTC), Луна освещена на 89 %. Яркий лунный свет затмевает все метеоры, кроме самых ярких."
+          "description": "Образован пылью кометы Галлея, до 50 метеоров в час видно из Южного полушария. В 2028 году максимум приходится на 5 мая (около 21:22 UTC); Луна освещена на 89%. Яркий лунный свет затмевает все метеоры, кроме самых ярких."
+        }
+      }
+    },
+    {
+      "id": "mercury_greatest_elongation_2028_05",
+      "baseId": "mercury_greatest_elongation",
+      "titleKey": "event_mercury_greatest_elongation",
+      "descriptionKey": "event_mercury_greatest_elongation_desc",
+      "category": "planetaryEvent",
+      "icon": "globe",
+      "date": "2028-05-09T06:00:00Z",
+      "source": "remote",
+      "localizedStrings": {
+        "en": {
+          "title": "Mercury at Greatest Elongation",
+          "description": "Mercury reaches its greatest angular distance from the Sun, 21° to the east. Look for it low in the west soon after sunset, shining at magnitude 0.3. Mercury never strays far from the Sun, so the days around this date are the best of this evening appearance."
+        },
+        "ko": {
+          "title": "수성 동방 최대이각",
+          "description": "수성이 태양의 동쪽으로 21°까지 벌어지는 동방 최대이각입니다. 해가 진 직후 서쪽 낮은 하늘에서 0.3등급으로 빛납니다. 수성은 늘 태양 가까이에 있어, 이 무렵 며칠이 이번 저녁 하늘에서 수성을 보기에 가장 좋은 때입니다."
+        },
+        "ja": {
+          "title": "水星 東方最大離角",
+          "description": "水星が太陽の東側に21°離れる東方最大離角です。日没直後の西の低い空に0.3等で輝きます。水星はいつも太陽の近くにあるため、この前後の数日が今回の夕方の空で水星を見る好機です。"
+        },
+        "zh-Hans": {
+          "title": "水星东大距",
+          "description": "水星到达东大距，位于太阳以东21°。日落后不久可在西方低空看到它，亮度为0.3等。水星总是离太阳很近，这前后几天是本次黄昏观测水星的最佳时机。"
+        },
+        "zh-Hant": {
+          "title": "水星東大距",
+          "description": "水星到達東大距，位於太陽以東21°。日落後不久可在西方低空看到它，亮度為0.3等。水星總是離太陽很近，這前後幾天是本次黃昏觀測水星的最佳時機。"
+        },
+        "de": {
+          "title": "Merkur in größter Elongation",
+          "description": "Merkur erreicht mit 21° östlich der Sonne seinen größten Winkelabstand. Er steht kurz nach Sonnenuntergang tief im Westen und leuchtet mit 0,3 mag. Merkur entfernt sich nie weit von der Sonne; die Tage um dieses Datum sind die besten dieser Abendsichtbarkeit."
+        },
+        "es": {
+          "title": "Máxima elongación de Mercurio",
+          "description": "Mercurio alcanza su máxima separación angular del Sol, 21° al este. Búscalo bajo en el oeste poco después de la puesta del Sol, con magnitud 0,3. Mercurio nunca se aleja mucho del Sol, así que los días en torno a esta fecha son los mejores de esta aparición vespertina."
+        },
+        "fr": {
+          "title": "Plus grande élongation de Mercure",
+          "description": "Mercure atteint son plus grand écart angulaire avec le Soleil, 21° à l'est. Cherchez la planète bas à l'ouest peu après le coucher du Soleil, à la magnitude 0,3. Mercure ne s'éloigne jamais beaucoup du Soleil : les jours autour de cette date sont les meilleurs de cette apparition du soir."
+        },
+        "it": {
+          "title": "Massima elongazione di Mercurio",
+          "description": "Mercurio raggiunge la massima distanza angolare dal Sole, 21° a est. Cercalo basso a ovest poco dopo il tramonto, di magnitudine 0,3. Mercurio non si allontana mai molto dal Sole: i giorni intorno a questa data sono i migliori di questa apparizione serale."
+        },
+        "pt-BR": {
+          "title": "Máxima elongação de Mercúrio",
+          "description": "Mercúrio atinge sua maior distância angular do Sol, 21° a leste. Procure-o baixo no oeste logo após o pôr do sol, com magnitude 0,3. Mercúrio nunca se afasta muito do Sol, por isso os dias em torno desta data são os melhores desta aparição vespertina."
+        },
+        "ru": {
+          "title": "Наибольшая элонгация Меркурия",
+          "description": "Меркурий достигает наибольшего углового удаления от Солнца — 21° к востоку. Ищите его низко на западе вскоре после захода Солнца; его блеск составляет 0,3 звёздной величины. Меркурий никогда не уходит далеко от Солнца, поэтому дни около этой даты — лучшие в этот период вечерней видимости."
         }
       }
     },
@@ -506,7 +786,7 @@
         },
         "ja": {
           "title": "夏至",
-          "description": "北半球で最も昼が長い日で、地球の自転軸が太陽に最も傾いている時です。2028年は6月20日20:02(UTC)に起こります。"
+          "description": "北半球で最も昼が長い日で、地球の自転軸が太陽に最も傾いている時です。2028年は6月20日 20:02（UTC）に起こります。"
         },
         "zh-Hans": {
           "title": "夏至",
@@ -604,6 +884,62 @@
       }
     },
     {
+      "id": "mercury_greatest_elongation_2028_06",
+      "baseId": "mercury_greatest_elongation",
+      "titleKey": "event_mercury_greatest_elongation",
+      "descriptionKey": "event_mercury_greatest_elongation_desc",
+      "category": "planetaryEvent",
+      "icon": "globe",
+      "date": "2028-06-26T19:00:00Z",
+      "source": "remote",
+      "localizedStrings": {
+        "en": {
+          "title": "Mercury at Greatest Elongation",
+          "description": "Mercury reaches its greatest angular distance from the Sun, 22° to the west. Look for it low in the east before sunrise, shining at magnitude 0.5. Mercury never strays far from the Sun, so the days around this date are the best of this morning appearance."
+        },
+        "ko": {
+          "title": "수성 서방 최대이각",
+          "description": "수성이 태양의 서쪽으로 22°까지 벌어지는 서방 최대이각입니다. 해 뜨기 전 동쪽 낮은 하늘에서 0.5등급으로 빛납니다. 수성은 늘 태양 가까이에 있어, 이 무렵 며칠이 이번 새벽 하늘에서 수성을 보기에 가장 좋은 때입니다."
+        },
+        "ja": {
+          "title": "水星 西方最大離角",
+          "description": "水星が太陽の西側に22°離れる西方最大離角です。日の出前の東の低い空に0.5等で輝きます。水星はいつも太陽の近くにあるため、この前後の数日が今回の明け方の空で水星を見る好機です。"
+        },
+        "zh-Hans": {
+          "title": "水星西大距",
+          "description": "水星到达西大距，位于太阳以西22°。日出前可在东方低空看到它，亮度为0.5等。水星总是离太阳很近，这前后几天是本次清晨观测水星的最佳时机。"
+        },
+        "zh-Hant": {
+          "title": "水星西大距",
+          "description": "水星到達西大距，位於太陽以西22°。日出前可在東方低空看到它，亮度為0.5等。水星總是離太陽很近，這前後幾天是本次清晨觀測水星的最佳時機。"
+        },
+        "de": {
+          "title": "Merkur in größter Elongation",
+          "description": "Merkur erreicht mit 22° westlich der Sonne seinen größten Winkelabstand. Er steht vor Sonnenaufgang tief im Osten und leuchtet mit 0,5 mag. Merkur entfernt sich nie weit von der Sonne; die Tage um dieses Datum sind die besten dieser Morgensichtbarkeit."
+        },
+        "es": {
+          "title": "Máxima elongación de Mercurio",
+          "description": "Mercurio alcanza su máxima separación angular del Sol, 22° al oeste. Búscalo bajo en el este antes del amanecer, con magnitud 0,5. Mercurio nunca se aleja mucho del Sol, así que los días en torno a esta fecha son los mejores de esta aparición matutina."
+        },
+        "fr": {
+          "title": "Plus grande élongation de Mercure",
+          "description": "Mercure atteint son plus grand écart angulaire avec le Soleil, 22° à l'ouest. Cherchez la planète bas à l'est avant le lever du Soleil, à la magnitude 0,5. Mercure ne s'éloigne jamais beaucoup du Soleil : les jours autour de cette date sont les meilleurs de cette apparition du matin."
+        },
+        "it": {
+          "title": "Massima elongazione di Mercurio",
+          "description": "Mercurio raggiunge la massima distanza angolare dal Sole, 22° a ovest. Cercalo basso a est prima dell'alba, di magnitudine 0,5. Mercurio non si allontana mai molto dal Sole: i giorni intorno a questa data sono i migliori di questa apparizione mattutina."
+        },
+        "pt-BR": {
+          "title": "Máxima elongação de Mercúrio",
+          "description": "Mercúrio atinge sua maior distância angular do Sol, 22° a oeste. Procure-o baixo no leste antes do nascer do sol, com magnitude 0,5. Mercúrio nunca se afasta muito do Sol, por isso os dias em torno desta data são os melhores desta aparição matutina."
+        },
+        "ru": {
+          "title": "Наибольшая элонгация Меркурия",
+          "description": "Меркурий достигает наибольшего углового удаления от Солнца — 22° к западу. Ищите его низко на востоке перед восходом Солнца; его блеск составляет 0,5 звёздной величины. Меркурий никогда не уходит далеко от Солнца, поэтому дни около этой даты — лучшие в этот период утренней видимости."
+        }
+      }
+    },
+    {
       "id": "earth_aphelion_2028",
       "baseId": "earth_aphelion",
       "titleKey": "event_earth_aphelion",
@@ -615,47 +951,47 @@
       "localizedStrings": {
         "en": {
           "title": "Earth at Aphelion",
-          "description": "Earth reaches its farthest point from the Sun (about 152.1 million km). Seasons are caused by axial tilt, not distance. In 2028 this happens on July 3 at 22:18 UTC."
+          "description": "Earth reaches its farthest point from the Sun (about 152.1 million km). Seasons are caused by axial tilt, not distance. In 2028 aphelion falls on July 3 at 22:18 UTC."
         },
         "ko": {
           "title": "지구 원일점",
-          "description": "지구가 태양으로부터 가장 먼 지점(약 1억 5,210만 km)에 도달합니다. 계절은 거리가 아닌 자전축 기울기에 의해 결정됩니다. 2028년에는 7월 3일 22:18(UTC)에 일어납니다."
+          "description": "지구가 태양으로부터 가장 먼 지점(약 1억 5,210만 km)에 도달합니다. 계절은 거리가 아닌 자전축 기울기에 의해 결정됩니다. 2028년의 원일점은 7월 3일 22:18(UTC)입니다."
         },
         "ja": {
           "title": "地球の遠日点",
-          "description": "地球が太陽から最も遠い点（約1億5,210万km）に到達します。季節は距離ではなく自転軸の傾きによって決まります。2028年は7月3日22:18(UTC)に起こります。"
+          "description": "地球が太陽から最も遠い点（約1億5,210万km）に到達します。季節は距離ではなく自転軸の傾きによって決まります。2028年の遠日点通過は7月3日 22:18（UTC）です。"
         },
         "zh-Hans": {
           "title": "地球远日点",
-          "description": "地球到达距太阳最远的点（约1.521亿公里）。季节由自转轴倾斜决定，而非距离。2028年发生在7月3日 22:18（UTC）。"
+          "description": "地球到达距太阳最远的点（约1.521亿公里）。季节由自转轴倾斜决定，而非距离。2028年的远日点出现在7月3日 22:18（UTC）。"
         },
         "zh-Hant": {
           "title": "地球遠日點",
-          "description": "地球到達距太陽最遠的點（約1.521億公里）。季節由自轉軸傾斜決定，而非距離。2028年發生在7月3日 22:18（UTC）。"
+          "description": "地球到達距太陽最遠的點（約1.521億公里）。季節由自轉軸傾斜決定，而非距離。2028年的遠日點出現在7月3日 22:18（UTC）。"
         },
         "de": {
           "title": "Erde im Aphel",
-          "description": "Die Erde erreicht ihren sonnenfernsten Punkt (ca. 152,1 Mio. km). Jahreszeiten werden durch die Achsneigung verursacht. 2028 ist es am 3. Juli um 22:18 UTC so weit."
+          "description": "Die Erde erreicht ihren sonnenfernsten Punkt (ca. 152,1 Mio. km). Jahreszeiten werden durch die Achsneigung verursacht. 2028 wird das Aphel am 3. Juli um 22:18 UTC erreicht."
         },
         "es": {
           "title": "Tierra en Afelio",
-          "description": "La Tierra alcanza su punto más lejano del Sol (unos 152,1 millones de km). Las estaciones son causadas por la inclinación axial. En 2028 ocurre el 3 de julio (22:18 UTC)."
+          "description": "La Tierra alcanza su punto más lejano del Sol (unos 152,1 millones de km). Las estaciones son causadas por la inclinación axial. En 2028 el afelio se produce el 3 de julio (22:18 UTC)."
         },
         "fr": {
           "title": "Terre à l'Aphélie",
-          "description": "La Terre atteint son point le plus éloigné du Soleil (environ 152,1 millions de km). Les saisons sont causées par l'inclinaison axiale. En 2028, cela se produit le 3 juillet (22:18 UTC)."
+          "description": "La Terre atteint son point le plus éloigné du Soleil (environ 152,1 millions de km). Les saisons sont causées par l'inclinaison axiale. En 2028, l'aphélie a lieu le 3 juillet (22:18 UTC)."
         },
         "it": {
           "title": "Terra all'Afelio",
-          "description": "La Terra raggiunge il punto più lontano dal Sole (circa 152,1 milioni di km). Le stagioni dipendono dall'inclinazione assiale. Nel 2028 avviene il 3 luglio (22:18 UTC)."
+          "description": "La Terra raggiunge il punto più lontano dal Sole (circa 152,1 milioni di km). Le stagioni dipendono dall'inclinazione assiale. Nel 2028 l'afelio avviene il 3 luglio (22:18 UTC)."
         },
         "pt-BR": {
           "title": "Terra no Afélio",
-          "description": "A Terra atinge seu ponto mais distante do Sol (cerca de 152,1 milhões de km). As estações são causadas pela inclinação axial. Em 2028, isso ocorre em 3 de julho (22:18 UTC)."
+          "description": "A Terra atinge seu ponto mais distante do Sol (cerca de 152,1 milhões de km). As estações são causadas pela inclinação axial. Em 2028, o afélio ocorre em 3 de julho (22:18 UTC)."
         },
         "ru": {
           "title": "Земля в афелии",
-          "description": "Земля достигает самой удалённой точки от Солнца (около 152,1 млн км). Времена года определяются наклоном оси. В 2028 году это происходит 3 июля (22:18 UTC)."
+          "description": "Земля достигает самой удалённой точки от Солнца (около 152,1 млн км). Времена года определяются наклоном оси. В 2028 году афелий приходится на 3 июля (22:18 UTC)."
         }
       }
     },
@@ -846,6 +1182,62 @@
       }
     },
     {
+      "id": "venus_greatest_elongation_2028_08",
+      "baseId": "venus_greatest_elongation",
+      "titleKey": "event_venus_greatest_elongation",
+      "descriptionKey": "event_venus_greatest_elongation_desc",
+      "category": "planetaryEvent",
+      "icon": "globe",
+      "date": "2028-08-10T15:00:00Z",
+      "source": "remote",
+      "localizedStrings": {
+        "en": {
+          "title": "Venus at Greatest Elongation",
+          "description": "Venus reaches its greatest angular distance from the Sun, 46° to the west. It rises well before dawn and shines as the brilliant morning star at magnitude −4.4 in Orion. Through a telescope its disc appears half-lit, like a tiny quarter Moon."
+        },
+        "ko": {
+          "title": "금성 서방 최대이각",
+          "description": "금성이 태양의 서쪽으로 46°까지 벌어지는 서방 최대이각입니다. 해 뜨기 한참 전에 떠올라 오리온자리에서 −4.4등급의 샛별로 빛납니다. 망원경으로 보면 반달처럼 절반만 밝은 모습입니다."
+        },
+        "ja": {
+          "title": "金星 西方最大離角",
+          "description": "金星が太陽の西側に46°離れる西方最大離角です。夜明けよりずっと前に昇り、オリオン座で−4.4等の明けの明星として輝きます。望遠鏡では半月のように半分だけ光って見えます。"
+        },
+        "zh-Hans": {
+          "title": "金星西大距",
+          "description": "金星到达西大距，位于太阳以西46°。它在黎明前很早就升起，作为−4.4等的启明星在猎户座闪耀。通过望远镜可以看到它像半个月亮一样只亮一半。"
+        },
+        "zh-Hant": {
+          "title": "金星西大距",
+          "description": "金星到達西大距，位於太陽以西46°。它在黎明前很早就升起，作為−4.4等的晨星在獵戶座閃耀。透過望遠鏡可以看到它像半個月亮一樣只亮一半。"
+        },
+        "de": {
+          "title": "Venus in größter Elongation",
+          "description": "Venus erreicht mit 46° westlich der Sonne ihren größten Winkelabstand. Sie geht lange vor der Morgendämmerung auf und strahlt als Morgenstern mit −4,4 mag im Orion. Im Teleskop erscheint ihre Scheibe halb beleuchtet wie ein kleiner Halbmond."
+        },
+        "es": {
+          "title": "Máxima elongación de Venus",
+          "description": "Venus alcanza su máxima separación angular del Sol, 46° al oeste. Sale mucho antes del amanecer y brilla como lucero del alba con magnitud −4,4 en Orión. Con telescopio su disco se ve iluminado a la mitad, como una diminuta Luna en cuarto."
+        },
+        "fr": {
+          "title": "Plus grande élongation de Vénus",
+          "description": "Vénus atteint son plus grand écart angulaire avec le Soleil, 46° à l'ouest. Elle se lève bien avant l'aube et brille comme étoile du matin à la magnitude −4,4 dans Orion. Au télescope, son disque apparaît à moitié éclairé, comme un petit quartier de Lune."
+        },
+        "it": {
+          "title": "Massima elongazione di Venere",
+          "description": "Venere raggiunge la massima distanza angolare dal Sole, 46° a ovest. Sorge molto prima dell'alba e brilla come stella del mattino di magnitudine −4,4 in Orione. Al telescopio il suo disco appare illuminato a metà, come una piccola mezzaluna."
+        },
+        "pt-BR": {
+          "title": "Máxima elongação de Vênus",
+          "description": "Vênus atinge sua maior distância angular do Sol, 46° a oeste. Nasce bem antes do amanhecer e brilha como estrela-d'alva com magnitude −4,4 em Órion. Ao telescópio, seu disco aparece iluminado pela metade, como uma pequena meia-lua."
+        },
+        "ru": {
+          "title": "Наибольшая элонгация Венеры",
+          "description": "Венера достигает наибольшего углового удаления от Солнца — 46° к западу. Она восходит задолго до рассвета и сияет как утренняя звезда с блеском −4,4 звёздной величины в созвездии Ориона. В телескоп её диск виден освещённым наполовину, как крошечная Луна в четверти."
+        }
+      }
+    },
+    {
       "id": "perseids_2028",
       "baseId": "perseids",
       "titleKey": "event_perseids",
@@ -871,7 +1263,7 @@
         },
         "ja": {
           "title": "ペルセウス座流星群",
-          "description": "最も人気のある流星群で、8月に1時間あたり最大110個の明るい流星がピークを迎えます。2028年の極大は8月12日14:29(UTC)頃で、月の満ち具合は59%です。月明かりで暗い流星は見えにくくなります。"
+          "description": "最も人気のある流星群で、8月に1時間あたり最大110個の明るい流星がピークを迎えます。2028年の極大は8月12日 14:29（UTC）頃で、月の満ち具合は59%です。月明かりで暗い流星は見えにくくなります。"
         },
         "zh-Hans": {
           "title": "英仙座流星雨",
@@ -887,23 +1279,79 @@
         },
         "es": {
           "title": "Lluvia de Perseidas",
-          "description": "La lluvia más popular, con hasta 110 meteoros brillantes por hora en agosto. En 2028 el máximo llega el 12 de agosto (14:29 UTC), con la Luna iluminada al 59 %. La luz de la Luna ocultará los meteoros más débiles."
+          "description": "La lluvia más popular, con hasta 110 meteoros brillantes por hora en agosto. En 2028 el máximo llega el 12 de agosto (aprox. 14:29 UTC), con la Luna iluminada al 59 %. La luz de la Luna ocultará los meteoros más débiles."
         },
         "fr": {
           "title": "Pluie des Perséides",
-          "description": "La pluie la plus populaire, avec jusqu'à 110 météores brillants par heure en août. En 2028, le maximum a lieu le 12 août (14:29 UTC), avec une Lune éclairée à 59 %. Le clair de Lune masquera les météores les plus faibles."
+          "description": "La pluie la plus populaire, avec jusqu'à 110 météores brillants par heure en août. En 2028, le maximum a lieu le 12 août (vers 14:29 UTC), avec une Lune éclairée à 59 %. Le clair de lune masquera les météores les plus faibles."
         },
         "it": {
           "title": "Sciame delle Perseidi",
-          "description": "Lo sciame più popolare, con fino a 110 meteore luminose all'ora in agosto. Nel 2028 il picco cade il 12 agosto (14:29 UTC), con la Luna illuminata al 59%. La luce della Luna nasconderà le meteore più deboli."
+          "description": "Lo sciame più popolare, con fino a 110 meteore luminose all'ora in agosto. Nel 2028 il picco cade il 12 agosto (circa 14:29 UTC); illuminazione della Luna: 59%. La luce della Luna nasconderà le meteore più deboli."
         },
         "pt-BR": {
           "title": "Chuva de Perseidas",
-          "description": "A chuva mais popular, com até 110 meteoros brilhantes por hora em agosto. Em 2028, o pico ocorre em 12 de agosto (14:29 UTC), com a Lua 59% iluminada. O luar esconderá os meteoros mais fracos."
+          "description": "A chuva mais popular, com até 110 meteoros brilhantes por hora em agosto. Em 2028, o pico ocorre em 12 de agosto (aprox. 14:29 UTC), com a Lua 59% iluminada. O luar esconderá os meteoros mais fracos."
         },
         "ru": {
           "title": "Метеорный поток Персеиды",
-          "description": "Самый популярный метеорный поток, до 110 ярких метеоров в час в августе. В 2028 году максимум приходится на 12 августа (14:29 UTC), Луна освещена на 59 %. Лунный свет скроет слабые метеоры."
+          "description": "Самый популярный метеорный поток, до 110 ярких метеоров в час в августе. В 2028 году максимум приходится на 12 августа (около 14:29 UTC); Луна освещена на 59%. Лунный свет скроет слабые метеоры."
+        }
+      }
+    },
+    {
+      "id": "mercury_greatest_elongation_2028_09",
+      "baseId": "mercury_greatest_elongation",
+      "titleKey": "event_mercury_greatest_elongation",
+      "descriptionKey": "event_mercury_greatest_elongation_desc",
+      "category": "planetaryEvent",
+      "icon": "globe",
+      "date": "2028-09-06T09:00:00Z",
+      "source": "remote",
+      "localizedStrings": {
+        "en": {
+          "title": "Mercury at Greatest Elongation",
+          "description": "Mercury reaches its greatest angular distance from the Sun, 27° to the east. Look for it low in the west soon after sunset, shining at magnitude 0.2. Mercury never strays far from the Sun, so the days around this date are the best of this evening appearance."
+        },
+        "ko": {
+          "title": "수성 동방 최대이각",
+          "description": "수성이 태양의 동쪽으로 27°까지 벌어지는 동방 최대이각입니다. 해가 진 직후 서쪽 낮은 하늘에서 0.2등급으로 빛납니다. 수성은 늘 태양 가까이에 있어, 이 무렵 며칠이 이번 저녁 하늘에서 수성을 보기에 가장 좋은 때입니다."
+        },
+        "ja": {
+          "title": "水星 東方最大離角",
+          "description": "水星が太陽の東側に27°離れる東方最大離角です。日没直後の西の低い空に0.2等で輝きます。水星はいつも太陽の近くにあるため、この前後の数日が今回の夕方の空で水星を見る好機です。"
+        },
+        "zh-Hans": {
+          "title": "水星东大距",
+          "description": "水星到达东大距，位于太阳以东27°。日落后不久可在西方低空看到它，亮度为0.2等。水星总是离太阳很近，这前后几天是本次黄昏观测水星的最佳时机。"
+        },
+        "zh-Hant": {
+          "title": "水星東大距",
+          "description": "水星到達東大距，位於太陽以東27°。日落後不久可在西方低空看到它，亮度為0.2等。水星總是離太陽很近，這前後幾天是本次黃昏觀測水星的最佳時機。"
+        },
+        "de": {
+          "title": "Merkur in größter Elongation",
+          "description": "Merkur erreicht mit 27° östlich der Sonne seinen größten Winkelabstand. Er steht kurz nach Sonnenuntergang tief im Westen und leuchtet mit 0,2 mag. Merkur entfernt sich nie weit von der Sonne; die Tage um dieses Datum sind die besten dieser Abendsichtbarkeit."
+        },
+        "es": {
+          "title": "Máxima elongación de Mercurio",
+          "description": "Mercurio alcanza su máxima separación angular del Sol, 27° al este. Búscalo bajo en el oeste poco después de la puesta del Sol, con magnitud 0,2. Mercurio nunca se aleja mucho del Sol, así que los días en torno a esta fecha son los mejores de esta aparición vespertina."
+        },
+        "fr": {
+          "title": "Plus grande élongation de Mercure",
+          "description": "Mercure atteint son plus grand écart angulaire avec le Soleil, 27° à l'est. Cherchez la planète bas à l'ouest peu après le coucher du Soleil, à la magnitude 0,2. Mercure ne s'éloigne jamais beaucoup du Soleil : les jours autour de cette date sont les meilleurs de cette apparition du soir."
+        },
+        "it": {
+          "title": "Massima elongazione di Mercurio",
+          "description": "Mercurio raggiunge la massima distanza angolare dal Sole, 27° a est. Cercalo basso a ovest poco dopo il tramonto, di magnitudine 0,2. Mercurio non si allontana mai molto dal Sole: i giorni intorno a questa data sono i migliori di questa apparizione serale."
+        },
+        "pt-BR": {
+          "title": "Máxima elongação de Mercúrio",
+          "description": "Mercúrio atinge sua maior distância angular do Sol, 27° a leste. Procure-o baixo no oeste logo após o pôr do sol, com magnitude 0,2. Mercúrio nunca se afasta muito do Sol, por isso os dias em torno desta data são os melhores desta aparição vespertina."
+        },
+        "ru": {
+          "title": "Наибольшая элонгация Меркурия",
+          "description": "Меркурий достигает наибольшего углового удаления от Солнца — 27° к востоку. Ищите его низко на западе вскоре после захода Солнца; его блеск составляет 0,2 звёздной величины. Меркурий никогда не уходит далеко от Солнца, поэтому дни около этой даты — лучшие в этот период вечерней видимости."
         }
       }
     },
@@ -927,7 +1375,7 @@
         },
         "ja": {
           "title": "秋分",
-          "description": "世界中で昼と夜の長さがほぼ等しくなり、北半球の秋の始まりを示します。2028年は9月22日11:45(UTC)に起こります。"
+          "description": "世界中で昼と夜の長さがほぼ等しくなり、北半球の秋の始まりを示します。2028年は9月22日 11:45（UTC）に起こります。"
         },
         "zh-Hans": {
           "title": "秋分",
@@ -1020,6 +1468,62 @@
       }
     },
     {
+      "id": "mercury_greatest_elongation_2028_10",
+      "baseId": "mercury_greatest_elongation",
+      "titleKey": "event_mercury_greatest_elongation",
+      "descriptionKey": "event_mercury_greatest_elongation_desc",
+      "category": "planetaryEvent",
+      "icon": "globe",
+      "date": "2028-10-17T23:00:00Z",
+      "source": "remote",
+      "localizedStrings": {
+        "en": {
+          "title": "Mercury at Greatest Elongation",
+          "description": "Mercury reaches its greatest angular distance from the Sun, 18° to the west. Look for it low in the east before sunrise, shining at magnitude −0.5. Mercury never strays far from the Sun, so the days around this date are the best of this morning appearance."
+        },
+        "ko": {
+          "title": "수성 서방 최대이각",
+          "description": "수성이 태양의 서쪽으로 18°까지 벌어지는 서방 최대이각입니다. 해 뜨기 전 동쪽 낮은 하늘에서 −0.5등급으로 빛납니다. 수성은 늘 태양 가까이에 있어, 이 무렵 며칠이 이번 새벽 하늘에서 수성을 보기에 가장 좋은 때입니다."
+        },
+        "ja": {
+          "title": "水星 西方最大離角",
+          "description": "水星が太陽の西側に18°離れる西方最大離角です。日の出前の東の低い空に−0.5等で輝きます。水星はいつも太陽の近くにあるため、この前後の数日が今回の明け方の空で水星を見る好機です。"
+        },
+        "zh-Hans": {
+          "title": "水星西大距",
+          "description": "水星到达西大距，位于太阳以西18°。日出前可在东方低空看到它，亮度为−0.5等。水星总是离太阳很近，这前后几天是本次清晨观测水星的最佳时机。"
+        },
+        "zh-Hant": {
+          "title": "水星西大距",
+          "description": "水星到達西大距，位於太陽以西18°。日出前可在東方低空看到它，亮度為−0.5等。水星總是離太陽很近，這前後幾天是本次清晨觀測水星的最佳時機。"
+        },
+        "de": {
+          "title": "Merkur in größter Elongation",
+          "description": "Merkur erreicht mit 18° westlich der Sonne seinen größten Winkelabstand. Er steht vor Sonnenaufgang tief im Osten und leuchtet mit −0,5 mag. Merkur entfernt sich nie weit von der Sonne; die Tage um dieses Datum sind die besten dieser Morgensichtbarkeit."
+        },
+        "es": {
+          "title": "Máxima elongación de Mercurio",
+          "description": "Mercurio alcanza su máxima separación angular del Sol, 18° al oeste. Búscalo bajo en el este antes del amanecer, con magnitud −0,5. Mercurio nunca se aleja mucho del Sol, así que los días en torno a esta fecha son los mejores de esta aparición matutina."
+        },
+        "fr": {
+          "title": "Plus grande élongation de Mercure",
+          "description": "Mercure atteint son plus grand écart angulaire avec le Soleil, 18° à l'ouest. Cherchez la planète bas à l'est avant le lever du Soleil, à la magnitude −0,5. Mercure ne s'éloigne jamais beaucoup du Soleil : les jours autour de cette date sont les meilleurs de cette apparition du matin."
+        },
+        "it": {
+          "title": "Massima elongazione di Mercurio",
+          "description": "Mercurio raggiunge la massima distanza angolare dal Sole, 18° a ovest. Cercalo basso a est prima dell'alba, di magnitudine −0,5. Mercurio non si allontana mai molto dal Sole: i giorni intorno a questa data sono i migliori di questa apparizione mattutina."
+        },
+        "pt-BR": {
+          "title": "Máxima elongação de Mercúrio",
+          "description": "Mercúrio atinge sua maior distância angular do Sol, 18° a oeste. Procure-o baixo no leste antes do nascer do sol, com magnitude −0,5. Mercúrio nunca se afasta muito do Sol, por isso os dias em torno desta data são os melhores desta aparição matutina."
+        },
+        "ru": {
+          "title": "Наибольшая элонгация Меркурия",
+          "description": "Меркурий достигает наибольшего углового удаления от Солнца — 18° к западу. Ищите его низко на востоке перед восходом Солнца; его блеск составляет −0,5 звёздной величины. Меркурий никогда не уходит далеко от Солнца, поэтому дни около этой даты — лучшие в этот период утренней видимости."
+        }
+      }
+    },
+    {
       "id": "orionids_2028",
       "baseId": "orionids",
       "titleKey": "event_orionids",
@@ -1045,7 +1549,7 @@
         },
         "ja": {
           "title": "オリオン座流星群",
-          "description": "ハレー彗星の残骸による流星群で、10月に1時間あたり約20個の高速流星が出現します。2028年の極大は10月21日06:40(UTC)頃で、月の満ち具合は13%です。空が暗く、観測条件は良好です。"
+          "description": "ハレー彗星の残骸による流星群で、10月に1時間あたり約20個の高速流星が出現します。2028年の極大は10月21日 06:40（UTC）頃で、月の満ち具合は13%です。空が暗く、観測条件は良好です。"
         },
         "zh-Hans": {
           "title": "猎户座流星雨",
@@ -1061,23 +1565,23 @@
         },
         "es": {
           "title": "Lluvia de Oriónidas",
-          "description": "Otra lluvia de los restos del cometa Halley, produciendo unos 20 meteoros rápidos por hora en octubre. En 2028 el máximo llega el 21 de octubre (06:40 UTC), con la Luna iluminada al 13 %. El cielo oscuro ofrece buenas condiciones."
+          "description": "Otra lluvia de los restos del cometa Halley, produciendo unos 20 meteoros rápidos por hora en octubre. En 2028 el máximo llega el 21 de octubre (aprox. 06:40 UTC), con la Luna iluminada al 13 %. El cielo oscuro ofrece buenas condiciones."
         },
         "fr": {
           "title": "Pluie des Orionides",
-          "description": "Autre pluie issue des débris de la comète de Halley, avec environ 20 météores rapides par heure en octobre. En 2028, le maximum a lieu le 21 octobre (06:40 UTC), avec une Lune éclairée à 13 %. Le ciel sombre offre de bonnes conditions."
+          "description": "Autre pluie issue des débris de la comète de Halley, avec environ 20 météores rapides par heure en octobre. En 2028, le maximum a lieu le 21 octobre (vers 06:40 UTC), avec une Lune éclairée à 13 %. Le ciel sombre offre de bonnes conditions."
         },
         "it": {
           "title": "Sciame delle Orionidi",
-          "description": "Un altro sciame dai detriti della cometa di Halley, con circa 20 meteore veloci all'ora in ottobre. Nel 2028 il picco cade il 21 ottobre (06:40 UTC), con la Luna illuminata al 13%. Il cielo buio offre buone condizioni."
+          "description": "Un altro sciame dai detriti della cometa di Halley, con circa 20 meteore veloci all'ora in ottobre. Nel 2028 il picco cade il 21 ottobre (circa 06:40 UTC); illuminazione della Luna: 13%. Il cielo buio offre buone condizioni."
         },
         "pt-BR": {
           "title": "Chuva de Orionídeas",
-          "description": "Outra chuva dos detritos do cometa Halley, produzindo cerca de 20 meteoros rápidos por hora em outubro. Em 2028, o pico ocorre em 21 de outubro (06:40 UTC), com a Lua 13% iluminada. O céu escuro oferece boas condições."
+          "description": "Outra chuva dos detritos do cometa Halley, produzindo cerca de 20 meteoros rápidos por hora em outubro. Em 2028, o pico ocorre em 21 de outubro (aprox. 06:40 UTC), com a Lua 13% iluminada. O céu escuro oferece boas condições."
         },
         "ru": {
           "title": "Метеорный поток Ориониды",
-          "description": "Ещё один поток от остатков кометы Галлея, около 20 быстрых метеоров в час в октябре. В 2028 году максимум приходится на 21 октября (06:40 UTC), Луна освещена на 13 %. Тёмное небо создаёт хорошие условия для наблюдений."
+          "description": "Ещё один поток от остатков кометы Галлея, около 20 быстрых метеоров в час в октябре. В 2028 году максимум приходится на 21 октября (около 06:40 UTC); Луна освещена на 13%. Тёмное небо создаёт хорошие условия для наблюдений."
         }
       }
     },
@@ -1275,7 +1779,7 @@
         },
         "ja": {
           "title": "しし座流星群",
-          "description": "周期的な流星嵐で知られています。通常は1時間あたり15個ですが、嵐の際は数千個になることがあります。2028年の極大は11月17日12:01(UTC)頃で、月の満ち具合は1%です。空が暗く、観測条件は良好です。"
+          "description": "周期的な流星嵐で知られています。通常は1時間あたり15個ですが、嵐の際は数千個になることがあります。2028年の極大は11月17日 12:01（UTC）頃で、月の満ち具合は1%です。空が暗く、観測条件は良好です。"
         },
         "zh-Hans": {
           "title": "狮子座流星雨",
@@ -1291,23 +1795,23 @@
         },
         "es": {
           "title": "Lluvia de Leónidas",
-          "description": "Conocida por tormentas periódicas. Normalmente 15 meteoros por hora, pero puede producir miles. En 2028 el máximo llega el 17 de noviembre (12:01 UTC), con la Luna iluminada al 1 %. El cielo oscuro ofrece buenas condiciones."
+          "description": "Conocida por tormentas periódicas. Normalmente 15 meteoros por hora, pero puede producir miles. En 2028 el máximo llega el 17 de noviembre (aprox. 12:01 UTC), con la Luna iluminada al 1 %. El cielo oscuro ofrece buenas condiciones."
         },
         "fr": {
           "title": "Pluie des Léonides",
-          "description": "Connue pour ses tempêtes périodiques. Normalement 15 météores par heure, mais peut en produire des milliers. En 2028, le maximum a lieu le 17 novembre (12:01 UTC), avec une Lune éclairée à 1 %. Le ciel sombre offre de bonnes conditions."
+          "description": "Connue pour ses tempêtes périodiques. Normalement 15 météores par heure, mais peut en produire des milliers. En 2028, le maximum a lieu le 17 novembre (vers 12:01 UTC), avec une Lune éclairée à 1 %. Le ciel sombre offre de bonnes conditions."
         },
         "it": {
           "title": "Sciame delle Leonidi",
-          "description": "Noto per le tempeste meteoriche periodiche. Normalmente 15 meteore all'ora, ma può produrne migliaia. Nel 2028 il picco cade il 17 novembre (12:01 UTC), con la Luna illuminata al 1%. Il cielo buio offre buone condizioni."
+          "description": "Noto per le tempeste meteoriche periodiche. Normalmente 15 meteore all'ora, ma può produrne migliaia. Nel 2028 il picco cade il 17 novembre (circa 12:01 UTC); illuminazione della Luna: 1%. Il cielo buio offre buone condizioni."
         },
         "pt-BR": {
           "title": "Chuva de Leônidas",
-          "description": "Conhecida por tempestades periódicas. Normalmente 15 meteoros por hora, mas pode produzir milhares. Em 2028, o pico ocorre em 17 de novembro (12:01 UTC), com a Lua 1% iluminada. O céu escuro oferece boas condições."
+          "description": "Conhecida por tempestades periódicas. Normalmente 15 meteoros por hora, mas pode produzir milhares. Em 2028, o pico ocorre em 17 de novembro (aprox. 12:01 UTC), com a Lua 1% iluminada. O céu escuro oferece boas condições."
         },
         "ru": {
           "title": "Метеорный поток Леониды",
-          "description": "Известен периодическими метеорными бурями. Обычно 15 метеоров в час, но может достигать тысяч. В 2028 году максимум приходится на 17 ноября (12:01 UTC), Луна освещена на 1 %. Тёмное небо создаёт хорошие условия для наблюдений."
+          "description": "Известен периодическими метеорными бурями. Обычно 15 метеоров в час, но может достигать тысяч. В 2028 году максимум приходится на 17 ноября (около 12:01 UTC); Луна освещена на 1%. Тёмное небо создаёт хорошие условия для наблюдений."
         }
       }
     },
@@ -1393,7 +1897,7 @@
         },
         "ja": {
           "title": "ふたご座流星群",
-          "description": "年間最強の流星群で、12月に1時間あたり最大150個の多色の流星が出現します。2028年の極大は12月14日01:58(UTC)頃で、月の満ち具合は5%です。空が暗く、観測条件は良好です。"
+          "description": "年間最強の流星群で、12月に1時間あたり最大150個の多色の流星が出現します。2028年の極大は12月14日 01:58（UTC）頃で、月の満ち具合は5%です。空が暗く、観測条件は良好です。"
         },
         "zh-Hans": {
           "title": "双子座流星雨",
@@ -1409,23 +1913,23 @@
         },
         "es": {
           "title": "Lluvia de Gemínidas",
-          "description": "La lluvia más intensa del año, con hasta 150 meteoros multicolores por hora en diciembre. En 2028 el máximo llega el 14 de diciembre (01:58 UTC), con la Luna iluminada al 5 %. El cielo oscuro ofrece buenas condiciones."
+          "description": "La lluvia más intensa del año, con hasta 150 meteoros multicolores por hora en diciembre. En 2028 el máximo llega el 14 de diciembre (aprox. 01:58 UTC), con la Luna iluminada al 5 %. El cielo oscuro ofrece buenas condiciones."
         },
         "fr": {
           "title": "Pluie des Géminides",
-          "description": "La pluie la plus intense de l'année, avec jusqu'à 150 météores multicolores par heure en décembre. En 2028, le maximum a lieu le 14 décembre (01:58 UTC), avec une Lune éclairée à 5 %. Le ciel sombre offre de bonnes conditions."
+          "description": "La pluie la plus intense de l'année, avec jusqu'à 150 météores multicolores par heure en décembre. En 2028, le maximum a lieu le 14 décembre (vers 01:58 UTC), avec une Lune éclairée à 5 %. Le ciel sombre offre de bonnes conditions."
         },
         "it": {
           "title": "Sciame delle Geminidi",
-          "description": "Lo sciame più intenso dell'anno, con fino a 150 meteore multicolori all'ora in dicembre. Nel 2028 il picco cade il 14 dicembre (01:58 UTC), con la Luna illuminata al 5%. Il cielo buio offre buone condizioni."
+          "description": "Lo sciame più intenso dell'anno, con fino a 150 meteore multicolori all'ora in dicembre. Nel 2028 il picco cade il 14 dicembre (circa 01:58 UTC); illuminazione della Luna: 5%. Il cielo buio offre buone condizioni."
         },
         "pt-BR": {
           "title": "Chuva de Geminídeas",
-          "description": "A chuva mais intensa do ano, com até 150 meteoros multicoloridos por hora em dezembro. Em 2028, o pico ocorre em 14 de dezembro (01:58 UTC), com a Lua 5% iluminada. O céu escuro oferece boas condições."
+          "description": "A chuva mais intensa do ano, com até 150 meteoros multicoloridos por hora em dezembro. Em 2028, o pico ocorre em 14 de dezembro (aprox. 01:58 UTC), com a Lua 5% iluminada. O céu escuro oferece boas condições."
         },
         "ru": {
           "title": "Метеорный поток Геминиды",
-          "description": "Сильнейший метеорный поток года, до 150 разноцветных метеоров в час в декабре. В 2028 году максимум приходится на 14 декабря (01:58 UTC), Луна освещена на 5 %. Тёмное небо создаёт хорошие условия для наблюдений."
+          "description": "Сильнейший метеорный поток года, до 150 разноцветных метеоров в час в декабре. В 2028 году максимум приходится на 14 декабря (около 01:58 UTC); Луна освещена на 5%. Тёмное небо создаёт хорошие условия для наблюдений."
         }
       }
     },
@@ -1449,7 +1953,7 @@
         },
         "ja": {
           "title": "冬至",
-          "description": "北半球で最も昼が短い日で、地球の自転軸が太陽から最も遠ざかっている時です。2028年は12月21日08:20(UTC)に起こります。"
+          "description": "北半球で最も昼が短い日で、地球の自転軸が太陽から最も遠ざかっている時です。2028年は12月21日 08:20（UTC）に起こります。"
         },
         "zh-Hans": {
           "title": "冬至",
@@ -1544,6 +2048,62 @@
         "ru": {
           "title": "Метеорный поток Урсиды",
           "description": "Небольшой поток, исходящий из созвездия Малой Медведицы вблизи зимнего солнцестояния, с примерно 10 метеорами в час в максимуме. В 2028 году растущая Луна, освещённая на 36 %, заходит до полуночи, и остаток ночи небо тёмное."
+        }
+      }
+    },
+    {
+      "id": "mercury_greatest_elongation_2028_12",
+      "baseId": "mercury_greatest_elongation",
+      "titleKey": "event_mercury_greatest_elongation",
+      "descriptionKey": "event_mercury_greatest_elongation_desc",
+      "category": "planetaryEvent",
+      "icon": "globe",
+      "date": "2028-12-31T00:00:00Z",
+      "source": "remote",
+      "localizedStrings": {
+        "en": {
+          "title": "Mercury at Greatest Elongation",
+          "description": "Mercury reaches its greatest angular distance from the Sun, 20° to the east. Look for it low in the west soon after sunset, shining at magnitude −0.5. Mercury never strays far from the Sun, so the days around this date are the best of this evening appearance."
+        },
+        "ko": {
+          "title": "수성 동방 최대이각",
+          "description": "수성이 태양의 동쪽으로 20°까지 벌어지는 동방 최대이각입니다. 해가 진 직후 서쪽 낮은 하늘에서 −0.5등급으로 빛납니다. 수성은 늘 태양 가까이에 있어, 이 무렵 며칠이 이번 저녁 하늘에서 수성을 보기에 가장 좋은 때입니다."
+        },
+        "ja": {
+          "title": "水星 東方最大離角",
+          "description": "水星が太陽の東側に20°離れる東方最大離角です。日没直後の西の低い空に−0.5等で輝きます。水星はいつも太陽の近くにあるため、この前後の数日が今回の夕方の空で水星を見る好機です。"
+        },
+        "zh-Hans": {
+          "title": "水星东大距",
+          "description": "水星到达东大距，位于太阳以东20°。日落后不久可在西方低空看到它，亮度为−0.5等。水星总是离太阳很近，这前后几天是本次黄昏观测水星的最佳时机。"
+        },
+        "zh-Hant": {
+          "title": "水星東大距",
+          "description": "水星到達東大距，位於太陽以東20°。日落後不久可在西方低空看到它，亮度為−0.5等。水星總是離太陽很近，這前後幾天是本次黃昏觀測水星的最佳時機。"
+        },
+        "de": {
+          "title": "Merkur in größter Elongation",
+          "description": "Merkur erreicht mit 20° östlich der Sonne seinen größten Winkelabstand. Er steht kurz nach Sonnenuntergang tief im Westen und leuchtet mit −0,5 mag. Merkur entfernt sich nie weit von der Sonne; die Tage um dieses Datum sind die besten dieser Abendsichtbarkeit."
+        },
+        "es": {
+          "title": "Máxima elongación de Mercurio",
+          "description": "Mercurio alcanza su máxima separación angular del Sol, 20° al este. Búscalo bajo en el oeste poco después de la puesta del Sol, con magnitud −0,5. Mercurio nunca se aleja mucho del Sol, así que los días en torno a esta fecha son los mejores de esta aparición vespertina."
+        },
+        "fr": {
+          "title": "Plus grande élongation de Mercure",
+          "description": "Mercure atteint son plus grand écart angulaire avec le Soleil, 20° à l'est. Cherchez la planète bas à l'ouest peu après le coucher du Soleil, à la magnitude −0,5. Mercure ne s'éloigne jamais beaucoup du Soleil : les jours autour de cette date sont les meilleurs de cette apparition du soir."
+        },
+        "it": {
+          "title": "Massima elongazione di Mercurio",
+          "description": "Mercurio raggiunge la massima distanza angolare dal Sole, 20° a est. Cercalo basso a ovest poco dopo il tramonto, di magnitudine −0,5. Mercurio non si allontana mai molto dal Sole: i giorni intorno a questa data sono i migliori di questa apparizione serale."
+        },
+        "pt-BR": {
+          "title": "Máxima elongação de Mercúrio",
+          "description": "Mercúrio atinge sua maior distância angular do Sol, 20° a leste. Procure-o baixo no oeste logo após o pôr do sol, com magnitude −0,5. Mercúrio nunca se afasta muito do Sol, por isso os dias em torno desta data são os melhores desta aparição vespertina."
+        },
+        "ru": {
+          "title": "Наибольшая элонгация Меркурия",
+          "description": "Меркурий достигает наибольшего углового удаления от Солнца — 20° к востоку. Ищите его низко на западе вскоре после захода Солнца; его блеск составляет −0,5 звёздной величины. Меркурий никогда не уходит далеко от Солнца, поэтому дни около этой даты — лучшие в этот период вечерней видимости."
         }
       }
     },

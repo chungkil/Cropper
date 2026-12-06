@@ -28,15 +28,15 @@
         },
         "ja": {
           "title": "しぶんぎ座流星群",
-          "description": "1月初旬にピークを迎える最も強い年間流星群の一つで、1時間あたり最大80個の流星が観測されます。2026年の極大は1月3日21:16(UTC)頃で、月の満ち具合は100%です。明るい月明かりが、明るい流星以外をかき消します。"
+          "description": "1月初旬にピークを迎える最も強い年間流星群の一つで、1時間あたり最大80個の流星が観測されます。2026年の極大は1月3日 21:16（UTC）頃で、月の満ち具合は100%です。明るい月明かりのため、特に明るい流星以外は見えにくくなります。"
         },
         "zh-Hans": {
           "title": "象限仪座流星雨",
-          "description": "一月初达到峰值的最强年度流星雨之一，每小时最多可观测80颗流星。2026年极大出现在1月3日 21:16（UTC）前后，月面被照亮100%。明亮的月光会盖过除最亮流星以外的大部分。"
+          "description": "一月初达到峰值的最强年度流星雨之一，每小时最多可观测80颗流星。2026年极大出现在1月3日 21:16（UTC）前后，月面被照亮100%。明亮的月光会掩盖除最亮的几颗以外的大部分流星。"
         },
         "zh-Hant": {
           "title": "象限儀座流星雨",
-          "description": "一月初達到峰值的最強年度流星雨之一，每小時最多可觀測80顆流星。2026年極大出現在1月3日 21:16（UTC）前後，月面被照亮100%。明亮的月光會蓋過除最亮流星以外的大部分。"
+          "description": "一月初達到峰值的最強年度流星雨之一，每小時最多可觀測80顆流星。2026年極大出現在1月3日 21:16（UTC）前後，月面被照亮100%。明亮的月光會掩蓋除最亮的幾顆以外的大部分流星。"
         },
         "de": {
           "title": "Quadrantiden-Meteorschauer",
@@ -44,23 +44,23 @@
         },
         "es": {
           "title": "Lluvia de Cuadrántidas",
-          "description": "Una de las lluvias más intensas, con hasta 80 meteoros por hora a principios de enero. En 2026 el máximo llega el 3 de enero (21:16 UTC), con la Luna iluminada al 100 %. La intensa luz de la Luna oculta todos los meteoros menos los más brillantes."
+          "description": "Una de las lluvias más intensas, con hasta 80 meteoros por hora a principios de enero. En 2026 el máximo llega el 3 de enero (aprox. 21:16 UTC), con la Luna iluminada al 100 %. La intensa luz de la Luna oculta todos los meteoros menos los más brillantes."
         },
         "fr": {
           "title": "Pluie des Quadrantides",
-          "description": "L'une des pluies annuelles les plus intenses, avec jusqu'à 80 météores par heure début janvier. En 2026, le maximum a lieu le 3 janvier (21:16 UTC), avec une Lune éclairée à 100 %. Le vif clair de Lune efface tous les météores sauf les plus brillants."
+          "description": "L'une des pluies annuelles les plus intenses, avec jusqu'à 80 météores par heure début janvier. En 2026, le maximum a lieu le 3 janvier (vers 21:16 UTC), avec une Lune éclairée à 100 %. L'éclat de la Lune efface tous les météores, sauf les plus brillants."
         },
         "it": {
           "title": "Sciame delle Quadrantidi",
-          "description": "Uno degli sciami annuali più intensi, con fino a 80 meteore all'ora a inizio gennaio. Nel 2026 il picco cade il 3 gennaio (21:16 UTC), con la Luna illuminata al 100%. La luce intensa della Luna cancella tutte le meteore tranne le più luminose."
+          "description": "Uno degli sciami annuali più intensi, con fino a 80 meteore all'ora a inizio gennaio. Nel 2026 il picco cade il 3 gennaio (circa 21:16 UTC); illuminazione della Luna: 100%. La luce intensa della Luna cancella tutte le meteore tranne le più luminose."
         },
         "pt-BR": {
           "title": "Chuva de Quadrântidas",
-          "description": "Uma das chuvas anuais mais intensas, com até 80 meteoros por hora no início de janeiro. Em 2026, o pico ocorre em 3 de janeiro (21:16 UTC), com a Lua 100% iluminada. O luar intenso ofusca todos os meteoros, exceto os mais brilhantes."
+          "description": "Uma das chuvas anuais mais intensas, com até 80 meteoros por hora no início de janeiro. Em 2026, o pico ocorre em 3 de janeiro (aprox. 21:16 UTC), com a Lua 100% iluminada. O luar intenso ofusca todos os meteoros, exceto os mais brilhantes."
         },
         "ru": {
           "title": "Метеорный поток Квадрантиды",
-          "description": "Один из самых мощных ежегодных метеорных потоков, до 80 метеоров в час в начале января. В 2026 году максимум приходится на 3 января (21:16 UTC), Луна освещена на 100 %. Яркий лунный свет затмевает все метеоры, кроме самых ярких."
+          "description": "Один из самых мощных ежегодных метеорных потоков, до 80 метеоров в час в начале января. В 2026 году максимум приходится на 3 января (около 21:16 UTC); Луна освещена на 100%. Яркий лунный свет затмевает все метеоры, кроме самых ярких."
         }
       }
     },
@@ -84,7 +84,7 @@
         },
         "ja": {
           "title": "地球の近日点",
-          "description": "地球が太陽に最も近い点（約1億4,710万km）に到達し、遠日点より約500万km近くなります。2026年は1月3日17:15(UTC)に起こります。"
+          "description": "地球が太陽に最も近い点（約1億4,710万km）に到達し、遠日点より約500万km近くなります。2026年は1月3日 17:15（UTC）に起こります。"
         },
         "zh-Hans": {
           "title": "地球近日点",
@@ -319,7 +319,7 @@
         },
         "ja": {
           "title": "春分",
-          "description": "太陽が天の赤道を北向きに横切る瞬間で、北半球の春の始まりを示します。2026年は3月20日14:46(UTC)に起こります。"
+          "description": "太陽が天の赤道を北向きに横切る瞬間で、北半球の春の始まりを示します。2026年は3月20日 14:46（UTC）に起こります。"
         },
         "zh-Hans": {
           "title": "春分",
@@ -381,7 +381,7 @@
         },
         "ja": {
           "title": "こと座流星群",
-          "description": "2,700年間観測されてきた最も古い流星群の一つで、1時間あたり約18個の流星が出現します。2026年の極大は4月22日19:37(UTC)頃で、月の満ち具合は36%です。月明かりで暗い流星は見えにくくなります。"
+          "description": "2,700年間観測されてきた最も古い流星群の一つで、1時間あたり約18個の流星が出現します。2026年の極大は4月22日 19:37（UTC）頃で、月の満ち具合は36%です。月明かりで暗い流星は見えにくくなります。"
         },
         "zh-Hans": {
           "title": "天琴座流星雨",
@@ -397,23 +397,23 @@
         },
         "es": {
           "title": "Lluvia de Líridas",
-          "description": "Una de las lluvias más antiguas conocidas, observada durante 2.700 años. Produce unas 18 meteoros por hora. En 2026 el máximo llega el 22 de abril (19:37 UTC), con la Luna iluminada al 36 %. La luz de la Luna ocultará los meteoros más débiles."
+          "description": "Una de las lluvias más antiguas conocidas, observada durante 2.700 años. Produce unas 18 meteoros por hora. En 2026 el máximo llega el 22 de abril (aprox. 19:37 UTC), con la Luna iluminada al 36 %. La luz de la Luna ocultará los meteoros más débiles."
         },
         "fr": {
           "title": "Pluie des Lyrides",
-          "description": "L'une des plus anciennes pluies connues, observée depuis 2 700 ans. Environ 18 météores par heure. En 2026, le maximum a lieu le 22 avril (19:37 UTC), avec une Lune éclairée à 36 %. Le clair de Lune masquera les météores les plus faibles."
+          "description": "L'une des plus anciennes pluies connues, observée depuis 2 700 ans. Environ 18 météores par heure. En 2026, le maximum a lieu le 22 avril (vers 19:37 UTC), avec une Lune éclairée à 36 %. Le clair de lune masquera les météores les plus faibles."
         },
         "it": {
           "title": "Sciame delle Liridi",
-          "description": "Uno degli sciami più antichi, osservato per 2.700 anni. Produce circa 18 meteore all'ora. Nel 2026 il picco cade il 22 aprile (19:37 UTC), con la Luna illuminata al 36%. La luce della Luna nasconderà le meteore più deboli."
+          "description": "Uno degli sciami più antichi, osservato per 2.700 anni. Produce circa 18 meteore all'ora. Nel 2026 il picco cade il 22 aprile (circa 19:37 UTC); illuminazione della Luna: 36%. La luce della Luna nasconderà le meteore più deboli."
         },
         "pt-BR": {
           "title": "Chuva de Líridas",
-          "description": "Uma das chuvas mais antigas conhecidas, observada por 2.700 anos. Produz cerca de 18 meteoros por hora. Em 2026, o pico ocorre em 22 de abril (19:37 UTC), com a Lua 36% iluminada. O luar esconderá os meteoros mais fracos."
+          "description": "Uma das chuvas mais antigas conhecidas, observada por 2.700 anos. Produz cerca de 18 meteoros por hora. Em 2026, o pico ocorre em 22 de abril (aprox. 19:37 UTC), com a Lua 36% iluminada. O luar esconderá os meteoros mais fracos."
         },
         "ru": {
           "title": "Метеорный поток Лириды",
-          "description": "Один из старейших известных потоков, наблюдаемый 2700 лет. Около 18 метеоров в час. В 2026 году максимум приходится на 22 апреля (19:37 UTC), Луна освещена на 36 %. Лунный свет скроет слабые метеоры."
+          "description": "Один из старейших известных потоков, наблюдаемый 2700 лет. Около 18 метеоров в час. В 2026 году максимум приходится на 22 апреля (около 19:37 UTC); Луна освещена на 36%. Лунный свет скроет слабые метеоры."
         }
       }
     },
@@ -443,15 +443,15 @@
         },
         "ja": {
           "title": "みずがめ座η流星群",
-          "description": "ハレー彗星の塵によって生まれ、南半球では1時間あたり最大50個の流星が観測されます。2026年の極大は5月6日09:13(UTC)頃で、月の満ち具合は81%です。明るい月明かりが、明るい流星以外をかき消します。"
+          "description": "ハレー彗星の塵によって生まれ、南半球では1時間あたり最大50個の流星が観測されます。2026年の極大は5月6日 09:13（UTC）頃で、月の満ち具合は81%です。明るい月明かりのため、特に明るい流星以外は見えにくくなります。"
         },
         "zh-Hans": {
           "title": "宝瓶座η流星雨",
-          "description": "由哈雷彗星的尘埃产生，南半球每小时最多可见50颗流星。2026年极大出现在5月6日 09:13（UTC）前后，月面被照亮81%。明亮的月光会盖过除最亮流星以外的大部分。"
+          "description": "由哈雷彗星的尘埃产生，南半球每小时最多可见50颗流星。2026年极大出现在5月6日 09:13（UTC）前后，月面被照亮81%。明亮的月光会掩盖除最亮的几颗以外的大部分流星。"
         },
         "zh-Hant": {
           "title": "寶瓶座η流星雨",
-          "description": "由哈雷彗星的塵埃產生，南半球每小時最多可見50顆流星。2026年極大出現在5月6日 09:13（UTC）前後，月面被照亮81%。明亮的月光會蓋過除最亮流星以外的大部分。"
+          "description": "由哈雷彗星的塵埃產生，南半球每小時最多可見50顆流星。2026年極大出現在5月6日 09:13（UTC）前後，月面被照亮81%。明亮的月光會掩蓋除最亮的幾顆以外的大部分流星。"
         },
         "de": {
           "title": "Eta-Aquariiden-Meteorschauer",
@@ -459,23 +459,23 @@
         },
         "es": {
           "title": "Lluvia de Eta Acuáridas",
-          "description": "Producida por el polvo del cometa Halley, con hasta 50 meteoros por hora visibles desde el hemisferio sur. En 2026 el máximo llega el 6 de mayo (09:13 UTC), con la Luna iluminada al 81 %. La intensa luz de la Luna oculta todos los meteoros menos los más brillantes."
+          "description": "Producida por el polvo del cometa Halley, con hasta 50 meteoros por hora visibles desde el hemisferio sur. En 2026 el máximo llega el 6 de mayo (aprox. 09:13 UTC), con la Luna iluminada al 81 %. La intensa luz de la Luna oculta todos los meteoros menos los más brillantes."
         },
         "fr": {
           "title": "Pluie des Êta Aquarides",
-          "description": "Produite par la poussière de la comète de Halley, avec jusqu'à 50 météores par heure depuis l'hémisphère sud. En 2026, le maximum a lieu le 6 mai (09:13 UTC), avec une Lune éclairée à 81 %. Le vif clair de Lune efface tous les météores sauf les plus brillants."
+          "description": "Produite par la poussière de la comète de Halley, avec jusqu'à 50 météores par heure depuis l'hémisphère sud. En 2026, le maximum a lieu le 6 mai (vers 09:13 UTC), avec une Lune éclairée à 81 %. L'éclat de la Lune efface tous les météores, sauf les plus brillants."
         },
         "it": {
           "title": "Sciame delle Eta Acquaridi",
-          "description": "Prodotto dalla polvere della cometa di Halley, con fino a 50 meteore all'ora dall'emisfero australe. Nel 2026 il picco cade il 6 maggio (09:13 UTC), con la Luna illuminata al 81%. La luce intensa della Luna cancella tutte le meteore tranne le più luminose."
+          "description": "Prodotto dalla polvere della cometa di Halley, con fino a 50 meteore all'ora dall'emisfero australe. Nel 2026 il picco cade il 6 maggio (circa 09:13 UTC); illuminazione della Luna: 81%. La luce intensa della Luna cancella tutte le meteore tranne le più luminose."
         },
         "pt-BR": {
           "title": "Chuva de Eta Aquáridas",
-          "description": "Produzida por poeira do cometa Halley, com até 50 meteoros por hora visíveis do hemisfério sul. Em 2026, o pico ocorre em 6 de maio (09:13 UTC), com a Lua 81% iluminada. O luar intenso ofusca todos os meteoros, exceto os mais brilhantes."
+          "description": "Produzida por poeira do cometa Halley, com até 50 meteoros por hora visíveis do hemisfério sul. Em 2026, o pico ocorre em 6 de maio (aprox. 09:13 UTC), com a Lua 81% iluminada. O luar intenso ofusca todos os meteoros, exceto os mais brilhantes."
         },
         "ru": {
           "title": "Метеорный поток Эта-Аквариды",
-          "description": "Образован пылью кометы Галлея, до 50 метеоров в час видно из Южного полушария. В 2026 году максимум приходится на 6 мая (09:13 UTC), Луна освещена на 81 %. Яркий лунный свет затмевает все метеоры, кроме самых ярких."
+          "description": "Образован пылью кометы Галлея, до 50 метеоров в час видно из Южного полушария. В 2026 году максимум приходится на 6 мая (около 09:13 UTC); Луна освещена на 81%. Яркий лунный свет затмевает все метеоры, кроме самых ярких."
         }
       }
     },
@@ -611,7 +611,7 @@
         },
         "ja": {
           "title": "夏至",
-          "description": "北半球で最も昼が長い日で、地球の自転軸が太陽に最も傾いている時です。2026年は6月21日08:25(UTC)に起こります。"
+          "description": "北半球で最も昼が長い日で、地球の自転軸が太陽に最も傾いている時です。2026年は6月21日 08:25（UTC）に起こります。"
         },
         "zh-Hans": {
           "title": "夏至",
@@ -776,47 +776,47 @@
       "localizedStrings": {
         "en": {
           "title": "Earth at Aphelion",
-          "description": "Earth reaches its farthest point from the Sun (about 152.1 million km). Seasons are caused by axial tilt, not distance. In 2026 this happens on July 6 at 17:30 UTC."
+          "description": "Earth reaches its farthest point from the Sun (about 152.1 million km). Seasons are caused by axial tilt, not distance. In 2026 aphelion falls on July 6 at 17:30 UTC."
         },
         "ko": {
           "title": "지구 원일점",
-          "description": "지구가 태양으로부터 가장 먼 지점(약 1억 5,210만 km)에 도달합니다. 계절은 거리가 아닌 자전축 기울기에 의해 결정됩니다. 2026년에는 7월 6일 17:30(UTC)에 일어납니다."
+          "description": "지구가 태양으로부터 가장 먼 지점(약 1억 5,210만 km)에 도달합니다. 계절은 거리가 아닌 자전축 기울기에 의해 결정됩니다. 2026년의 원일점은 7월 6일 17:30(UTC)입니다."
         },
         "ja": {
           "title": "地球の遠日点",
-          "description": "地球が太陽から最も遠い点（約1億5,210万km）に到達します。季節は距離ではなく自転軸の傾きによって決まります。2026年は7月6日17:30(UTC)に起こります。"
+          "description": "地球が太陽から最も遠い点（約1億5,210万km）に到達します。季節は距離ではなく自転軸の傾きによって決まります。2026年の遠日点通過は7月6日 17:30（UTC）です。"
         },
         "zh-Hans": {
           "title": "地球远日点",
-          "description": "地球到达距太阳最远的点（约1.521亿公里）。季节由自转轴倾斜决定，而非距离。2026年发生在7月6日 17:30（UTC）。"
+          "description": "地球到达距太阳最远的点（约1.521亿公里）。季节由自转轴倾斜决定，而非距离。2026年的远日点出现在7月6日 17:30（UTC）。"
         },
         "zh-Hant": {
           "title": "地球遠日點",
-          "description": "地球到達距太陽最遠的點（約1.521億公里）。季節由自轉軸傾斜決定，而非距離。2026年發生在7月6日 17:30（UTC）。"
+          "description": "地球到達距太陽最遠的點（約1.521億公里）。季節由自轉軸傾斜決定，而非距離。2026年的遠日點出現在7月6日 17:30（UTC）。"
         },
         "de": {
           "title": "Erde im Aphel",
-          "description": "Die Erde erreicht ihren sonnenfernsten Punkt (ca. 152,1 Mio. km). Jahreszeiten werden durch die Achsneigung verursacht. 2026 ist es am 6. Juli um 17:30 UTC so weit."
+          "description": "Die Erde erreicht ihren sonnenfernsten Punkt (ca. 152,1 Mio. km). Jahreszeiten werden durch die Achsneigung verursacht. 2026 wird das Aphel am 6. Juli um 17:30 UTC erreicht."
         },
         "es": {
           "title": "Tierra en Afelio",
-          "description": "La Tierra alcanza su punto más lejano del Sol (unos 152,1 millones de km). Las estaciones son causadas por la inclinación axial. En 2026 ocurre el 6 de julio (17:30 UTC)."
+          "description": "La Tierra alcanza su punto más lejano del Sol (unos 152,1 millones de km). Las estaciones son causadas por la inclinación axial. En 2026 el afelio se produce el 6 de julio (17:30 UTC)."
         },
         "fr": {
           "title": "Terre à l'Aphélie",
-          "description": "La Terre atteint son point le plus éloigné du Soleil (environ 152,1 millions de km). Les saisons sont causées par l'inclinaison axiale. En 2026, cela se produit le 6 juillet (17:30 UTC)."
+          "description": "La Terre atteint son point le plus éloigné du Soleil (environ 152,1 millions de km). Les saisons sont causées par l'inclinaison axiale. En 2026, l'aphélie a lieu le 6 juillet (17:30 UTC)."
         },
         "it": {
           "title": "Terra all'Afelio",
-          "description": "La Terra raggiunge il punto più lontano dal Sole (circa 152,1 milioni di km). Le stagioni dipendono dall'inclinazione assiale. Nel 2026 avviene il 6 luglio (17:30 UTC)."
+          "description": "La Terra raggiunge il punto più lontano dal Sole (circa 152,1 milioni di km). Le stagioni dipendono dall'inclinazione assiale. Nel 2026 l'afelio avviene il 6 luglio (17:30 UTC)."
         },
         "pt-BR": {
           "title": "Terra no Afélio",
-          "description": "A Terra atinge seu ponto mais distante do Sol (cerca de 152,1 milhões de km). As estações são causadas pela inclinação axial. Em 2026, isso ocorre em 6 de julho (17:30 UTC)."
+          "description": "A Terra atinge seu ponto mais distante do Sol (cerca de 152,1 milhões de km). As estações são causadas pela inclinação axial. Em 2026, o afélio ocorre em 6 de julho (17:30 UTC)."
         },
         "ru": {
           "title": "Земля в афелии",
-          "description": "Земля достигает самой удалённой точки от Солнца (около 152,1 млн км). Времена года определяются наклоном оси. В 2026 году это происходит 6 июля (17:30 UTC)."
+          "description": "Земля достигает самой удалённой точки от Солнца (около 152,1 млн км). Времена года определяются наклоном оси. В 2026 году афелий приходится на 6 июля (17:30 UTC)."
         }
       }
     },
@@ -974,7 +974,7 @@
         },
         "ja": {
           "title": "ペルセウス座流星群",
-          "description": "最も人気のある流星群で、8月に1時間あたり最大100個の明るい流星がピークを迎えます。2026年の極大は8月13日02:01(UTC)頃で、月の満ち具合は0%です。空が暗く、観測条件は良好です。"
+          "description": "最も人気のある流星群で、8月に1時間あたり最大100個の明るい流星がピークを迎えます。2026年の極大は8月13日 02:01（UTC）頃で、月の満ち具合は0%です。空が暗く、観測条件は良好です。"
         },
         "zh-Hans": {
           "title": "英仙座流星雨",
@@ -990,23 +990,23 @@
         },
         "es": {
           "title": "Lluvia de Perseidas",
-          "description": "La lluvia más popular, con hasta 100 meteoros brillantes por hora en agosto. En 2026 el máximo llega el 13 de agosto (02:01 UTC), con la Luna iluminada al 0 %. El cielo oscuro ofrece buenas condiciones."
+          "description": "La lluvia más popular, con hasta 100 meteoros brillantes por hora en agosto. En 2026 el máximo llega el 13 de agosto (aprox. 02:01 UTC), con la Luna iluminada al 0 %. El cielo oscuro ofrece buenas condiciones."
         },
         "fr": {
           "title": "Pluie des Perséides",
-          "description": "La pluie la plus populaire, avec jusqu'à 100 météores brillants par heure en août. En 2026, le maximum a lieu le 13 août (02:01 UTC), avec une Lune éclairée à 0 %. Le ciel sombre offre de bonnes conditions."
+          "description": "La pluie la plus populaire, avec jusqu'à 100 météores brillants par heure en août. En 2026, le maximum a lieu le 13 août (vers 02:01 UTC), avec une Lune éclairée à 0 %. Le ciel sombre offre de bonnes conditions."
         },
         "it": {
           "title": "Sciame delle Perseidi",
-          "description": "Lo sciame più popolare, con fino a 100 meteore luminose all'ora in agosto. Nel 2026 il picco cade il 13 agosto (02:01 UTC), con la Luna illuminata al 0%. Il cielo buio offre buone condizioni."
+          "description": "Lo sciame più popolare, con fino a 100 meteore luminose all'ora in agosto. Nel 2026 il picco cade il 13 agosto (circa 02:01 UTC); illuminazione della Luna: 0%. Il cielo buio offre buone condizioni."
         },
         "pt-BR": {
           "title": "Chuva de Perseidas",
-          "description": "A chuva mais popular, com até 100 meteoros brilhantes por hora em agosto. Em 2026, o pico ocorre em 13 de agosto (02:01 UTC), com a Lua 0% iluminada. O céu escuro oferece boas condições."
+          "description": "A chuva mais popular, com até 100 meteoros brilhantes por hora em agosto. Em 2026, o pico ocorre em 13 de agosto (aprox. 02:01 UTC), com a Lua 0% iluminada. O céu escuro oferece boas condições."
         },
         "ru": {
           "title": "Метеорный поток Персеиды",
-          "description": "Самый популярный метеорный поток, до 100 ярких метеоров в час в августе. В 2026 году максимум приходится на 13 августа (02:01 UTC), Луна освещена на 0 %. Тёмное небо создаёт хорошие условия для наблюдений."
+          "description": "Самый популярный метеорный поток, до 100 ярких метеоров в час в августе. В 2026 году максимум приходится на 13 августа (около 02:01 UTC); Луна освещена на 0%. Тёмное небо создаёт хорошие условия для наблюдений."
         }
       }
     },
@@ -1092,7 +1092,7 @@
         },
         "ja": {
           "title": "秋分",
-          "description": "世界中で昼と夜の長さがほぼ等しくなり、北半球の秋の始まりを示します。2026年は9月23日00:06(UTC)に起こります。"
+          "description": "世界中で昼と夜の長さがほぼ等しくなり、北半球の秋の始まりを示します。2026年は9月23日 00:06（UTC）に起こります。"
         },
         "zh-Hans": {
           "title": "秋分",
@@ -1266,15 +1266,15 @@
         },
         "ja": {
           "title": "オリオン座流星群",
-          "description": "ハレー彗星の残骸による流星群で、10月に1時間あたり約20個の高速流星が出現します。2026年の極大は10月21日18:20(UTC)頃で、月の満ち具合は79%です。明るい月明かりが、明るい流星以外をかき消します。"
+          "description": "ハレー彗星の残骸による流星群で、10月に1時間あたり約20個の高速流星が出現します。2026年の極大は10月21日 18:20（UTC）頃で、月の満ち具合は79%です。明るい月明かりのため、特に明るい流星以外は見えにくくなります。"
         },
         "zh-Hans": {
           "title": "猎户座流星雨",
-          "description": "另一个来自哈雷彗星碎片的流星雨，10月每小时约产生20颗快速流星。2026年极大出现在10月21日 18:20（UTC）前后，月面被照亮79%。明亮的月光会盖过除最亮流星以外的大部分。"
+          "description": "另一个来自哈雷彗星碎片的流星雨，10月每小时约产生20颗快速流星。2026年极大出现在10月21日 18:20（UTC）前后，月面被照亮79%。明亮的月光会掩盖除最亮的几颗以外的大部分流星。"
         },
         "zh-Hant": {
           "title": "獵戶座流星雨",
-          "description": "另一個來自哈雷彗星碎片的流星雨，10月每小時約產生20顆快速流星。2026年極大出現在10月21日 18:20（UTC）前後，月面被照亮79%。明亮的月光會蓋過除最亮流星以外的大部分。"
+          "description": "另一個來自哈雷彗星碎片的流星雨，10月每小時約產生20顆快速流星。2026年極大出現在10月21日 18:20（UTC）前後，月面被照亮79%。明亮的月光會掩蓋除最亮的幾顆以外的大部分流星。"
         },
         "de": {
           "title": "Orioniden-Meteorschauer",
@@ -1282,23 +1282,23 @@
         },
         "es": {
           "title": "Lluvia de Oriónidas",
-          "description": "Otra lluvia de los restos del cometa Halley, produciendo unos 20 meteoros rápidos por hora en octubre. En 2026 el máximo llega el 21 de octubre (18:20 UTC), con la Luna iluminada al 79 %. La intensa luz de la Luna oculta todos los meteoros menos los más brillantes."
+          "description": "Otra lluvia de los restos del cometa Halley, produciendo unos 20 meteoros rápidos por hora en octubre. En 2026 el máximo llega el 21 de octubre (aprox. 18:20 UTC), con la Luna iluminada al 79 %. La intensa luz de la Luna oculta todos los meteoros menos los más brillantes."
         },
         "fr": {
           "title": "Pluie des Orionides",
-          "description": "Autre pluie issue des débris de la comète de Halley, avec environ 20 météores rapides par heure en octobre. En 2026, le maximum a lieu le 21 octobre (18:20 UTC), avec une Lune éclairée à 79 %. Le vif clair de Lune efface tous les météores sauf les plus brillants."
+          "description": "Autre pluie issue des débris de la comète de Halley, avec environ 20 météores rapides par heure en octobre. En 2026, le maximum a lieu le 21 octobre (vers 18:20 UTC), avec une Lune éclairée à 79 %. L'éclat de la Lune efface tous les météores, sauf les plus brillants."
         },
         "it": {
           "title": "Sciame delle Orionidi",
-          "description": "Un altro sciame dai detriti della cometa di Halley, con circa 20 meteore veloci all'ora in ottobre. Nel 2026 il picco cade il 21 ottobre (18:20 UTC), con la Luna illuminata al 79%. La luce intensa della Luna cancella tutte le meteore tranne le più luminose."
+          "description": "Un altro sciame dai detriti della cometa di Halley, con circa 20 meteore veloci all'ora in ottobre. Nel 2026 il picco cade il 21 ottobre (circa 18:20 UTC); illuminazione della Luna: 79%. La luce intensa della Luna cancella tutte le meteore tranne le più luminose."
         },
         "pt-BR": {
           "title": "Chuva de Orionídeas",
-          "description": "Outra chuva dos detritos do cometa Halley, produzindo cerca de 20 meteoros rápidos por hora em outubro. Em 2026, o pico ocorre em 21 de outubro (18:20 UTC), com a Lua 79% iluminada. O luar intenso ofusca todos os meteoros, exceto os mais brilhantes."
+          "description": "Outra chuva dos detritos do cometa Halley, produzindo cerca de 20 meteoros rápidos por hora em outubro. Em 2026, o pico ocorre em 21 de outubro (aprox. 18:20 UTC), com a Lua 79% iluminada. O luar intenso ofusca todos os meteoros, exceto os mais brilhantes."
         },
         "ru": {
           "title": "Метеорный поток Ориониды",
-          "description": "Ещё один поток от остатков кометы Галлея, около 20 быстрых метеоров в час в октябре. В 2026 году максимум приходится на 21 октября (18:20 UTC), Луна освещена на 79 %. Яркий лунный свет затмевает все метеоры, кроме самых ярких."
+          "description": "Ещё один поток от остатков кометы Галлея, около 20 быстрых метеоров в час в октябре. В 2026 году максимум приходится на 21 октября (около 18:20 UTC); Луна освещена на 79%. Яркий лунный свет затмевает все метеоры, кроме самых ярких."
         }
       }
     },
@@ -1384,7 +1384,7 @@
         },
         "ja": {
           "title": "しし座流星群",
-          "description": "周期的な流星嵐で知られています。通常は1時間あたり15個ですが、嵐の際は数千個になることがあります。2026年の極大は11月17日23:44(UTC)頃で、月の満ち具合は55%です。月明かりで暗い流星は見えにくくなります。"
+          "description": "周期的な流星嵐で知られています。通常は1時間あたり15個ですが、嵐の際は数千個になることがあります。2026年の極大は11月17日 23:44（UTC）頃で、月の満ち具合は55%です。月明かりで暗い流星は見えにくくなります。"
         },
         "zh-Hans": {
           "title": "狮子座流星雨",
@@ -1400,23 +1400,23 @@
         },
         "es": {
           "title": "Lluvia de Leónidas",
-          "description": "Conocida por tormentas periódicas. Normalmente 15 meteoros por hora, pero puede producir miles. En 2026 el máximo llega el 17 de noviembre (23:44 UTC), con la Luna iluminada al 55 %. La luz de la Luna ocultará los meteoros más débiles."
+          "description": "Conocida por tormentas periódicas. Normalmente 15 meteoros por hora, pero puede producir miles. En 2026 el máximo llega el 17 de noviembre (aprox. 23:44 UTC), con la Luna iluminada al 55 %. La luz de la Luna ocultará los meteoros más débiles."
         },
         "fr": {
           "title": "Pluie des Léonides",
-          "description": "Connue pour ses tempêtes périodiques. Normalement 15 météores par heure, mais peut en produire des milliers. En 2026, le maximum a lieu le 17 novembre (23:44 UTC), avec une Lune éclairée à 55 %. Le clair de Lune masquera les météores les plus faibles."
+          "description": "Connue pour ses tempêtes périodiques. Normalement 15 météores par heure, mais peut en produire des milliers. En 2026, le maximum a lieu le 17 novembre (vers 23:44 UTC), avec une Lune éclairée à 55 %. Le clair de lune masquera les météores les plus faibles."
         },
         "it": {
           "title": "Sciame delle Leonidi",
-          "description": "Noto per le tempeste meteoriche periodiche. Normalmente 15 meteore all'ora, ma può produrne migliaia. Nel 2026 il picco cade il 17 novembre (23:44 UTC), con la Luna illuminata al 55%. La luce della Luna nasconderà le meteore più deboli."
+          "description": "Noto per le tempeste meteoriche periodiche. Normalmente 15 meteore all'ora, ma può produrne migliaia. Nel 2026 il picco cade il 17 novembre (circa 23:44 UTC); illuminazione della Luna: 55%. La luce della Luna nasconderà le meteore più deboli."
         },
         "pt-BR": {
           "title": "Chuva de Leônidas",
-          "description": "Conhecida por tempestades periódicas. Normalmente 15 meteoros por hora, mas pode produzir milhares. Em 2026, o pico ocorre em 17 de novembro (23:44 UTC), com a Lua 55% iluminada. O luar esconderá os meteoros mais fracos."
+          "description": "Conhecida por tempestades periódicas. Normalmente 15 meteoros por hora, mas pode produzir milhares. Em 2026, o pico ocorre em 17 de novembro (aprox. 23:44 UTC), com a Lua 55% iluminada. O luar esconderá os meteoros mais fracos."
         },
         "ru": {
           "title": "Метеорный поток Леониды",
-          "description": "Известен периодическими метеорными бурями. Обычно 15 метеоров в час, но может достигать тысяч. В 2026 году максимум приходится на 17 ноября (23:44 UTC), Луна освещена на 55 %. Лунный свет скроет слабые метеоры."
+          "description": "Известен периодическими метеорными бурями. Обычно 15 метеоров в час, но может достигать тысяч. В 2026 году максимум приходится на 17 ноября (около 23:44 UTC); Луна освещена на 55%. Лунный свет скроет слабые метеоры."
         }
       }
     },
@@ -1502,7 +1502,7 @@
         },
         "ja": {
           "title": "ふたご座流星群",
-          "description": "年間最強の流星群で、12月に1時間あたり最大150個の多色の流星が出現します。2026年の極大は12月14日13:40(UTC)頃で、月の満ち具合は25%です。空が暗く、観測条件は良好です。"
+          "description": "年間最強の流星群で、12月に1時間あたり最大150個の多色の流星が出現します。2026年の極大は12月14日 13:40（UTC）頃で、月の満ち具合は25%です。空が暗く、観測条件は良好です。"
         },
         "zh-Hans": {
           "title": "双子座流星雨",
@@ -1518,23 +1518,23 @@
         },
         "es": {
           "title": "Lluvia de Gemínidas",
-          "description": "La lluvia más intensa del año, con hasta 150 meteoros multicolores por hora en diciembre. En 2026 el máximo llega el 14 de diciembre (13:40 UTC), con la Luna iluminada al 25 %. El cielo oscuro ofrece buenas condiciones."
+          "description": "La lluvia más intensa del año, con hasta 150 meteoros multicolores por hora en diciembre. En 2026 el máximo llega el 14 de diciembre (aprox. 13:40 UTC), con la Luna iluminada al 25 %. El cielo oscuro ofrece buenas condiciones."
         },
         "fr": {
           "title": "Pluie des Géminides",
-          "description": "La pluie la plus intense de l'année, avec jusqu'à 150 météores multicolores par heure en décembre. En 2026, le maximum a lieu le 14 décembre (13:40 UTC), avec une Lune éclairée à 25 %. Le ciel sombre offre de bonnes conditions."
+          "description": "La pluie la plus intense de l'année, avec jusqu'à 150 météores multicolores par heure en décembre. En 2026, le maximum a lieu le 14 décembre (vers 13:40 UTC), avec une Lune éclairée à 25 %. Le ciel sombre offre de bonnes conditions."
         },
         "it": {
           "title": "Sciame delle Geminidi",
-          "description": "Lo sciame più intenso dell'anno, con fino a 150 meteore multicolori all'ora in dicembre. Nel 2026 il picco cade il 14 dicembre (13:40 UTC), con la Luna illuminata al 25%. Il cielo buio offre buone condizioni."
+          "description": "Lo sciame più intenso dell'anno, con fino a 150 meteore multicolori all'ora in dicembre. Nel 2026 il picco cade il 14 dicembre (circa 13:40 UTC); illuminazione della Luna: 25%. Il cielo buio offre buone condizioni."
         },
         "pt-BR": {
           "title": "Chuva de Geminídeas",
-          "description": "A chuva mais intensa do ano, com até 150 meteoros multicoloridos por hora em dezembro. Em 2026, o pico ocorre em 14 de dezembro (13:40 UTC), com a Lua 25% iluminada. O céu escuro oferece boas condições."
+          "description": "A chuva mais intensa do ano, com até 150 meteoros multicoloridos por hora em dezembro. Em 2026, o pico ocorre em 14 de dezembro (aprox. 13:40 UTC), com a Lua 25% iluminada. O céu escuro oferece boas condições."
         },
         "ru": {
           "title": "Метеорный поток Геминиды",
-          "description": "Сильнейший метеорный поток года, до 150 разноцветных метеоров в час в декабре. В 2026 году максимум приходится на 14 декабря (13:40 UTC), Луна освещена на 25 %. Тёмное небо создаёт хорошие условия для наблюдений."
+          "description": "Сильнейший метеорный поток года, до 150 разноцветных метеоров в час в декабре. В 2026 году максимум приходится на 14 декабря (около 13:40 UTC); Луна освещена на 25%. Тёмное небо создаёт хорошие условия для наблюдений."
         }
       }
     },
@@ -1558,7 +1558,7 @@
         },
         "ja": {
           "title": "冬至",
-          "description": "北半球で最も昼が短い日で、地球の自転軸が太陽から最も遠ざかっている時です。2026年は12月21日20:50(UTC)に起こります。"
+          "description": "北半球で最も昼が短い日で、地球の自転軸が太陽から最も遠ざかっている時です。2026年は12月21日 20:50（UTC）に起こります。"
         },
         "zh-Hans": {
           "title": "冬至",
