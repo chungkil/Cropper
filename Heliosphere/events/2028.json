@@ -16,6 +16,52 @@
       "extraInfo": {
         "zhr": 80,
         "moonIllumination": 0.44
+      },
+      "localizedStrings": {
+        "en": {
+          "title": "Quadrantids Meteor Shower",
+          "description": "One of the strongest annual meteor showers, peaking in early January with up to 80 meteors per hour. In 2028 the peak comes on January 4 around 09:31 UTC, with the Moon 44% illuminated. Moonlight will hide the fainter meteors."
+        },
+        "ko": {
+          "title": "사분의자리 유성우",
+          "description": "1월 초에 절정을 이루는 가장 강력한 연례 유성우 중 하나로, 시간당 최대 80개의 유성이 관측됩니다. 2028년 극대는 1월 4일 09:31(UTC) 무렵이며 달 밝기는 44%입니다. 달빛 때문에 어두운 유성은 보기 어렵습니다."
+        },
+        "ja": {
+          "title": "しぶんぎ座流星群",
+          "description": "1月初旬にピークを迎える最も強い年間流星群の一つで、1時間あたり最大80個の流星が観測されます。2028年の極大は1月4日09:31(UTC)頃で、月の満ち具合は44%です。月明かりで暗い流星は見えにくくなります。"
+        },
+        "zh-Hans": {
+          "title": "象限仪座流星雨",
+          "description": "一月初达到峰值的最强年度流星雨之一，每小时最多可观测80颗流星。2028年极大出现在1月4日 09:31（UTC）前后，月面被照亮44%。月光会掩盖较暗的流星。"
+        },
+        "zh-Hant": {
+          "title": "象限儀座流星雨",
+          "description": "一月初達到峰值的最強年度流星雨之一，每小時最多可觀測80顆流星。2028年極大出現在1月4日 09:31（UTC）前後，月面被照亮44%。月光會掩蓋較暗的流星。"
+        },
+        "de": {
+          "title": "Quadrantiden-Meteorschauer",
+          "description": "Einer der stärksten jährlichen Meteorschauer, mit bis zu 80 Meteoren pro Stunde Anfang Januar. 2028 fällt das Maximum auf den 4. Januar gegen 09:31 UTC; der Mond ist zu 44 % beleuchtet. Das Mondlicht überstrahlt die schwächeren Meteore."
+        },
+        "es": {
+          "title": "Lluvia de Cuadrántidas",
+          "description": "Una de las lluvias más intensas, con hasta 80 meteoros por hora a principios de enero. En 2028 el máximo llega el 4 de enero (09:31 UTC), con la Luna iluminada al 44 %. La luz de la Luna ocultará los meteoros más débiles."
+        },
+        "fr": {
+          "title": "Pluie des Quadrantides",
+          "description": "L'une des pluies annuelles les plus intenses, avec jusqu'à 80 météores par heure début janvier. En 2028, le maximum a lieu le 4 janvier (09:31 UTC), avec une Lune éclairée à 44 %. Le clair de Lune masquera les météores les plus faibles."
+        },
+        "it": {
+          "title": "Sciame delle Quadrantidi",
+          "description": "Uno degli sciami annuali più intensi, con fino a 80 meteore all'ora a inizio gennaio. Nel 2028 il picco cade il 4 gennaio (09:31 UTC), con la Luna illuminata al 44%. La luce della Luna nasconderà le meteore più deboli."
+        },
+        "pt-BR": {
+          "title": "Chuva de Quadrântidas",
+          "description": "Uma das chuvas anuais mais intensas, com até 80 meteoros por hora no início de janeiro. Em 2028, o pico ocorre em 4 de janeiro (09:31 UTC), com a Lua 44% iluminada. O luar esconderá os meteoros mais fracos."
+        },
+        "ru": {
+          "title": "Метеорный поток Квадрантиды",
+          "description": "Один из самых мощных ежегодных метеорных потоков, до 80 метеоров в час в начале января. В 2028 году максимум приходится на 4 января (09:31 UTC), Луна освещена на 44 %. Лунный свет скроет слабые метеоры."
+        }
       }
     },
     {
@@ -26,7 +72,53 @@
       "category": "planetaryEvent",
       "icon": "globe",
       "date": "2028-01-05T12:28:00Z",
-      "source": "remote"
+      "source": "remote",
+      "localizedStrings": {
+        "en": {
+          "title": "Earth at Perihelion",
+          "description": "Earth reaches its closest point to the Sun (about 147.1 million km), approximately 5 million km closer than at aphelion. In 2028 this happens on January 5 at 12:28 UTC."
+        },
+        "ko": {
+          "title": "지구 근일점",
+          "description": "지구가 태양에 가장 가까운 지점(약 1억 4,710만 km)에 도달하며, 원일점보다 약 500만 km 가깝습니다. 2028년에는 1월 5일 12:28(UTC)에 일어납니다."
+        },
+        "ja": {
+          "title": "地球の近日点",
+          "description": "地球が太陽に最も近い点（約1億4,710万km）に到達し、遠日点より約500万km近くなります。2028年は1月5日12:28(UTC)に起こります。"
+        },
+        "zh-Hans": {
+          "title": "地球近日点",
+          "description": "地球到达距太阳最近的点（约1.471亿公里），比远日点近约500万公里。2028年发生在1月5日 12:28（UTC）。"
+        },
+        "zh-Hant": {
+          "title": "地球近日點",
+          "description": "地球到達距太陽最近的點（約1.471億公里），比遠日點近約500萬公里。2028年發生在1月5日 12:28（UTC）。"
+        },
+        "de": {
+          "title": "Erde im Perihel",
+          "description": "Die Erde erreicht ihren sonnennächsten Punkt (ca. 147,1 Mio. km), etwa 5 Mio. km näher als im Aphel. 2028 ist es am 5. Januar um 12:28 UTC so weit."
+        },
+        "es": {
+          "title": "Tierra en Perihelio",
+          "description": "La Tierra alcanza su punto más cercano al Sol (unos 147,1 millones de km), unos 5 millones de km más cerca que en afelio. En 2028 ocurre el 5 de enero (12:28 UTC)."
+        },
+        "fr": {
+          "title": "Terre au Périhélie",
+          "description": "La Terre atteint son point le plus proche du Soleil (environ 147,1 millions de km), environ 5 millions de km plus près qu'à l'aphélie. En 2028, cela se produit le 5 janvier (12:28 UTC)."
+        },
+        "it": {
+          "title": "Terra al Perielio",
+          "description": "La Terra raggiunge il punto più vicino al Sole (circa 147,1 milioni di km), circa 5 milioni di km più vicino che all'afelio. Nel 2028 avviene il 5 gennaio (12:28 UTC)."
+        },
+        "pt-BR": {
+          "title": "Terra no Periélio",
+          "description": "A Terra atinge seu ponto mais próximo do Sol (cerca de 147,1 milhões de km), cerca de 5 milhões de km mais perto que no afélio. Em 2028, isso ocorre em 5 de janeiro (12:28 UTC)."
+        },
+        "ru": {
+          "title": "Земля в перигелии",
+          "description": "Земля достигает ближайшей точки к Солнцу (около 147,1 млн км), примерно на 5 млн км ближе, чем в афелии. В 2028 году это происходит 5 января (12:28 UTC)."
+        }
+      }
     },
     {
       "id": "partial_lunar_eclipse_2028_01",
@@ -222,7 +314,53 @@
       "category": "solsticeEquinox",
       "icon": "sun.max.fill",
       "date": "2028-03-20T02:17:00Z",
-      "source": "remote"
+      "source": "remote",
+      "localizedStrings": {
+        "en": {
+          "title": "Vernal Equinox",
+          "description": "The moment when the Sun crosses the celestial equator moving northward, marking the start of spring in the Northern Hemisphere. In 2028 this happens on March 20 at 02:17 UTC."
+        },
+        "ko": {
+          "title": "춘분",
+          "description": "태양이 천구의 적도를 북쪽으로 횡단하는 순간으로, 북반구 봄의 시작을 알립니다. 2028년에는 3월 20일 02:17(UTC)에 일어납니다."
+        },
+        "ja": {
+          "title": "春分",
+          "description": "太陽が天の赤道を北向きに横切る瞬間で、北半球の春の始まりを示します。2028年は3月20日02:17(UTC)に起こります。"
+        },
+        "zh-Hans": {
+          "title": "春分",
+          "description": "太阳向北穿过天赤道的时刻，标志着北半球春天的开始。2028年发生在3月20日 02:17（UTC）。"
+        },
+        "zh-Hant": {
+          "title": "春分",
+          "description": "太陽向北穿過天赤道的時刻，標誌著北半球春天的開始。2028年發生在3月20日 02:17（UTC）。"
+        },
+        "de": {
+          "title": "Frühlingstagundnachtgleiche",
+          "description": "Der Moment, in dem die Sonne den Himmelsäquator nach Norden überquert und den Frühling auf der Nordhalbkugel einleitet. 2028 ist es am 20. März um 02:17 UTC so weit."
+        },
+        "es": {
+          "title": "Equinoccio de Primavera",
+          "description": "El momento en que el Sol cruza el ecuador celeste hacia el norte, marcando el inicio de la primavera en el hemisferio norte. En 2028 ocurre el 20 de marzo (02:17 UTC)."
+        },
+        "fr": {
+          "title": "Équinoxe de Printemps",
+          "description": "Le moment où le Soleil traverse l'équateur céleste vers le nord, marquant le début du printemps dans l'hémisphère nord. En 2028, cela se produit le 20 mars (02:17 UTC)."
+        },
+        "it": {
+          "title": "Equinozio di Primavera",
+          "description": "Il momento in cui il Sole attraversa l'equatore celeste verso nord, segnando l'inizio della primavera nell'emisfero boreale. Nel 2028 avviene il 20 marzo (02:17 UTC)."
+        },
+        "pt-BR": {
+          "title": "Equinócio Vernal",
+          "description": "O momento em que o Sol cruza o equador celeste para o norte, marcando o início da primavera no hemisfério norte. Em 2028, isso ocorre em 20 de março (02:17 UTC)."
+        },
+        "ru": {
+          "title": "Весеннее равноденствие",
+          "description": "Момент, когда Солнце пересекает небесный экватор на север, знаменуя начало весны в Северном полушарии. В 2028 году это происходит 20 марта (02:17 UTC)."
+        }
+      }
     },
     {
       "id": "lyrids_2028",
@@ -238,6 +376,52 @@
       "extraInfo": {
         "zhr": 18,
         "moonIllumination": 0.06
+      },
+      "localizedStrings": {
+        "en": {
+          "title": "Lyrids Meteor Shower",
+          "description": "One of the oldest known meteor showers, observed for 2,700 years. Produces about 20 meteors per hour. In 2028 the peak comes on April 22 around 07:53 UTC, with the Moon 6% illuminated. Dark skies make for good viewing."
+        },
+        "ko": {
+          "title": "거문고자리 유성우",
+          "description": "2,700년간 관측된 가장 오래된 유성우 중 하나로, 시간당 약 20개의 유성이 나타납니다. 2028년 극대는 4월 22일 07:53(UTC) 무렵이며 달 밝기는 6%입니다. 하늘이 어두워 관측 조건이 좋습니다."
+        },
+        "ja": {
+          "title": "こと座流星群",
+          "description": "2,700年間観測されてきた最も古い流星群の一つで、1時間あたり約20個の流星が出現します。2028年の極大は4月22日07:53(UTC)頃で、月の満ち具合は6%です。空が暗く、観測条件は良好です。"
+        },
+        "zh-Hans": {
+          "title": "天琴座流星雨",
+          "description": "已有2700年观测记录的最古老流星雨之一，每小时约产生20颗流星。2028年极大出现在4月22日 07:53（UTC）前后，月面被照亮6%。夜空黑暗，观测条件良好。"
+        },
+        "zh-Hant": {
+          "title": "天琴座流星雨",
+          "description": "已有2700年觀測記錄的最古老流星雨之一，每小時約產生20顆流星。2028年極大出現在4月22日 07:53（UTC）前後，月面被照亮6%。夜空黑暗，觀測條件良好。"
+        },
+        "de": {
+          "title": "Lyriden-Meteorschauer",
+          "description": "Einer der ältesten bekannten Meteorschauer, seit 2.700 Jahren beobachtet. Etwa 20 Meteore pro Stunde. 2028 fällt das Maximum auf den 22. April gegen 07:53 UTC; der Mond ist zu 6 % beleuchtet. Der dunkle Himmel bietet gute Bedingungen."
+        },
+        "es": {
+          "title": "Lluvia de Líridas",
+          "description": "Una de las lluvias más antiguas conocidas, observada durante 2.700 años. Produce unas 20 meteoros por hora. En 2028 el máximo llega el 22 de abril (07:53 UTC), con la Luna iluminada al 6 %. El cielo oscuro ofrece buenas condiciones."
+        },
+        "fr": {
+          "title": "Pluie des Lyrides",
+          "description": "L'une des plus anciennes pluies connues, observée depuis 2 700 ans. Environ 20 météores par heure. En 2028, le maximum a lieu le 22 avril (07:53 UTC), avec une Lune éclairée à 6 %. Le ciel sombre offre de bonnes conditions."
+        },
+        "it": {
+          "title": "Sciame delle Liridi",
+          "description": "Uno degli sciami più antichi, osservato per 2.700 anni. Produce circa 20 meteore all'ora. Nel 2028 il picco cade il 22 aprile (07:53 UTC), con la Luna illuminata al 6%. Il cielo buio offre buone condizioni."
+        },
+        "pt-BR": {
+          "title": "Chuva de Líridas",
+          "description": "Uma das chuvas mais antigas conhecidas, observada por 2.700 anos. Produz cerca de 20 meteoros por hora. Em 2028, o pico ocorre em 22 de abril (07:53 UTC), com a Lua 6% iluminada. O céu escuro oferece boas condições."
+        },
+        "ru": {
+          "title": "Метеорный поток Лириды",
+          "description": "Один из старейших известных потоков, наблюдаемый 2700 лет. Около 20 метеоров в час. В 2028 году максимум приходится на 22 апреля (07:53 UTC), Луна освещена на 6 %. Тёмное небо создаёт хорошие условия для наблюдений."
+        }
       }
     },
     {
@@ -254,6 +438,52 @@
       "extraInfo": {
         "zhr": 50,
         "moonIllumination": 0.89
+      },
+      "localizedStrings": {
+        "en": {
+          "title": "Eta Aquariids Meteor Shower",
+          "description": "Produced by dust from Halley's Comet, with up to 50 meteors per hour visible from the Southern Hemisphere. In 2028 the peak comes on May 5 around 21:22 UTC, with the Moon 89% illuminated. Bright moonlight washes out all but the brightest meteors."
+        },
+        "ko": {
+          "title": "물병자리 에타 유성우",
+          "description": "핼리 혜성의 먼지로 만들어지며, 남반구에서 시간당 최대 50개의 유성이 관측됩니다. 2028년 극대는 5월 5일 21:22(UTC) 무렵이며 달 밝기는 89%입니다. 밝은 달빛이 가장 밝은 유성을 뺀 대부분을 가립니다."
+        },
+        "ja": {
+          "title": "みずがめ座η流星群",
+          "description": "ハレー彗星の塵によって生まれ、南半球では1時間あたり最大50個の流星が観測されます。2028年の極大は5月5日21:22(UTC)頃で、月の満ち具合は89%です。明るい月明かりが、明るい流星以外をかき消します。"
+        },
+        "zh-Hans": {
+          "title": "宝瓶座η流星雨",
+          "description": "由哈雷彗星的尘埃产生，南半球每小时最多可见50颗流星。2028年极大出现在5月5日 21:22（UTC）前后，月面被照亮89%。明亮的月光会盖过除最亮流星以外的大部分。"
+        },
+        "zh-Hant": {
+          "title": "寶瓶座η流星雨",
+          "description": "由哈雷彗星的塵埃產生，南半球每小時最多可見50顆流星。2028年極大出現在5月5日 21:22（UTC）前後，月面被照亮89%。明亮的月光會蓋過除最亮流星以外的大部分。"
+        },
+        "de": {
+          "title": "Eta-Aquariiden-Meteorschauer",
+          "description": "Erzeugt durch Staub des Halleyschen Kometen, mit bis zu 50 Meteoren pro Stunde auf der Südhalbkugel. 2028 fällt das Maximum auf den 5. Mai gegen 21:22 UTC; der Mond ist zu 89 % beleuchtet. Das helle Mondlicht überstrahlt alle bis auf die hellsten Meteore."
+        },
+        "es": {
+          "title": "Lluvia de Eta Acuáridas",
+          "description": "Producida por el polvo del cometa Halley, con hasta 50 meteoros por hora visibles desde el hemisferio sur. En 2028 el máximo llega el 5 de mayo (21:22 UTC), con la Luna iluminada al 89 %. La intensa luz de la Luna oculta todos los meteoros menos los más brillantes."
+        },
+        "fr": {
+          "title": "Pluie des Êta Aquarides",
+          "description": "Produite par la poussière de la comète de Halley, avec jusqu'à 50 météores par heure depuis l'hémisphère sud. En 2028, le maximum a lieu le 5 mai (21:22 UTC), avec une Lune éclairée à 89 %. Le vif clair de Lune efface tous les météores sauf les plus brillants."
+        },
+        "it": {
+          "title": "Sciame delle Eta Acquaridi",
+          "description": "Prodotto dalla polvere della cometa di Halley, con fino a 50 meteore all'ora dall'emisfero australe. Nel 2028 il picco cade il 5 maggio (21:22 UTC), con la Luna illuminata al 89%. La luce intensa della Luna cancella tutte le meteore tranne le più luminose."
+        },
+        "pt-BR": {
+          "title": "Chuva de Eta Aquáridas",
+          "description": "Produzida por poeira do cometa Halley, com até 50 meteoros por hora visíveis do hemisfério sul. Em 2028, o pico ocorre em 5 de maio (21:22 UTC), com a Lua 89% iluminada. O luar intenso ofusca todos os meteoros, exceto os mais brilhantes."
+        },
+        "ru": {
+          "title": "Метеорный поток Эта-Аквариды",
+          "description": "Образован пылью кометы Галлея, до 50 метеоров в час видно из Южного полушария. В 2028 году максимум приходится на 5 мая (21:22 UTC), Луна освещена на 89 %. Яркий лунный свет затмевает все метеоры, кроме самых ярких."
+        }
       }
     },
     {
@@ -264,7 +494,53 @@
       "category": "solsticeEquinox",
       "icon": "sun.max.fill",
       "date": "2028-06-20T20:02:00Z",
-      "source": "remote"
+      "source": "remote",
+      "localizedStrings": {
+        "en": {
+          "title": "Summer Solstice",
+          "description": "The longest day of the year in the Northern Hemisphere, when Earth's axial tilt is most inclined toward the Sun. In 2028 this happens on June 20 at 20:02 UTC."
+        },
+        "ko": {
+          "title": "하지",
+          "description": "북반구에서 낮이 가장 긴 날로, 지구의 자전축이 태양을 향해 가장 많이 기울어진 때입니다. 2028년에는 6월 20일 20:02(UTC)에 일어납니다."
+        },
+        "ja": {
+          "title": "夏至",
+          "description": "北半球で最も昼が長い日で、地球の自転軸が太陽に最も傾いている時です。2028年は6月20日20:02(UTC)に起こります。"
+        },
+        "zh-Hans": {
+          "title": "夏至",
+          "description": "北半球白天最长的一天，地球自转轴最大程度地朝向太阳。2028年发生在6月20日 20:02（UTC）。"
+        },
+        "zh-Hant": {
+          "title": "夏至",
+          "description": "北半球白天最長的一天，地球自轉軸最大程度地朝向太陽。2028年發生在6月20日 20:02（UTC）。"
+        },
+        "de": {
+          "title": "Sommersonnenwende",
+          "description": "Der längste Tag des Jahres auf der Nordhalbkugel, wenn die Erdachse am stärksten zur Sonne geneigt ist. 2028 ist es am 20. Juni um 20:02 UTC so weit."
+        },
+        "es": {
+          "title": "Solsticio de Verano",
+          "description": "El día más largo del año en el hemisferio norte, cuando la inclinación axial de la Tierra apunta más hacia el Sol. En 2028 ocurre el 20 de junio (20:02 UTC)."
+        },
+        "fr": {
+          "title": "Solstice d'Été",
+          "description": "Le jour le plus long de l'année dans l'hémisphère nord, lorsque l'inclinaison axiale est la plus orientée vers le Soleil. En 2028, cela se produit le 20 juin (20:02 UTC)."
+        },
+        "it": {
+          "title": "Solstizio d'Estate",
+          "description": "Il giorno più lungo dell'anno nell'emisfero boreale, quando l'asse terrestre è più inclinato verso il Sole. Nel 2028 avviene il 20 giugno (20:02 UTC)."
+        },
+        "pt-BR": {
+          "title": "Solstício de Verão",
+          "description": "O dia mais longo do ano no hemisfério norte, quando a inclinação axial da Terra aponta mais para o Sol. Em 2028, isso ocorre em 20 de junho (20:02 UTC)."
+        },
+        "ru": {
+          "title": "Летнее солнцестояние",
+          "description": "Самый длинный день в году в Северном полушарии, когда ось Земли наиболее наклонена к Солнцу. В 2028 году это происходит 20 июня (20:02 UTC)."
+        }
+      }
     },
     {
       "id": "june_bootids_2028",
@@ -335,7 +611,53 @@
       "category": "planetaryEvent",
       "icon": "globe",
       "date": "2028-07-03T22:18:00Z",
-      "source": "remote"
+      "source": "remote",
+      "localizedStrings": {
+        "en": {
+          "title": "Earth at Aphelion",
+          "description": "Earth reaches its farthest point from the Sun (about 152.1 million km). Seasons are caused by axial tilt, not distance. In 2028 this happens on July 3 at 22:18 UTC."
+        },
+        "ko": {
+          "title": "지구 원일점",
+          "description": "지구가 태양으로부터 가장 먼 지점(약 1억 5,210만 km)에 도달합니다. 계절은 거리가 아닌 자전축 기울기에 의해 결정됩니다. 2028년에는 7월 3일 22:18(UTC)에 일어납니다."
+        },
+        "ja": {
+          "title": "地球の遠日点",
+          "description": "地球が太陽から最も遠い点（約1億5,210万km）に到達します。季節は距離ではなく自転軸の傾きによって決まります。2028年は7月3日22:18(UTC)に起こります。"
+        },
+        "zh-Hans": {
+          "title": "地球远日点",
+          "description": "地球到达距太阳最远的点（约1.521亿公里）。季节由自转轴倾斜决定，而非距离。2028年发生在7月3日 22:18（UTC）。"
+        },
+        "zh-Hant": {
+          "title": "地球遠日點",
+          "description": "地球到達距太陽最遠的點（約1.521億公里）。季節由自轉軸傾斜決定，而非距離。2028年發生在7月3日 22:18（UTC）。"
+        },
+        "de": {
+          "title": "Erde im Aphel",
+          "description": "Die Erde erreicht ihren sonnenfernsten Punkt (ca. 152,1 Mio. km). Jahreszeiten werden durch die Achsneigung verursacht. 2028 ist es am 3. Juli um 22:18 UTC so weit."
+        },
+        "es": {
+          "title": "Tierra en Afelio",
+          "description": "La Tierra alcanza su punto más lejano del Sol (unos 152,1 millones de km). Las estaciones son causadas por la inclinación axial. En 2028 ocurre el 3 de julio (22:18 UTC)."
+        },
+        "fr": {
+          "title": "Terre à l'Aphélie",
+          "description": "La Terre atteint son point le plus éloigné du Soleil (environ 152,1 millions de km). Les saisons sont causées par l'inclinaison axiale. En 2028, cela se produit le 3 juillet (22:18 UTC)."
+        },
+        "it": {
+          "title": "Terra all'Afelio",
+          "description": "La Terra raggiunge il punto più lontano dal Sole (circa 152,1 milioni di km). Le stagioni dipendono dall'inclinazione assiale. Nel 2028 avviene il 3 luglio (22:18 UTC)."
+        },
+        "pt-BR": {
+          "title": "Terra no Afélio",
+          "description": "A Terra atinge seu ponto mais distante do Sol (cerca de 152,1 milhões de km). As estações são causadas pela inclinação axial. Em 2028, isso ocorre em 3 de julho (22:18 UTC)."
+        },
+        "ru": {
+          "title": "Земля в афелии",
+          "description": "Земля достигает самой удалённой точки от Солнца (около 152,1 млн км). Времена года определяются наклоном оси. В 2028 году это происходит 3 июля (22:18 UTC)."
+        }
+      }
     },
     {
       "id": "partial_lunar_eclipse_2028_07",
@@ -537,6 +859,52 @@
       "extraInfo": {
         "zhr": 110,
         "moonIllumination": 0.59
+      },
+      "localizedStrings": {
+        "en": {
+          "title": "Perseids Meteor Shower",
+          "description": "The most popular meteor shower, peaking in August with up to 110 bright meteors per hour. In 2028 the peak comes on August 12 around 14:29 UTC, with the Moon 59% illuminated. Moonlight will hide the fainter meteors."
+        },
+        "ko": {
+          "title": "페르세우스자리 유성우",
+          "description": "가장 인기 있는 유성우로, 8월에 시간당 최대 110개의 밝은 유성이 절정을 이룹니다. 2028년 극대는 8월 12일 14:29(UTC) 무렵이며 달 밝기는 59%입니다. 달빛 때문에 어두운 유성은 보기 어렵습니다."
+        },
+        "ja": {
+          "title": "ペルセウス座流星群",
+          "description": "最も人気のある流星群で、8月に1時間あたり最大110個の明るい流星がピークを迎えます。2028年の極大は8月12日14:29(UTC)頃で、月の満ち具合は59%です。月明かりで暗い流星は見えにくくなります。"
+        },
+        "zh-Hans": {
+          "title": "英仙座流星雨",
+          "description": "最受欢迎的流星雨，8月达到峰值时每小时最多110颗明亮流星。2028年极大出现在8月12日 14:29（UTC）前后，月面被照亮59%。月光会掩盖较暗的流星。"
+        },
+        "zh-Hant": {
+          "title": "英仙座流星雨",
+          "description": "最受歡迎的流星雨，8月達到峰值時每小時最多110顆明亮流星。2028年極大出現在8月12日 14:29（UTC）前後，月面被照亮59%。月光會掩蓋較暗的流星。"
+        },
+        "de": {
+          "title": "Perseiden-Meteorschauer",
+          "description": "Der beliebteste Meteorschauer, mit bis zu 110 hellen Meteoren pro Stunde im August. 2028 fällt das Maximum auf den 12. August gegen 14:29 UTC; der Mond ist zu 59 % beleuchtet. Das Mondlicht überstrahlt die schwächeren Meteore."
+        },
+        "es": {
+          "title": "Lluvia de Perseidas",
+          "description": "La lluvia más popular, con hasta 110 meteoros brillantes por hora en agosto. En 2028 el máximo llega el 12 de agosto (14:29 UTC), con la Luna iluminada al 59 %. La luz de la Luna ocultará los meteoros más débiles."
+        },
+        "fr": {
+          "title": "Pluie des Perséides",
+          "description": "La pluie la plus populaire, avec jusqu'à 110 météores brillants par heure en août. En 2028, le maximum a lieu le 12 août (14:29 UTC), avec une Lune éclairée à 59 %. Le clair de Lune masquera les météores les plus faibles."
+        },
+        "it": {
+          "title": "Sciame delle Perseidi",
+          "description": "Lo sciame più popolare, con fino a 110 meteore luminose all'ora in agosto. Nel 2028 il picco cade il 12 agosto (14:29 UTC), con la Luna illuminata al 59%. La luce della Luna nasconderà le meteore più deboli."
+        },
+        "pt-BR": {
+          "title": "Chuva de Perseidas",
+          "description": "A chuva mais popular, com até 110 meteoros brilhantes por hora em agosto. Em 2028, o pico ocorre em 12 de agosto (14:29 UTC), com a Lua 59% iluminada. O luar esconderá os meteoros mais fracos."
+        },
+        "ru": {
+          "title": "Метеорный поток Персеиды",
+          "description": "Самый популярный метеорный поток, до 110 ярких метеоров в час в августе. В 2028 году максимум приходится на 12 августа (14:29 UTC), Луна освещена на 59 %. Лунный свет скроет слабые метеоры."
+        }
       }
     },
     {
@@ -547,7 +915,53 @@
       "category": "solsticeEquinox",
       "icon": "sun.max.fill",
       "date": "2028-09-22T11:45:00Z",
-      "source": "remote"
+      "source": "remote",
+      "localizedStrings": {
+        "en": {
+          "title": "Autumnal Equinox",
+          "description": "Day and night are approximately equal in length worldwide, marking the start of autumn in the Northern Hemisphere. In 2028 this happens on September 22 at 11:45 UTC."
+        },
+        "ko": {
+          "title": "추분",
+          "description": "전 세계적으로 낮과 밤의 길이가 거의 같아지며, 북반구 가을의 시작을 알립니다. 2028년에는 9월 22일 11:45(UTC)에 일어납니다."
+        },
+        "ja": {
+          "title": "秋分",
+          "description": "世界中で昼と夜の長さがほぼ等しくなり、北半球の秋の始まりを示します。2028年は9月22日11:45(UTC)に起こります。"
+        },
+        "zh-Hans": {
+          "title": "秋分",
+          "description": "全球昼夜长度几乎相等，标志着北半球秋天的开始。2028年发生在9月22日 11:45（UTC）。"
+        },
+        "zh-Hant": {
+          "title": "秋分",
+          "description": "全球晝夜長度幾乎相等，標誌著北半球秋天的開始。2028年發生在9月22日 11:45（UTC）。"
+        },
+        "de": {
+          "title": "Herbsttagundnachtgleiche",
+          "description": "Tag und Nacht sind weltweit ungefähr gleich lang und markieren den Herbstbeginn auf der Nordhalbkugel. 2028 ist es am 22. September um 11:45 UTC so weit."
+        },
+        "es": {
+          "title": "Equinoccio de Otoño",
+          "description": "Día y noche tienen aproximadamente la misma duración, marcando el inicio del otoño en el hemisferio norte. En 2028 ocurre el 22 de septiembre (11:45 UTC)."
+        },
+        "fr": {
+          "title": "Équinoxe d'Automne",
+          "description": "Le jour et la nuit ont à peu près la même durée, marquant le début de l'automne dans l'hémisphère nord. En 2028, cela se produit le 22 septembre (11:45 UTC)."
+        },
+        "it": {
+          "title": "Equinozio d'Autunno",
+          "description": "Giorno e notte hanno circa la stessa durata, segnando l'inizio dell'autunno nell'emisfero boreale. Nel 2028 avviene il 22 settembre (11:45 UTC)."
+        },
+        "pt-BR": {
+          "title": "Equinócio de Outono",
+          "description": "Dia e noite têm aproximadamente a mesma duração, marcando o início do outono no hemisfério norte. Em 2028, isso ocorre em 22 de setembro (11:45 UTC)."
+        },
+        "ru": {
+          "title": "Осеннее равноденствие",
+          "description": "День и ночь примерно равны по продолжительности, знаменуя начало осени в Северном полушарии. В 2028 году это происходит 22 сентября (11:45 UTC)."
+        }
+      }
     },
     {
       "id": "neptune_opposition_2028",
@@ -619,6 +1033,52 @@
       "extraInfo": {
         "zhr": 20,
         "moonIllumination": 0.13
+      },
+      "localizedStrings": {
+        "en": {
+          "title": "Orionids Meteor Shower",
+          "description": "Another shower from Halley's Comet debris, producing about 20 fast meteors per hour in October. In 2028 the peak comes on October 21 around 06:40 UTC, with the Moon 13% illuminated. Dark skies make for good viewing."
+        },
+        "ko": {
+          "title": "오리온자리 유성우",
+          "description": "핼리 혜성 잔해에서 나오는 또 다른 유성우로, 10월에 시간당 약 20개의 빠른 유성을 만들어냅니다. 2028년 극대는 10월 21일 06:40(UTC) 무렵이며 달 밝기는 13%입니다. 하늘이 어두워 관측 조건이 좋습니다."
+        },
+        "ja": {
+          "title": "オリオン座流星群",
+          "description": "ハレー彗星の残骸による流星群で、10月に1時間あたり約20個の高速流星が出現します。2028年の極大は10月21日06:40(UTC)頃で、月の満ち具合は13%です。空が暗く、観測条件は良好です。"
+        },
+        "zh-Hans": {
+          "title": "猎户座流星雨",
+          "description": "另一个来自哈雷彗星碎片的流星雨，10月每小时约产生20颗快速流星。2028年极大出现在10月21日 06:40（UTC）前后，月面被照亮13%。夜空黑暗，观测条件良好。"
+        },
+        "zh-Hant": {
+          "title": "獵戶座流星雨",
+          "description": "另一個來自哈雷彗星碎片的流星雨，10月每小時約產生20顆快速流星。2028年極大出現在10月21日 06:40（UTC）前後，月面被照亮13%。夜空黑暗，觀測條件良好。"
+        },
+        "de": {
+          "title": "Orioniden-Meteorschauer",
+          "description": "Ein weiterer Schauer aus Halley-Kometentrümmern, mit etwa 20 schnellen Meteoren pro Stunde im Oktober. 2028 fällt das Maximum auf den 21. Oktober gegen 06:40 UTC; der Mond ist zu 13 % beleuchtet. Der dunkle Himmel bietet gute Bedingungen."
+        },
+        "es": {
+          "title": "Lluvia de Oriónidas",
+          "description": "Otra lluvia de los restos del cometa Halley, produciendo unos 20 meteoros rápidos por hora en octubre. En 2028 el máximo llega el 21 de octubre (06:40 UTC), con la Luna iluminada al 13 %. El cielo oscuro ofrece buenas condiciones."
+        },
+        "fr": {
+          "title": "Pluie des Orionides",
+          "description": "Autre pluie issue des débris de la comète de Halley, avec environ 20 météores rapides par heure en octobre. En 2028, le maximum a lieu le 21 octobre (06:40 UTC), avec une Lune éclairée à 13 %. Le ciel sombre offre de bonnes conditions."
+        },
+        "it": {
+          "title": "Sciame delle Orionidi",
+          "description": "Un altro sciame dai detriti della cometa di Halley, con circa 20 meteore veloci all'ora in ottobre. Nel 2028 il picco cade il 21 ottobre (06:40 UTC), con la Luna illuminata al 13%. Il cielo buio offre buone condizioni."
+        },
+        "pt-BR": {
+          "title": "Chuva de Orionídeas",
+          "description": "Outra chuva dos detritos do cometa Halley, produzindo cerca de 20 meteoros rápidos por hora em outubro. Em 2028, o pico ocorre em 21 de outubro (06:40 UTC), com a Lua 13% iluminada. O céu escuro oferece boas condições."
+        },
+        "ru": {
+          "title": "Метеорный поток Ориониды",
+          "description": "Ещё один поток от остатков кометы Галлея, около 20 быстрых метеоров в час в октябре. В 2028 году максимум приходится на 21 октября (06:40 UTC), Луна освещена на 13 %. Тёмное небо создаёт хорошие условия для наблюдений."
+        }
       }
     },
     {
@@ -803,6 +1263,52 @@
       "extraInfo": {
         "zhr": 15,
         "moonIllumination": 0.01
+      },
+      "localizedStrings": {
+        "en": {
+          "title": "Leonids Meteor Shower",
+          "description": "Known for periodic meteor storms. Typically 15 meteors per hour, but can produce thousands during storms. In 2028 the peak comes on November 17 around 12:01 UTC, with the Moon 1% illuminated. Dark skies make for good viewing."
+        },
+        "ko": {
+          "title": "사자자리 유성우",
+          "description": "주기적인 유성 폭풍으로 유명합니다. 보통 시간당 15개이지만, 폭풍 시 수천 개가 될 수 있습니다. 2028년 극대는 11월 17일 12:01(UTC) 무렵이며 달 밝기는 1%입니다. 하늘이 어두워 관측 조건이 좋습니다."
+        },
+        "ja": {
+          "title": "しし座流星群",
+          "description": "周期的な流星嵐で知られています。通常は1時間あたり15個ですが、嵐の際は数千個になることがあります。2028年の極大は11月17日12:01(UTC)頃で、月の満ち具合は1%です。空が暗く、観測条件は良好です。"
+        },
+        "zh-Hans": {
+          "title": "狮子座流星雨",
+          "description": "以周期性流星暴著称。通常每小时15颗，但暴发时可达数千颗。2028年极大出现在11月17日 12:01（UTC）前后，月面被照亮1%。夜空黑暗，观测条件良好。"
+        },
+        "zh-Hant": {
+          "title": "獅子座流星雨",
+          "description": "以週期性流星暴著稱。通常每小時15顆，但爆發時可達數千顆。2028年極大出現在11月17日 12:01（UTC）前後，月面被照亮1%。夜空黑暗，觀測條件良好。"
+        },
+        "de": {
+          "title": "Leoniden-Meteorschauer",
+          "description": "Bekannt für periodische Meteorstürme. Normalerweise 15 Meteore pro Stunde, kann aber Tausende erreichen. 2028 fällt das Maximum auf den 17. November gegen 12:01 UTC; der Mond ist zu 1 % beleuchtet. Der dunkle Himmel bietet gute Bedingungen."
+        },
+        "es": {
+          "title": "Lluvia de Leónidas",
+          "description": "Conocida por tormentas periódicas. Normalmente 15 meteoros por hora, pero puede producir miles. En 2028 el máximo llega el 17 de noviembre (12:01 UTC), con la Luna iluminada al 1 %. El cielo oscuro ofrece buenas condiciones."
+        },
+        "fr": {
+          "title": "Pluie des Léonides",
+          "description": "Connue pour ses tempêtes périodiques. Normalement 15 météores par heure, mais peut en produire des milliers. En 2028, le maximum a lieu le 17 novembre (12:01 UTC), avec une Lune éclairée à 1 %. Le ciel sombre offre de bonnes conditions."
+        },
+        "it": {
+          "title": "Sciame delle Leonidi",
+          "description": "Noto per le tempeste meteoriche periodiche. Normalmente 15 meteore all'ora, ma può produrne migliaia. Nel 2028 il picco cade il 17 novembre (12:01 UTC), con la Luna illuminata al 1%. Il cielo buio offre buone condizioni."
+        },
+        "pt-BR": {
+          "title": "Chuva de Leônidas",
+          "description": "Conhecida por tempestades periódicas. Normalmente 15 meteoros por hora, mas pode produzir milhares. Em 2028, o pico ocorre em 17 de novembro (12:01 UTC), com a Lua 1% iluminada. O céu escuro oferece boas condições."
+        },
+        "ru": {
+          "title": "Метеорный поток Леониды",
+          "description": "Известен периодическими метеорными бурями. Обычно 15 метеоров в час, но может достигать тысяч. В 2028 году максимум приходится на 17 ноября (12:01 UTC), Луна освещена на 1 %. Тёмное небо создаёт хорошие условия для наблюдений."
+        }
       }
     },
     {
@@ -875,6 +1381,52 @@
       "extraInfo": {
         "zhr": 150,
         "moonIllumination": 0.05
+      },
+      "localizedStrings": {
+        "en": {
+          "title": "Geminids Meteor Shower",
+          "description": "The strongest meteor shower of the year, producing up to 150 multicolored meteors per hour in December. In 2028 the peak comes on December 14 around 01:58 UTC, with the Moon 5% illuminated. Dark skies make for good viewing."
+        },
+        "ko": {
+          "title": "쌍둥이자리 유성우",
+          "description": "올해 가장 강력한 유성우로, 12월에 시간당 최대 150개의 다양한 색상의 유성이 나타납니다. 2028년 극대는 12월 14일 01:58(UTC) 무렵이며 달 밝기는 5%입니다. 하늘이 어두워 관측 조건이 좋습니다."
+        },
+        "ja": {
+          "title": "ふたご座流星群",
+          "description": "年間最強の流星群で、12月に1時間あたり最大150個の多色の流星が出現します。2028年の極大は12月14日01:58(UTC)頃で、月の満ち具合は5%です。空が暗く、観測条件は良好です。"
+        },
+        "zh-Hans": {
+          "title": "双子座流星雨",
+          "description": "全年最强的流星雨，12月每小时最多产生150颗多色流星。2028年极大出现在12月14日 01:58（UTC）前后，月面被照亮5%。夜空黑暗，观测条件良好。"
+        },
+        "zh-Hant": {
+          "title": "雙子座流星雨",
+          "description": "全年最強的流星雨，12月每小時最多產生150顆多色流星。2028年極大出現在12月14日 01:58（UTC）前後，月面被照亮5%。夜空黑暗，觀測條件良好。"
+        },
+        "de": {
+          "title": "Geminiden-Meteorschauer",
+          "description": "Der stärkste Meteorschauer des Jahres, mit bis zu 150 bunten Meteoren pro Stunde im Dezember. 2028 fällt das Maximum auf den 14. Dezember gegen 01:58 UTC; der Mond ist zu 5 % beleuchtet. Der dunkle Himmel bietet gute Bedingungen."
+        },
+        "es": {
+          "title": "Lluvia de Gemínidas",
+          "description": "La lluvia más intensa del año, con hasta 150 meteoros multicolores por hora en diciembre. En 2028 el máximo llega el 14 de diciembre (01:58 UTC), con la Luna iluminada al 5 %. El cielo oscuro ofrece buenas condiciones."
+        },
+        "fr": {
+          "title": "Pluie des Géminides",
+          "description": "La pluie la plus intense de l'année, avec jusqu'à 150 météores multicolores par heure en décembre. En 2028, le maximum a lieu le 14 décembre (01:58 UTC), avec une Lune éclairée à 5 %. Le ciel sombre offre de bonnes conditions."
+        },
+        "it": {
+          "title": "Sciame delle Geminidi",
+          "description": "Lo sciame più intenso dell'anno, con fino a 150 meteore multicolori all'ora in dicembre. Nel 2028 il picco cade il 14 dicembre (01:58 UTC), con la Luna illuminata al 5%. Il cielo buio offre buone condizioni."
+        },
+        "pt-BR": {
+          "title": "Chuva de Geminídeas",
+          "description": "A chuva mais intensa do ano, com até 150 meteoros multicoloridos por hora em dezembro. Em 2028, o pico ocorre em 14 de dezembro (01:58 UTC), com a Lua 5% iluminada. O céu escuro oferece boas condições."
+        },
+        "ru": {
+          "title": "Метеорный поток Геминиды",
+          "description": "Сильнейший метеорный поток года, до 150 разноцветных метеоров в час в декабре. В 2028 году максимум приходится на 14 декабря (01:58 UTC), Луна освещена на 5 %. Тёмное небо создаёт хорошие условия для наблюдений."
+        }
       }
     },
     {
@@ -885,7 +1437,53 @@
       "category": "solsticeEquinox",
       "icon": "sun.max.fill",
       "date": "2028-12-21T08:20:00Z",
-      "source": "remote"
+      "source": "remote",
+      "localizedStrings": {
+        "en": {
+          "title": "Winter Solstice",
+          "description": "The shortest day of the year in the Northern Hemisphere, when Earth's axial tilt is farthest from the Sun. In 2028 this happens on December 21 at 08:20 UTC."
+        },
+        "ko": {
+          "title": "동지",
+          "description": "북반구에서 낮이 가장 짧은 날로, 지구의 자전축이 태양으로부터 가장 멀리 기울어진 때입니다. 2028년에는 12월 21일 08:20(UTC)에 일어납니다."
+        },
+        "ja": {
+          "title": "冬至",
+          "description": "北半球で最も昼が短い日で、地球の自転軸が太陽から最も遠ざかっている時です。2028年は12月21日08:20(UTC)に起こります。"
+        },
+        "zh-Hans": {
+          "title": "冬至",
+          "description": "北半球白天最短的一天，地球自转轴最大程度地远离太阳。2028年发生在12月21日 08:20（UTC）。"
+        },
+        "zh-Hant": {
+          "title": "冬至",
+          "description": "北半球白天最短的一天，地球自轉軸最大程度地遠離太陽。2028年發生在12月21日 08:20（UTC）。"
+        },
+        "de": {
+          "title": "Wintersonnenwende",
+          "description": "Der kürzeste Tag des Jahres auf der Nordhalbkugel, wenn die Erdachse am weitesten von der Sonne entfernt ist. 2028 ist es am 21. Dezember um 08:20 UTC so weit."
+        },
+        "es": {
+          "title": "Solsticio de Invierno",
+          "description": "El día más corto del año en el hemisferio norte, cuando la inclinación axial está más alejada del Sol. En 2028 ocurre el 21 de diciembre (08:20 UTC)."
+        },
+        "fr": {
+          "title": "Solstice d'Hiver",
+          "description": "Le jour le plus court de l'année dans l'hémisphère nord, lorsque l'inclinaison axiale est la plus éloignée du Soleil. En 2028, cela se produit le 21 décembre (08:20 UTC)."
+        },
+        "it": {
+          "title": "Solstizio d'Inverno",
+          "description": "Il giorno più corto dell'anno nell'emisfero boreale, quando l'asse terrestre è più distante dal Sole. Nel 2028 avviene il 21 dicembre (08:20 UTC)."
+        },
+        "pt-BR": {
+          "title": "Solstício de Inverno",
+          "description": "O dia mais curto do ano no hemisfério norte, quando a inclinação axial está mais distante do Sol. Em 2028, isso ocorre em 21 de dezembro (08:20 UTC)."
+        },
+        "ru": {
+          "title": "Зимнее солнцестояние",
+          "description": "Самый короткий день в году в Северном полушарии, когда ось Земли наиболее удалена от Солнца. В 2028 году это происходит 21 декабря (08:20 UTC)."
+        }
+      }
     },
     {
       "id": "ursids_2028",
