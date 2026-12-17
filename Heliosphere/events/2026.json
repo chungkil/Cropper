@@ -259,7 +259,7 @@
         },
         "ko": {
           "title": "개기 월식",
-          "description": "58분간의 개기 상태를 가진 개기 월식(블러드 문)입니다. 동아시아, 호주, 태평양, 북미 서부에서 관측 가능합니다."
+          "description": "58분간의 개기 상태를 가진 개기 월식(블러드 문)입니다. 동아시아, 오스트레일리아, 태평양, 북미 서부에서 관측 가능합니다."
         },
         "ja": {
           "title": "皆既月食",
@@ -1631,7 +1631,7 @@
           "description": "冬至前後從小熊座輻射的小型流星雨,極大時每小時約10顆。2026年98%的明亮月光會蓋過除最亮流星以外的大部分。"
         },
         "de": {
-          "title": "Ursiden-Meteorstrom",
+          "title": "Ursiden-Meteorschauer",
           "description": "Ein kleiner Strom, der um die Wintersonnenwende aus dem Kleinen Bären strahlt, mit etwa 10 Meteoren pro Stunde im Maximum. 2026 überstrahlt ein zu 98 % beleuchteter Mond alle bis auf die hellsten Meteore."
         },
         "es": {
