@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보 처리방침 — 입체앨범</title>
+<style>
+:root{--paper:#FFF6EE;--ink:#24456E;--accent:#FF6C8C;--sub:#8A6F66;--card:#FFFFFF}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI',Roboto,sans-serif;background:var(--paper);color:#2d3748;line-height:1.8}
+html[data-lang="ko"] .l-en{display:none}
+html[data-lang="en"] .l-ko{display:none}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px 60px}
+.langbar{display:flex;justify-content:flex-end;padding:14px 0}
+.langbar button{border:1px solid var(--accent);background:transparent;color:var(--accent);padding:5px 14px;cursor:pointer;font-size:14px}
+.langbar button:first-child{border-radius:8px 0 0 8px}
+.langbar button:last-child{border-radius:0 8px 8px 0}
+.langbar button.on{background:var(--accent);color:#fff}
+h1{color:var(--ink);font-size:1.7rem;margin:16px 0 4px}
+.date{color:var(--sub);font-size:.9rem;margin-bottom:28px}
+.card{background:var(--card);border-radius:14px;padding:26px 26px;box-shadow:0 4px 18px rgba(36,69,110,.08);margin-bottom:18px}
+.card h2{color:var(--ink);font-size:1.15rem;margin-bottom:10px}
+.card p, .card li{font-size:.95rem}
+.card p + p{margin-top:8px}
+.card ul{padding-left:20px;margin-top:6px}
+.hl{background:#FFEFF2;border-left:4px solid var(--accent);padding:14px 18px;border-radius:8px;font-weight:600;color:var(--ink)}
+a{color:var(--accent)}
+.back{display:inline-block;margin-top:10px;color:var(--ink);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="langbar">
+    <button id="btn-ko" class="on" onclick="setLang('ko')">한국어</button>
+    <button id="btn-en" onclick="setLang('en')">English</button>
+  </div>
+
+  <h1><span class="l-ko">개인정보 처리방침</span><span class="l-en">Privacy Policy</span></h1>
+  <p class="date"><span class="l-ko">앱: 입체앨범 (iPhone·iPad) · 최종 수정일: 2026년 12월 17일</span><span class="l-en">App: ObjectAlbum (iPhone, iPad) · Last updated: December 17, 2026</span></p>
+
+  <div class="card">
+    <p class="hl">
+      <span class="l-ko">입체앨범의 개발자는 어떤 개인정보도 수집하지 않습니다. 사진과 3D 사진은 기기 안에서 만들어지고, 사용자의 기기와 사용자 본인의 iCloud에만 저장됩니다.</span>
+      <span class="l-en">The developer of ObjectAlbum does not collect any personal information. Photos and 3D photos are made on your device and are stored only on your devices and in your own iCloud.</span>
+    </p>
+  </div>
+
+  <div class="card">
+    <h2><span class="l-ko">1. 수집하는 정보</span><span class="l-en">1. Information We Collect</span></h2>
+    <p><span class="l-ko">개발자가 받는 정보는 없습니다. 이 앱에는 로그인, 계정, 광고, 분석 도구, 개발자의 서버가 없으며, 사진, 이름, 이메일, 위치, 사용 기록 등 어떤 정보도 개발자에게 전송되지 않습니다.</span>
+    <span class="l-en">The developer receives no information. The app has no sign-in, no accounts, no ads, no analytics, and no developer servers, and nothing — photos, names, email addresses, locations, or usage records — is sent to the developer.</span></p>
+  </div>
+
+  <div class="card">
+    <h2><span class="l-ko">2. 카메라 사용</span><span class="l-en">2. Camera Use</span></h2>
+    <p><span class="l-ko">카메라는 물건을 둘러 찍을 때와, 만든 물건을 AR로 실제 크기로 놓아 볼 때만 씁니다. 찍은 사진과 LiDAR 거리, 카메라 위치는 기기 안에서 3D 사진을 만드는 데만 쓰이며 외부로 전송되지 않습니다.</span>
+    <span class="l-en">The camera is used only to capture the object you walk around and to place a finished object in AR at real size. The captured photos, LiDAR depth, and camera positions are used only to make the 3D photo on your device and are never transmitted.</span></p>
+    <p><span class="l-ko">AR로 놓아 볼 때의 카메라 영상은 저장하지 않습니다. 카메라 권한을 거부하면 찍기와 AR은 쓸 수 없지만 앨범 보기는 그대로 됩니다.</span>
+    <span class="l-en">Camera frames used for AR placement are not stored. If you decline camera permission, capture and AR are unavailable, but you can still browse your album.</span></p>
+  </div>
+
+  <div class="card">
+    <h2><span class="l-ko">3. 데이터 저장</span><span class="l-en">3. Data Storage</span></h2>
+    <p><span class="l-ko"><b>원본 촬영</b> — 찍은 사진과 LiDAR 거리는 찍은 기기의 앱 저장 공간에만 저장됩니다. iCloud로 보내지 않습니다.</span>
+    <span class="l-en"><b>Original captures</b> — The photos and LiDAR depth you capture are stored only in the app's storage on the device that took them. They are not sent to iCloud.</span></p>
+    <p><span class="l-ko"><b>앨범</b> — 3D 사진, 목록용 사진, 이름·날짜·메모·분류·태그는 기기에 저장되고, iCloud에 로그인되어 있으면 사용자 본인의 iCloud 개인 데이터베이스(Apple CloudKit)에 저장되어 같은 계정의 기기끼리 맞춰집니다.</span>
+    <span class="l-en"><b>Album</b> — 3D photos, thumbnail photos, and names, dates, notes, categories, and tags are stored on your device and, if you are signed in to iCloud, in your own iCloud private database (Apple CloudKit) so they sync across devices on the same account.</span></p>
+    <p><span class="l-ko">개발자는 이 데이터에 접근할 수 없습니다. 앱에서 물건을 지우면 그 3D 사진과 원본 촬영이 함께 지워집니다. 앱을 삭제하면 기기 데이터가 삭제되며, iCloud에 남은 앨범은 기기 설정의 iCloud 저장 공간 관리에서 지울 수 있습니다.</span>
+    <span class="l-en">The developer cannot access this data. Deleting an item in the app removes its 3D photo and its original capture. Deleting the app removes on-device data, and any album data left in iCloud can be removed from iCloud storage management in your device's Settings.</span></p>
+  </div>
+
+  <div class="card">
+    <h2><span class="l-ko">4. 보내기</span><span class="l-en">4. Sharing</span></h2>
+    <p><span class="l-ko">사용자가 '보내기'를 고를 때만 돌아가는 영상, 사진 또는 3D 파일이 만들어지고, 사용자가 시스템 공유 화면에서 고른 앱이나 받는 사람에게 전달됩니다. 개발자를 거치지 않습니다.</span>
+    <span class="l-en">Only when you choose Share is a spinning video, photo, or 3D file created, and it goes to the app or recipient you pick in the system share sheet. It never passes through the developer.</span></p>
+  </div>
+
+  <div class="card">
+    <h2><span class="l-ko">5. 제3자 서비스</span><span class="l-en">5. Third-Party Services</span></h2>
+    <p><span class="l-ko">광고 SDK, 분석 SDK, 소셜 로그인을 사용하지 않습니다. 3D 사진을 만드는 학습 엔진(오픈 소스 msplat)은 앱 안에 들어 있어 기기에서만 동작합니다. 동기화에는 Apple의 iCloud(CloudKit)만 쓰며, Apple의 개인정보 처리방침(<a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>)을 따릅니다.</span>
+    <span class="l-en">The app uses no advertising SDKs, no analytics SDKs, and no social sign-in. The engine that makes 3D photos (the open-source msplat) is built into the app and runs only on your device. Sync uses only Apple's iCloud (CloudKit), governed by Apple's Privacy Policy (<a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>).</span></p>
+  </div>
+
+  <div class="card">
+    <h2><span class="l-ko">6. 아동의 개인정보</span><span class="l-en">6. Children's Privacy</span></h2>
+    <p><span class="l-ko">개발자는 어떤 정보도 수집하지 않으므로 아동의 개인정보 역시 수집하지 않습니다. 아이 작품을 찍더라도 사진은 기기와 사용자 본인의 iCloud에만 남습니다.</span>
+    <span class="l-en">Since the developer collects nothing, no information from children is collected either. Even when you capture your child's artwork, the photos stay only on your devices and in your own iCloud.</span></p>
+  </div>
+
+  <div class="card">
+    <h2><span class="l-ko">7. 정책 변경</span><span class="l-en">7. Changes to This Policy</span></h2>
+    <p><span class="l-ko">정책이 변경되면 이 페이지에 게시하고 최종 수정일을 갱신합니다.</span>
+    <span class="l-en">If this policy changes, we will post the update on this page and revise the date above.</span></p>
+  </div>
+
+  <div class="card">
+    <h2><span class="l-ko">8. 문의</span><span class="l-en">8. Contact</span></h2>
+    <p><span class="l-ko">개인정보에 관한 문의는 아래 이메일로 보내 주세요.</span><span class="l-en">For privacy questions, please email us.</span><br>
+    <a href="mailto:chungkil.cksw@gmail.com">chungkil.cksw@gmail.com</a></p>
+  </div>
+
+  <a class="back" href="index.html"><span class="l-ko">← 홈으로</span><span class="l-en">← Back to Home</span></a>
+</div>
+
+<script>
+function setLang(l){
+  document.documentElement.setAttribute('data-lang', l);
+  document.getElementById('btn-ko').classList.toggle('on', l==='ko');
+  document.getElementById('btn-en').classList.toggle('on', l==='en');
+  try{localStorage.setItem('oa-lang', l);}catch(e){}
+}
+try{var s=localStorage.getItem('oa-lang'); if(s==='en') setLang('en'); else if(!s && !(navigator.language||'').startsWith('ko')) setLang('en');}catch(e){}
+</script>
+</body>
+</html>

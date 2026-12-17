@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>입체앨범 — 둘러 찍어 돌려 보는 3D 사진 앨범</title>
+<meta property="og:title" content="입체앨범 — ObjectAlbum">
+<meta property="og:description" content="간직하고 싶은 물건을 iPhone으로 둘러 찍으면 돌려 볼 수 있는 3D 사진이 됩니다. 만들기부터 보기까지 모두 기기 안에서.">
+<style>
+:root{--paper:#FFF6EE;--ink:#24456E;--ink2:#2F5C93;--accent:#FF6C8C;--accent2:#FFB86E;--sub:#8A6F66;--card:#FFFFFF}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Segoe UI',Roboto,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7}
+html[data-lang="ko"] .l-en{display:none}
+html[data-lang="en"] .l-ko{display:none}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.langbar{display:flex;justify-content:flex-end;padding:14px 0}
+.langbar button{border:1px solid var(--accent);background:transparent;color:var(--accent);padding:5px 14px;cursor:pointer;font-size:14px}
+.langbar button:first-child{border-radius:8px 0 0 8px}
+.langbar button:last-child{border-radius:0 8px 8px 0}
+.langbar button.on{background:var(--accent);color:#fff}
+.hero{text-align:center;padding:40px 0 50px}
+.hero img.icon{width:120px;height:120px;border-radius:27px;box-shadow:0 8px 30px rgba(255,108,140,.28)}
+.hero h1{font-size:2.2rem;margin:22px 0 10px;letter-spacing:-.5px}
+.hero p.tag{font-size:1.15rem;color:var(--sub);margin-bottom:26px}
+.soon{display:inline-block;font-size:.95rem;color:#fff;background:linear-gradient(90deg,var(--accent2),var(--accent));padding:8px 18px;border-radius:999px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:10px 0 54px}
+.stat{background:var(--card);border-radius:14px;padding:22px 8px;text-align:center;box-shadow:0 4px 18px rgba(36,69,110,.08)}
+.stat b{display:block;font-size:1.5rem;color:var(--accent)}
+.stat span{font-size:.9rem;color:var(--sub)}
+h2.sec{font-size:1.5rem;margin:0 0 22px;text-align:center}
+h2.sec::after{content:"";display:block;width:44px;height:3px;background:var(--accent);margin:10px auto 0;border-radius:2px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:56px}
+.card{background:var(--card);border-radius:16px;padding:24px 20px;box-shadow:0 4px 18px rgba(36,69,110,.08)}
+.card .em{font-size:1.7rem}
+.card h3{font-size:1.05rem;margin:10px 0 6px}
+.card p{font-size:.92rem;color:#4a5568}
+.req{background:var(--card);border-radius:16px;padding:22px 24px;box-shadow:0 4px 18px rgba(36,69,110,.08);margin-bottom:60px;font-size:.95rem;color:#4a5568}
+.req li{margin-left:20px}
+footer{background:var(--ink);color:#dfe7f2;padding:36px 0;text-align:center;font-size:.9rem}
+footer a{color:#fff;text-decoration:none;margin:0 12px}
+footer a:hover{text-decoration:underline}
+footer .cr{margin-top:14px;color:#9fb3c8}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.hero h1{font-size:1.7rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="langbar">
+    <button id="btn-ko" class="on" onclick="setLang('ko')">한국어</button>
+    <button id="btn-en" onclick="setLang('en')">English</button>
+  </div>
+
+  <section class="hero">
+    <img class="icon" src="icon.png" alt="입체앨범 앱 아이콘">
+    <h1><span class="l-ko">입체앨범</span><span class="l-en">ObjectAlbum</span></h1>
+    <p class="tag">
+      <span class="l-ko">간직하고 싶은 물건을 둘러 찍으면, 돌려 볼 수 있는 3D 사진이 됩니다 — 만들기부터 보기까지 모두 iPhone 안에서</span>
+      <span class="l-en">Walk around something you want to keep and it becomes a 3D photo you can spin — made and viewed entirely on your iPhone</span>
+    </p>
+    <span class="soon"><span class="l-ko">곧 App Store에서 만나요</span><span class="l-en">Coming soon to the App Store</span></span>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><b><span class="l-ko">약 5분</span><span class="l-en">~5 min</span></b><span class="l-ko">사진 60장 만들기</span><span class="l-en">to make 60 photos into 3D</span></div>
+    <div class="stat"><b>0</b><span class="l-ko">서버로 보내는 사진</span><span class="l-en">photos sent to a server</span></div>
+    <div class="stat"><b>1:1</b><span class="l-ko">실제 크기 AR</span><span class="l-en">real-size AR</span></div>
+    <div class="stat"><b>iCloud</b><span class="l-ko">기기끼리 앨범 맞추기</span><span class="l-en">album sync across devices</span></div>
+  </section>
+
+  <h2 class="sec"><span class="l-ko">주요 기능</span><span class="l-en">Features</span></h2>
+  <section class="grid">
+    <div class="card"><div class="em">📷</div>
+      <h3><span class="l-ko">둘러 찍기</span><span class="l-en">Walk-around Capture</span></h3>
+      <p><span class="l-ko">물건 주위를 천천히 돌면 자동으로 찍힙니다. 위에서 본 원판이 아직 찍지 않은 자리를 알려 줍니다.</span>
+      <span class="l-en">Just walk slowly around the object and photos are taken automatically. A top-down dial shows the spots you still need.</span></p></div>
+    <div class="card"><div class="em">🧊</div>
+      <h3><span class="l-ko">iPhone에서 3D로 만들기</span><span class="l-en">Made into 3D on iPhone</span></h3>
+      <p><span class="l-ko">카메라 위치를 다시 맞추고 3D Gaussian Splatting으로 학습한 뒤 찍은 물건만 잘라 냅니다. 기기가 뜨거워지면 쉬어 가며 만듭니다.</span>
+      <span class="l-en">It refines the camera positions, trains a 3D Gaussian Splatting model, and trims away everything but your object — pacing itself when the phone gets warm.</span></p></div>
+    <div class="card"><div class="em">🔄</div>
+      <h3><span class="l-ko">돌려 보기</span><span class="l-en">Spin and Zoom</span></h3>
+      <p><span class="l-ko">손가락으로 돌리고 당겨 어느 쪽에서든 봅니다. 찍을 때의 빛과 색이 그대로 남습니다.</span>
+      <span class="l-en">Turn and pinch to see it from any side, with the light and colors of the moment you captured it.</span></p></div>
+    <div class="card"><div class="em">🗂️</div>
+      <h3><span class="l-ko">앨범으로 모으기</span><span class="l-en">An Album for Keepsakes</span></h3>
+      <p><span class="l-ko">이름·날짜·메모를 붙이고, 아이별·종류별로 분류하고, 태그로 찾습니다. 아이 작품, 피규어, 선물, 기념품을 한곳에.</span>
+      <span class="l-en">Add names, dates, and notes, group by child or kind, and find things by tag — kids' artwork, figures, gifts, and souvenirs in one place.</span></p></div>
+    <div class="card"><div class="em">📏</div>
+      <h3><span class="l-ko">실제 크기로 놓기</span><span class="l-en">Place at Real Size</span></h3>
+      <p><span class="l-ko">만든 물건을 AR로 탁자나 바닥 위에 실제 크기 그대로 놓아 봅니다. LiDAR가 있는 iPhone은 크기와 형상이 더 정확합니다.</span>
+      <span class="l-en">Set your object on a table or floor in AR at its true size. iPhones with LiDAR capture size and shape even more accurately.</span></p></div>
+    <div class="card"><div class="em">💌</div>
+      <h3><span class="l-ko">영상으로 보내기</span><span class="l-en">Share as a Video</span></h3>
+      <p><span class="l-ko">물건 둘레를 한 바퀴 도는 영상을 만들어 메시지로 보냅니다. 사진이나 3D 파일(.ply)로도 보낼 수 있습니다.</span>
+      <span class="l-en">Make a short video circling the object and send it in Messages — or share a photo or the 3D file (.ply).</span></p></div>
+    <div class="card"><div class="em">☁️</div>
+      <h3><span class="l-ko">iCloud 동기화</span><span class="l-en">iCloud Sync</span></h3>
+      <p><span class="l-ko">앨범은 내 iCloud에 저장되어 같은 계정의 iPhone·iPad에서 함께 봅니다. 원본 촬영 사진은 찍은 기기에만 남습니다.</span>
+      <span class="l-en">Your album lives in your own iCloud, so it appears on your other iPhones and iPads. Original capture photos stay on the device that took them.</span></p></div>
+    <div class="card"><div class="em">🔒</div>
+      <h3><span class="l-ko">사진은 밖으로 나가지 않습니다</span><span class="l-en">Your Photos Stay Yours</span></h3>
+      <p><span class="l-ko">3D로 만드는 일은 모두 기기 안에서 합니다. 개발자의 서버도, 계정도, 광고도, 분석 도구도 없습니다.</span>
+      <span class="l-en">All 3D processing happens on your device. There are no developer servers, no accounts, no ads, and no analytics.</span></p></div>
+    <div class="card"><div class="em">👶</div>
+      <h3><span class="l-ko">아이 작품을 오래오래</span><span class="l-en">Keep Kids' Artwork Forever</span></h3>
+      <p><span class="l-ko">찰흙 공룡, 종이 왕관, 레고 우주선처럼 버리기 아까운 작품을 자리 차지 없이 입체 그대로 남깁니다.</span>
+      <span class="l-en">Clay dinosaurs, paper crowns, LEGO spaceships — keep the pieces you can't bear to throw away, in full 3D, without the clutter.</span></p></div>
+  </section>
+
+  <h2 class="sec"><span class="l-ko">필요한 기기</span><span class="l-en">Requirements</span></h2>
+  <section class="req">
+    <ul>
+      <li><span class="l-ko">iOS 27 이상</span><span class="l-en">iOS 27 or later</span></li>
+      <li><span class="l-ko">3D로 만들기는 메모리가 넉넉한 최신 기기가 필요합니다. iPhone 17 Pro에서 확인했습니다(사진 60장에 약 5분).</span><span class="l-en">Making 3D photos needs a recent device with plenty of memory. Tested on iPhone 17 Pro (about 5 minutes for 60 photos).</span></li>
+      <li><span class="l-ko">LiDAR가 있으면 거리로 형상을 바로잡고, 없으면 사진만으로 만듭니다.</span><span class="l-en">With LiDAR, depth is used to refine the shape; without it, photos alone are used.</span></li>
+    </ul>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <a href="privacy.html"><span class="l-ko">개인정보 처리방침</span><span class="l-en">Privacy Policy</span></a>
+    <a href="support.html"><span class="l-ko">지원</span><span class="l-en">Support</span></a>
+    <a href="mailto:chungkil.cksw@gmail.com">Contact</a>
+    <div class="cr">© 2026 Chungkil Kim. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+function setLang(l){
+  document.documentElement.setAttribute('data-lang', l);
+  document.getElementById('btn-ko').classList.toggle('on', l==='ko');
+  document.getElementById('btn-en').classList.toggle('on', l==='en');
+  try{localStorage.setItem('oa-lang', l);}catch(e){}
+}
+try{var s=localStorage.getItem('oa-lang'); if(s==='en') setLang('en'); else if(!s && !(navigator.language||'').startsWith('ko')) setLang('en');}catch(e){}
+</script>
+</body>
+</html>
