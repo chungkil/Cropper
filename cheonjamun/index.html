@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>천자문 배우기 — 서당식 한문 학습과 한자 사전</title>
 <meta property="og:title" content="천자문 배우기 — Learn Cheonjamun">
-<meta property="og:description" content="천자문 1,000자를 125과로 — 서당의 방식 그대로. 전 구절 성독 낭독과 새김·직역·전고까지. 광고도 인앱 결제도 없는 유료 한 번 구매.">
+<meta property="og:description" content="천자문 1,000자를 125과로 — 서당의 방식 그대로. 전 구절 성독 낭독과 새김·직역·전고까지. 광고도 구독도 없이 한 번 구매로 끝까지. iPhone·iPad·Android.">
 <style>
 :root{--paper:#F3E8D7;--paper2:#FAF4E9;--ink:#1A365D;--ink2:#2B4A7A;--red:#B22222;--sub:#8A7059;--card:#FFFFFF}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -22,8 +22,13 @@ html[data-lang="en"] .l-ko{display:none}
 .hero img.icon{width:120px;height:120px;border-radius:27px;box-shadow:0 8px 30px rgba(26,54,93,.18)}
 .hero h1{font-size:2.2rem;margin:22px 0 10px;letter-spacing:-.5px}
 .hero p.tag{font-size:1.15rem;color:var(--sub);margin-bottom:26px}
+.badge{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px}
+.badge a{display:block;height:54px;overflow:hidden}
 .badge img{height:54px}
-.badge .soon{display:inline-block;font-size:.85rem;color:var(--sub);margin-top:8px}
+/* Google 공식 배지 그림(646×250)의 여백을 잘라 App Store 배지와 높이를 맞춘다. 영어판은 사방 41px, 한국어판은 위아래 29px만 비어 있다 */
+.badge img.play{height:80px;margin:-13px}
+.badge .l-ko img.play{height:70px;margin:-8px 0}
+.price{font-size:.9rem;color:var(--sub);margin-top:14px}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:10px 0 54px}
 .stat{background:var(--card);border-radius:14px;padding:22px 8px;text-align:center;box-shadow:0 4px 18px rgba(26,54,93,.08)}
 .stat b{display:block;font-size:1.6rem;color:var(--red)}
@@ -55,14 +60,24 @@ footer .cr{margin-top:14px;color:#9fb3c8}
     <img class="icon" src="img/icon.png" alt="천자문 배우기 앱 아이콘">
     <h1><span class="l-ko">천자문 배우기</span><span class="l-en">Learn Cheonjamun</span></h1>
     <p class="tag">
-      <span class="l-ko">조선 서당의 방식 그대로 — 천자문 1,000자를 125과로, 광고도 인앱 결제도 없이</span>
-      <span class="l-en">The classical seodang method — master all 1,000 characters of Cheonjamun in 125 lessons, with no ads and no in-app purchases</span>
+      <span class="l-ko">조선 서당의 방식 그대로 — 천자문 1,000자를 125과로, 광고도 구독도 없이</span>
+      <span class="l-en">The classical seodang method — master all 1,000 characters of Cheonjamun in 125 lessons, with no ads and no subscriptions</span>
     </p>
     <div class="badge">
       <a href="https://apps.apple.com/app/id6791877062">
         <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" height="54" alt="Download on the App Store">
       </a>
+      <a class="l-ko" href="https://play.google.com/store/apps/details?id=kr.cksw.hanja.cheonjamun&amp;hl=ko">
+        <img class="play" src="https://play.google.com/intl/en_us/badges/static/images/badges/ko_badge_web_generic.png" alt="Google Play에서 다운로드">
+      </a>
+      <a class="l-en" href="https://play.google.com/store/apps/details?id=kr.cksw.hanja.cheonjamun&amp;hl=en">
+        <img class="play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play">
+      </a>
     </div>
+    <p class="price">
+      <span class="l-ko">iPhone·iPad — 유료 앱, 한 번 구매<br>Android — 제1~12과 무료, 한 번 구매하면 125과 전체</span>
+      <span class="l-en">iPhone and iPad — paid app, one-time purchase<br>Android — lessons 1–12 free, one purchase unlocks all 125</span>
+    </p>
   </section>
 
   <section class="stats">
@@ -76,8 +91,8 @@ footer .cr{margin-top:14px;color:#9fb3c8}
   <section class="grid">
     <div class="card"><div class="em">📖</div>
       <h3><span class="l-ko">학당 — 서당식 천자문 공부</span><span class="l-en">Hakdang — Seodang-style Cheonjamun</span></h3>
-      <p><span class="l-ko">천자문 1,000자를 125과로 나누어 하루 8자씩 차례로 뗍니다. 오늘 배울 구절은 홈 화면과 잠금 화면 위젯에서도 보입니다.</span>
-      <span class="l-en">Master Cheonjamun's 1,000 characters in 125 lessons, 8 a day — today's passage also appears on your home and lock screen widgets.</span></p></div>
+      <p><span class="l-ko">천자문 1,000자를 125과로 나누어 하루 8자씩 차례로 뗍니다. 오늘 배울 구절은 홈 화면 위젯에서도 보입니다(iPhone·iPad는 잠금 화면도).</span>
+      <span class="l-en">Master Cheonjamun's 1,000 characters in 125 lessons, 8 a day — today's passage also appears on a home screen widget (and on the lock screen on iPhone and iPad).</span></p></div>
     <div class="card"><div class="em">✍️</div>
       <h3><span class="l-ko">습자 · 강독 · 배강</span><span class="l-en">Trace, Read Aloud, Recite</span></h3>
       <p><span class="l-ko">필순 따라쓰기로 익히고, 서산을 놓고 소리 내어 읽고, 마지막에 외워 말하는 전통 세 걸음 학습.</span>
@@ -104,12 +119,12 @@ footer .cr{margin-top:14px;color:#9fb3c8}
       <span class="l-en">Watch every character drawn stroke by stroke, with readings, radicals, stroke counts, and levels.</span></p></div>
     <div class="card"><div class="em">📷</div>
       <h3><span class="l-ko">카메라 · 필기 검색</span><span class="l-en">Camera and Handwriting Search</span></h3>
-      <p><span class="l-ko">책이나 간판의 한자를 카메라로 비추어 찾고, 모르는 글자는 손으로 그려서 찾습니다. 모두 기기 안에서 처리됩니다.</span>
-      <span class="l-en">Point your camera at printed hanja or draw a character by hand — all recognized on-device.</span></p></div>
+      <p><span class="l-ko">책이나 간판의 한자를 카메라로 찾고, 모르는 글자는 손으로 그려서 찾습니다. 글자 인식은 모두 기기 안에서 처리됩니다.</span>
+      <span class="l-en">Look up printed hanja with your camera, or draw a character by hand — all recognized on-device.</span></p></div>
     <div class="card"><div class="em">🕊️</div>
-      <h3><span class="l-ko">무광고 · 무IAP · 오프라인</span><span class="l-en">No Ads, No IAP, Offline</span></h3>
-      <p><span class="l-ko">한 번 구매로 끝 — 추가 결제도 광고도 로그인도 없습니다. 데이터를 수집하지 않으며 인터넷 없이 모든 기능이 동작합니다.</span>
-      <span class="l-en">One purchase, that's it — no extra payments, no ads, no sign-in. No data collection, and everything works without internet.</span></p></div>
+      <h3><span class="l-ko">무광고 · 무구독 · 오프라인</span><span class="l-en">No Ads, No Subscriptions, Offline</span></h3>
+      <p><span class="l-ko">한 번 구매로 끝 — 광고도 구독도 로그인도 없습니다. 개발자는 데이터를 수집하지 않으며, 구매와 복원을 빼면 인터넷 없이 모든 기능이 동작합니다.</span>
+      <span class="l-en">One purchase, that's it — no ads, no subscriptions, no sign-in. The developer collects no data, and everything except purchase and restore works without internet.</span></p></div>
   </section>
 
   <h2 class="sec"><span class="l-ko">화면 미리보기</span><span class="l-en">Screenshots</span></h2>
@@ -126,7 +141,7 @@ footer .cr{margin-top:14px;color:#9fb3c8}
     <a href="privacy.html"><span class="l-ko">개인정보 처리방침</span><span class="l-en">Privacy Policy</span></a>
     <a href="support.html"><span class="l-ko">지원</span><span class="l-en">Support</span></a>
     <a href="mailto:chungkil.cksw@gmail.com">Contact</a>
-    <div class="cr">© 2026 Chungkil Kim. All rights reserved.</div>
+    <div class="cr">© 2026 Chungkil Kim. All rights reserved.<br><span class="l-ko">Google Play 및 Google Play 로고는 Google LLC의 상표입니다.</span><span class="l-en">Google Play and the Google Play logo are trademarks of Google LLC.</span></div>
   </div>
 </footer>
 
